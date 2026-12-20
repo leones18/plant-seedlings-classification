@@ -1,0 +1,69 @@
+name: CI
+
+# CPU only: no Kaggle data, no GPU, no credentials. The tests use a synthetic mini dataset.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint-and-checks:
+    name: Lint and repository checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lint (defect rules only, see ruff.toml)
+        run: |
+          python -m pip install --quiet ruff
+          ruff check .
+      - name: Links, notebooks, file sizes, secret scan
+        run: python tools/check_repository.py
+
+  tests:
+    name: Tests (Python 3.12, CPU)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install (CPU build of PyTorch)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e ".[dev]"
+      - name: Show the environment
+        run: python -m pip list | grep -iE "^(torch|torchvision|timm|numpy|pandas|scikit-learn|pytest) " || true
+      - name: Run the test suite
+        run: pytest -q -p no:cacheprovider
+
+  package:
+    name: Wheel build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the wheel
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build --wheel
+          ls -l dist
+      - name: The wheel contains the package
+        run: python -c "import zipfile,glob; n=zipfile.ZipFile(glob.glob('dist/*.whl')[0]).namelist(); assert any(x.endswith('plant_seedlings/models/factory.py') for x in n), n; print(len(n), 'files in the wheel')"

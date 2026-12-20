@@ -46,7 +46,7 @@ the workspace (verified by SHA-256 comparison of all exported files).
 - **Published results match the verified originals:** every exported file was compared with the workspace by SHA-256, and the numbers of the
   README tables were compared programmatically with `results/*/analysis/*.csv` and `summary.md`.
 - **Tests** were run on the final release tree (Python 3.12, torch 2.15, timm 1.0.31, CPU, no backup directory and no Kaggle data available):
-  **631 passed, 7 skipped, 0 failed** in 10 min 18 s. The 7 skipped tests need private artifacts (local Kaggle backups, dry-run trees, the
+  **631 passed, 7 skipped, 0 failed** in 10 min 18 s (3 min 53 s on an idle machine). The 7 skipped tests need private artifacts (local Kaggle backups, dry-run trees, the
   private dataset copy) and skip themselves when those are absent. Before the final run, tests that depended on private launch folders,
   pre-change code archives and report scripts failed in the first clean-tree run; the release now includes those small files instead of
   weakening any test. The package builds as a wheel (`pip wheel --no-deps .`).
@@ -62,10 +62,31 @@ the workspace (verified by SHA-256 comparison of all exported files).
   Kaggle sessions (checkpoints, logits, per-epoch histories). These are not published; the scripts document how the published numbers
   were computed.
 
+## Final quality review (v0.4.3)
+
+- **Fresh clone, fresh environment:** `git clone`, a new virtual environment, `pip install ".[dev]"` (torch 2.16.0, torchvision 0.29.2,
+  newest versions at the time) and the complete suite: 631 passed, 7 skipped, 0 failed. `pip wheel` and `python -m build --wheel` succeed.
+- **Structure:** the directory layout was kept on purpose. The tests, scripts and notebooks refer to each other by relative path, and the
+  layout must stay identical to the research workspace so that `tools/export_from_workspace.py` can publish later phases. Instead, index
+  documents were added (`docs/README.md`, `scripts/README.md`, `tests/README.md`, `notebooks/README.md`, `results/README.md`) with the
+  phase and arm naming, the tests grouped by module and phase, and which notebook produced which runs. Re-running the exporter into the
+  working tree leaves every exported file unchanged and does not touch the authored files.
+- **Lint:** `ruff.toml` enforces the rules that find real defects (E9, F63, F7, F82, F811): no findings. Style rules are not enforced; the code of
+  the reported experiments is kept byte-identical to the workspace. 29 unused imports or variables and the line lengths are known and
+  deliberately left alone. Two scripts (`build_phase4ls_assets.py`, `build_phase4do_assets.py`) use Python 3.12 syntax.
+- **Notebooks:** all 27 notebooks are valid nbformat 4 without outputs; all 233 code cells (IPython magics aside) and all 694 Python files in their
+  embedded code archives compile.
+- **`tools/check_repository.py`** (also run in CI): relative links of the READMEs, notebook format, file sizes (< 5 MB), forbidden file types,
+  credential patterns, e-mail addresses and absolute local paths, including inside the embedded archives. It was tested with planted findings.
+- **Continuous integration** (`.github/workflows/ci.yml`): lint, repository checks, tests on Python 3.12 (CPU) and a wheel build.
+- **Not changed:** no code, configuration, result or figure. The package version in `pyproject.toml` (0.6.0) is the workspace's internal
+  version and independent of the release tag.
+
 ## Publishing later phases to the same repository
 
 1. In the private workspace, finish the phase (runs, backup, verification, analysis, assets, report) as before.
 2. Run `python tools/export_from_workspace.py --workspace <private project> --target <clone of this repository>` (extend `RESULT_PHASES` with the new
    `results/<phase>` folder and add its `docs` and `paper_assets` files if they follow other patterns).
-3. Inspect `git status` and `git diff --stat`; rerun the secret scan, the SHA-256 comparison and the tests.
+3. Inspect `git status` and `git diff --stat`; run `python tools/check_repository.py`, the SHA-256 comparison and the tests. The exporter only
+   copies and patches exported files, so the README files, `LICENSE`, `ruff.toml`, `.github/` and the other authored files stay as they are.
 4. Update the README (status table, results table, key findings) and this file, then commit with `git commit -s` and push.

@@ -1,0 +1,9 @@
+# Lint configuration used by CI (.github/workflows/ci.yml).
+# Only rules that find real defects are enforced (syntax errors, undefined names, invalid comparisons/ranges, redefinitions).
+# Style rules (line length, unused imports, ...) are deliberately not enforced: the code of the reported experiments is kept
+# byte-identical to the research workspace and is not reformatted.
+target-version = "py312"
+extend-exclude = ["results/**/code_before_*", "paper_assets"]
+
+[lint]
+select = ["E9", "F63", "F7", "F82", "F811"]

@@ -1,5 +1,7 @@
 # Plant Seedlings Classification
 
+[![CI](https://github.com/leones18/plant-seedlings-classification/actions/workflows/ci.yml/badge.svg)](https://github.com/leones18/plant-seedlings-classification/actions/workflows/ci.yml)
+
 A reproducible deep learning study on plant seedling classification, investigating model architectures, class balancing,
 data augmentation, regularization, and predictive calibration.
 
@@ -208,7 +210,8 @@ data sources are in [`paper_assets/captions*.md`](paper_assets).
 
 ## Installation and usage
 
-Requires Python ≥ 3.10. A GPU is optional for the tests and for single runs, but all reported runs used a Kaggle T4.
+Python 3.12 is the tested version (CI and local runs); `pyproject.toml` declares ≥ 3.10 and the package source parses with 3.10, but
+the two asset builders `scripts/build_phase4ls_assets.py` and `scripts/build_phase4do_assets.py` need 3.12. A GPU is optional for the tests and for single runs, but all reported runs used a Kaggle T4.
 
 ```bash
 git clone https://github.com/leones18/plant-seedlings-classification.git
@@ -218,11 +221,12 @@ pip install --upgrade pip
 pip install -e ".[dev]"        # installs torch, torchvision, timm, scikit-learn, pandas, ... and pytest
 ```
 
-Run the unit tests (they use a synthetic mini dataset; no Kaggle data and no GPU are needed, the complete suite takes about 10 minutes on a laptop CPU; 7 tests that need private Kaggle backups skip themselves):
+Run the unit tests (they use a synthetic mini dataset; no Kaggle data and no GPU are needed, the complete suite takes 4 to 10 minutes on a laptop CPU; 7 tests that need private Kaggle backups skip themselves):
 
 ```bash
 pytest -q                        # whole suite
 pytest -q -m "not slow"          # skip the short end-to-end training tests
+python tools/check_repository.py # links, notebooks, file sizes, secret and path scan (also run in CI)
 ```
 
 Get the data (requires a Kaggle account and acceptance of the competition rules) and train one configuration:
@@ -258,9 +262,12 @@ Configurations inherit from `configs/base.yaml` and override single keys; any ke
   verified results that all tables and figures are built from are in [`results/`](results) and [`paper_assets/tables/`](paper_assets/tables).
   The scripts `scripts/phase*_analysis.py`, `scripts/build_*_assets.py` and `scripts/verify_*_results.py` need those raw outputs
   and therefore cannot be re-run from this repository alone; they document exactly how the published numbers were computed and checked.
+- **Continuous integration.** GitHub Actions runs the linter (defect rules only, `ruff.toml`), `tools/check_repository.py`, the complete test
+  suite on a CPU runner and a wheel build. It needs no dataset, GPU or credentials; the tests that need private backups skip themselves.
 - **Provenance.** `docs/export_file_list.txt` lists every file taken from the research workspace; absolute workspace paths in six
   verification files were replaced by `<workspace>` (`docs/export_path_normalised.txt`) and one status message of a shell script was reworded;
-  all other files are byte-identical to the research workspace.
+  all other exported files are byte-identical to the research workspace. The README files, `LICENSE`, `DATA_LICENSE.md`, `ruff.toml`,
+  `.github/`, `tools/check_repository.py` and the per-folder index documents were written for this repository.
   See [`docs/PUBLICATION_NOTES.md`](docs/PUBLICATION_NOTES.md) for the release checks.
 
 ## Repository structure
@@ -271,19 +278,22 @@ Configurations inherit from `configs/base.yaml` and override single keys; any ke
 │   ├── data/                     #   discovery, grouped split, duplicate and leakage analysis, balancing, transforms
 │   ├── models/                   #   model factory (timm models, simple CNN, classifier dropout)
 │   ├── training/                 #   trainer, metrics, callbacks, CutMix/MixUp, strict-subset evaluation
-│   └── phase2.py … phase4do.py   #   phase plans, gates and analysis helpers
-├── scripts/                      # command line tools: training, splits, duplicate review, phase runners, analyses, verification
+│   └── phase2.py … phase4do.py   #   phase plans, gates and analysis helpers (phase4ls = 4b, phase4do = 4c)
+├── scripts/                      # command line tools: training, splits, duplicate review, phase runners, analyses, verification (index: scripts/README.md)
 ├── configs/                      # base config, phase configs (phase2 … phase4_do), selection criteria with SHA-256
 ├── splits/v2_grouped/            # pinned duplicate-aware split v2d (file names and labels, no images)
-├── notebooks/                    # Kaggle notebooks (phase1 … phase4_do) that executed the reported runs
-├── tests/                        # unit and integration tests (synthetic data)
-├── results/                      # compact, verified results per phase (analysis CSV/JSON, verification, evidence)
+├── notebooks/                    # Kaggle notebooks (phase1 … phase4_do) that executed the reported runs (index: notebooks/README.md)
+├── tests/                        # unit and integration tests on synthetic data, grouped by module and phase (index: tests/README.md)
+├── results/                      # compact, verified results per phase: analysis, verification, evidence (index: results/README.md)
 ├── paper_assets/                 # publication tables (CSV) and figures (PNG, SVG, PDF) with captions
-├── docs/                         # phase plans, reports in Markdown, verification reports, literature claim checks
-├── tools/                        # export script used to build this release from the research workspace
-├── pyproject.toml, requirements.txt
+├── docs/                         # phase plans, Markdown reports, verification reports, literature claim checks (index: docs/README.md)
+├── tools/                        # export_from_workspace.py (builds this release) and check_repository.py (quality gate)
+├── .github/workflows/ci.yml      # lint, repository checks, tests and wheel build (CPU only)
+├── pyproject.toml, requirements.txt, ruff.toml
 └── LICENSE, DATA_LICENSE.md
 ```
+
+Phases, arms and the short names in file names (`ls` = label smoothing, `do` = dropout) are listed in [`docs/README.md`](docs/README.md).
 
 ## Limitations and future work
 
