@@ -1,0 +1,17 @@
+# Fast end-to-end smoke test: few images, small resolution, 2 epochs.
+# Results of this config are NOT meaningful and must not be reported.
+_base_: base.yaml
+experiment_name: smoke
+
+data:
+  image_size: 64
+  max_samples_per_class: 5
+  num_workers: 0
+
+train:
+  epochs: 2
+  batch_size: 16
+  amp: false
+
+early_stopping:
+  patience: 5

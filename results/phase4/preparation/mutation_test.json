@@ -1,0 +1,170 @@
+[
+ {
+  "mutant": "lambda from Beta(alpha, 1)",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixup_interpolates_images_and_pairs_the_partner_labels"
+ },
+ {
+  "mutant": "MixUp weights swapped",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixup_interpolates_images_and_pairs_the_partner_labels"
+ },
+ {
+  "mutant": "MixUp weights do not sum to one",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixup_interpolates_images_and_pairs_the_partner_labels"
+ },
+ {
+  "mutant": "CutMix keeps the drawn lambda (no area correction)",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_cutmix_pastes_a_box_and_uses_the_exact_pixel_share"
+ },
+ {
+  "mutant": "CutMix box side without square root",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_cutmix_box_is_unclipped_for_central_centres"
+ },
+ {
+  "mutant": "CutMix box not clipped to the image",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_cutmix_box_is_inside_the_image_and_has_the_specified_side[0.0]"
+ },
+ {
+  "mutant": "CutMix height and width swapped",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_cutmix_box_is_inside_the_image_and_has_the_specified_side[0.01]"
+ },
+ {
+  "mutant": "CutMix pastes from the wrong images",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_cutmix_pastes_a_box_and_uses_the_exact_pixel_share"
+ },
+ {
+  "mutant": "mixing decision inverted",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixup_interpolates_images_and_pairs_the_partner_labels"
+ },
+ {
+  "mutant": "partner labels not permuted",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixup_interpolates_images_and_pairs_the_partner_labels"
+ },
+ {
+  "mutant": "soft target uses lambda twice",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixed_targets - assert False"
+ },
+ {
+  "mutant": "loss not computed in float32",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_soft_target_cross_entropy_is_float32_for_half_precision_logits[dtype0]"
+ },
+ {
+  "mutant": "training accuracy ignores lambda",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_training_accuracy_of_mixed_batches_is_lambda_weighted"
+ },
+ {
+  "mutant": "batch modified in place",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_cutmix_pastes_a_box_and_uses_the_exact_pixel_share"
+ },
+ {
+  "mutant": "global random generator instead of the run seed",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixup_interpolates_images_and_pairs_the_partner_labels"
+ },
+ {
+  "mutant": "mixing allowed with class balancing",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_mixing_is_never_combined_with_the_other_regularisers"
+ },
+ {
+  "mutant": "probability zero accepted",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_invalid_mixing_sections_are_rejected[bad7]"
+ },
+ {
+  "mutant": "epoch statistics not reset",
+  "file": "src/plant_seedlings/training/mixing.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_epoch_statistics_reset_every_epoch - assert..."
+ },
+ {
+  "mutant": "engine ignores the mixed loss",
+  "file": "src/plant_seedlings/training/engine.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_the_epoch_loss_and_accuracy_are_those_of_the_mixed_batches[mixup]"
+ },
+ {
+  "mutant": "engine does not start a new epoch for the mixer",
+  "file": "src/plant_seedlings/training/engine.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_phase4.py::test_real_runs_are_recorded_with_their_mixing_records"
+ },
+ {
+  "mutant": "trainer trains without the mixer",
+  "file": "src/plant_seedlings/training/trainer.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_mixing.py::test_runs_write_the_mixing_records_only_when_mixing"
+ },
+ {
+  "mutant": "trainer does not record the method",
+  "file": "src/plant_seedlings/training/trainer.py",
+  "result": "DETECTED",
+  "first_failing_test": "ERROR tests/test_mixing.py"
+ },
+ {
+  "mutant": "fixed alpha of MixUp changed",
+  "file": "src/plant_seedlings/phase4.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_phase4.py::test_fixed_parameters_equal_the_configuration_files"
+ },
+ {
+  "mutant": "run check ignores probability one",
+  "file": "src/plant_seedlings/phase4.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_phase4.py::test_run_checks_detect_a_damaged_or_inconsistent_mixing_record[A1-go-every batch must be mixed]"
+ },
+ {
+  "mutant": "run check ignores the mixing method",
+  "file": "src/plant_seedlings/phase4.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_phase4.py::test_run_checks_detect_a_damaged_or_inconsistent_mixing_record[A1-go-does not name]"
+ },
+ {
+  "mutant": "plan hook ignored by the execution loop",
+  "file": "src/plant_seedlings/extension.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_phase4.py::test_real_runs_are_recorded_with_their_mixing_records"
+ },
+ {
+  "mutant": "problems hook ignored by the execution loop",
+  "file": "src/plant_seedlings/extension.py",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_phase4.py::test_a_failed_run_does_not_affect_the_others_and_resume_repeats_only_it"
+ },
+ {
+  "mutant": "decision rule: positive seeds threshold lowered",
+  "file": "configs/phase4/selection_criteria.yaml",
+  "result": "DETECTED",
+  "first_failing_test": "FAILED tests/test_phase4.py::test_criteria_keep_every_threshold_of_the_extended_phase3_rule"
+ }
+]

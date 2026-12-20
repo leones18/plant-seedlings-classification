@@ -1,0 +1,11 @@
+{
+  "train_dir": null,
+  "base_split": "results/phase1_run2/raw/splits/v1",
+  "edges": "results/phase1_run2/raw/duplicate_review/candidate_pairs.csv",
+  "out": "results/phase1_run2/candidates/v2_repro",
+  "seed": 42,
+  "swap_exclusions": null,
+  "offline": true,
+  "expected_fingerprint": "521837d12dd10f1dcb7189ab99721593af410d1d579d8a77f35502b0c3bf9987",
+  "force": true
+}

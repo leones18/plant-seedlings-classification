@@ -1,0 +1,62 @@
+val_filepath,label,nn_train,cos,same_label,top48_category
+Fat Hen/cd16fe7e4.png,Fat Hen,Fat Hen/55fef4910.png,0.9719,True,4_unclear
+Loose Silky-bent/180a7bc07.png,Loose Silky-bent,Loose Silky-bent/d1653b4c3.png,0.9691,True,4_unclear
+Loose Silky-bent/96def553d.png,Loose Silky-bent,Loose Silky-bent/56ac466ec.png,0.9656,True,3_similar_plants_only
+Loose Silky-bent/b983cb52d.png,Loose Silky-bent,Loose Silky-bent/0f9d5c657.png,0.9654,True,3_similar_plants_only
+Fat Hen/27d310b2a.png,Fat Hen,Fat Hen/207d4e9ce.png,0.9651,True,4_unclear
+Small-flowered Cranesbill/2ed82c948.png,Small-flowered Cranesbill,Small-flowered Cranesbill/3aebd50f0.png,0.965,True,3_similar_plants_only
+Loose Silky-bent/2a62cd782.png,Loose Silky-bent,Black-grass/0dad57e7f.png,0.9636,False,3_similar_plants_only
+Sugar beet/702261484.png,Sugar beet,Sugar beet/ea224d23a.png,0.9635,True,4_unclear
+Loose Silky-bent/01ad79c2e.png,Loose Silky-bent,Black-grass/77629b9e3.png,0.9626,False,3_similar_plants_only
+Loose Silky-bent/780b7ab63.png,Loose Silky-bent,Loose Silky-bent/d1653b4c3.png,0.9624,True,4_unclear
+Loose Silky-bent/ae1c97a42.png,Loose Silky-bent,Loose Silky-bent/6ad2ae242.png,0.9621,True,3_similar_plants_only
+Loose Silky-bent/a9600a185.png,Loose Silky-bent,Loose Silky-bent/bc3fc4221.png,0.9618,True,3_similar_plants_only
+Fat Hen/e2462573b.png,Fat Hen,Fat Hen/cbdb42238.png,0.9618,True,3_similar_plants_only
+Black-grass/84e43f2ff.png,Black-grass,Loose Silky-bent/53366d2eb.png,0.9617,False,3_similar_plants_only
+Small-flowered Cranesbill/2fa8935f8.png,Small-flowered Cranesbill,Small-flowered Cranesbill/3ad4ad205.png,0.9616,True,3_similar_plants_only
+Fat Hen/3c2e5c7ad.png,Fat Hen,Fat Hen/cbdb42238.png,0.9612,True,4_unclear
+Small-flowered Cranesbill/09be59300.png,Small-flowered Cranesbill,Small-flowered Cranesbill/de59a590a.png,0.9604,True,2_likely_repeat_recording
+Loose Silky-bent/181fb1703.png,Loose Silky-bent,Loose Silky-bent/fe2016da9.png,0.9599,True,3_similar_plants_only
+Small-flowered Cranesbill/19f14f508.png,Small-flowered Cranesbill,Small-flowered Cranesbill/0958bdb64.png,0.9596,True,2_likely_repeat_recording
+Loose Silky-bent/b6466cc30.png,Loose Silky-bent,Loose Silky-bent/eaebb4472.png,0.9595,True,3_similar_plants_only
+Loose Silky-bent/d31724b7f.png,Loose Silky-bent,Loose Silky-bent/3d9f8222d.png,0.9591,True,3_similar_plants_only
+Common Chickweed/4c7ef6d25.png,Common Chickweed,Common Chickweed/d14306ba9.png,0.9583,True,4_unclear
+Common Chickweed/7b5ff3a68.png,Common Chickweed,Common Chickweed/9ad3aa199.png,0.9578,True,3_similar_plants_only
+Common Chickweed/3f84b7aae.png,Common Chickweed,Common Chickweed/dd575058e.png,0.9571,True,4_unclear
+Shepherds Purse/670b97558.png,Shepherds Purse,Shepherds Purse/ab3a8d4d6.png,0.9565,True,3_similar_plants_only
+Black-grass/3b7266ac3.png,Black-grass,Black-grass/d441eeda3.png,0.9564,True,2_likely_repeat_recording
+Sugar beet/c48b70c02.png,Sugar beet,Sugar beet/657feb24d.png,0.9561,True,3_similar_plants_only
+Shepherds Purse/810110db6.png,Shepherds Purse,Shepherds Purse/3d32f86f4.png,0.9559,True,3_similar_plants_only
+Sugar beet/4e8f9790e.png,Sugar beet,Sugar beet/0838d0a77.png,0.9559,True,3_similar_plants_only
+Cleavers/e39dd6305.png,Cleavers,Cleavers/ed3e7e5a7.png,0.9556,True,2_likely_repeat_recording
+Loose Silky-bent/efd3b6718.png,Loose Silky-bent,Loose Silky-bent/cdc38fb13.png,0.9556,True,3_similar_plants_only
+Common Chickweed/76deb2f76.png,Common Chickweed,Common Chickweed/dd575058e.png,0.9555,True,3_similar_plants_only
+Small-flowered Cranesbill/8d4967856.png,Small-flowered Cranesbill,Small-flowered Cranesbill/bf60251b5.png,0.9551,True,2_likely_repeat_recording
+Small-flowered Cranesbill/869c32954.png,Small-flowered Cranesbill,Small-flowered Cranesbill/acbd8f766.png,0.9551,True,4_unclear
+Small-flowered Cranesbill/78757ce29.png,Small-flowered Cranesbill,Small-flowered Cranesbill/c7344c2e3.png,0.9551,True,3_similar_plants_only
+Sugar beet/7b04759cc.png,Sugar beet,Sugar beet/e54889b13.png,0.9548,True,2_likely_repeat_recording
+Loose Silky-bent/ae0dc5708.png,Loose Silky-bent,Loose Silky-bent/91c7359d1.png,0.9546,True,3_similar_plants_only
+Loose Silky-bent/623b479d5.png,Loose Silky-bent,Loose Silky-bent/dbcc62b36.png,0.9541,True,3_similar_plants_only
+Common wheat/eb08e6794.png,Common wheat,Common wheat/106bfb13a.png,0.954,True,3_similar_plants_only
+Common Chickweed/7b177457d.png,Common Chickweed,Common Chickweed/35e31b2b5.png,0.9536,True,3_similar_plants_only
+Sugar beet/222d5c406.png,Sugar beet,Sugar beet/9360888bb.png,0.9533,True,4_unclear
+Shepherds Purse/63555c98b.png,Shepherds Purse,Shepherds Purse/df376f5c7.png,0.9533,True,3_similar_plants_only
+Loose Silky-bent/3fb49152c.png,Loose Silky-bent,Loose Silky-bent/82bf95b2c.png,0.9531,True,3_similar_plants_only
+Loose Silky-bent/273a79f87.png,Loose Silky-bent,Loose Silky-bent/56ac466ec.png,0.953,True,3_similar_plants_only
+Common Chickweed/85942cd42.png,Common Chickweed,Common Chickweed/bd4565df5.png,0.9525,True,2_likely_repeat_recording
+Loose Silky-bent/0bc960ef0.png,Loose Silky-bent,Loose Silky-bent/dbcc62b36.png,0.9522,True,3_similar_plants_only
+Sugar beet/899e696a1.png,Sugar beet,Sugar beet/095ba8b9d.png,0.9522,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Common Chickweed/2d131b7e6.png,Common Chickweed,Common Chickweed/29d790068.png,0.9522,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Small-flowered Cranesbill/2a1966ff8.png,Small-flowered Cranesbill,Small-flowered Cranesbill/7a07efc0c.png,0.9519,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Shepherds Purse/c9457398b.png,Shepherds Purse,Shepherds Purse/006a4d00d.png,0.9517,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Small-flowered Cranesbill/6b666de44.png,Small-flowered Cranesbill,Small-flowered Cranesbill/9f4b3c440.png,0.9517,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Black-grass/3b7d1fe82.png,Black-grass,Loose Silky-bent/36c96eb0f.png,0.9516,False,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Loose Silky-bent/1f57bde3c.png,Loose Silky-bent,Loose Silky-bent/6af4dbc15.png,0.9515,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Black-grass/34a672a63.png,Black-grass,Loose Silky-bent/413a7e4be.png,0.9515,False,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Loose Silky-bent/27b301a16.png,Loose Silky-bent,Loose Silky-bent/d0228efc3.png,0.9512,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Fat Hen/e0308226e.png,Fat Hen,Fat Hen/72103b235.png,0.9512,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Loose Silky-bent/d36c7675c.png,Loose Silky-bent,Loose Silky-bent/a905c1080.png,0.9511,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Small-flowered Cranesbill/a3d92fb5a.png,Small-flowered Cranesbill,Small-flowered Cranesbill/f46902555.png,0.951,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Common Chickweed/7178d1aa1.png,Common Chickweed,Common Chickweed/dd575058e.png,0.9509,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Small-flowered Cranesbill/789711110.png,Small-flowered Cranesbill,Small-flowered Cranesbill/9f87371b2.png,0.9506,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)
+Scentless Mayweed/3a4f03cad.png,Scentless Mayweed,Scentless Mayweed/9985f08e7.png,0.9501,True,nicht gesichtet (Rang > 48 oder nicht 1-NN)

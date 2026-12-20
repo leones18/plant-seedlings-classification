@@ -1,0 +1,11 @@
+# Phase 3, b1: EfficientNet-B0 with inverse-frequency class weights in the training cross-entropy.
+# Everything else is inherited from the Phase-2 E3 config at its selected learning rate 1e-3, so that the existing
+# E3 runs (seeds 0-2) serve as the unbalanced baseline B0. Only one balancing strategy can be active.
+_base_: ../phase2/e3_efficientnet_b0.yaml
+experiment_name: b1_efficientnet_b0_weighted_loss
+
+train:
+  lr: 0.001
+
+balancing:
+  strategy: weighted_loss

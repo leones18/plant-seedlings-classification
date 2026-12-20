@@ -1,0 +1,19 @@
+# Phase 3 EXTENSION (10 seeds) - selection criteria, fixed on 2026-11-29 BEFORE any run with seeds 3-9 exists.
+# Supplementary analysis, decided AFTER the three-seed results (seeds 0-2) had been observed: it is neither
+# preregistered nor confirmatory. Requested and specified by the project owner. Practical decision rules, NOT
+# significance tests. The original rule (selection_criteria.yaml, seeds 0-2) and its decisions remain unchanged.
+# Applied mechanically by plant_seedlings.phase3.apply_selection to each architecture; all metrics are validation
+# metrics of the best checkpoint; deltas are paired by seed against the baseline of the same architecture.
+baseline: B0                       # C0 for ConvNeXt-Tiny (criteria_for renames only the arms)
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+primary_metric: val_macro_f1       # full validation set (950 images)
+min_mean_gain: 0.0025              # +0.25 points, unchanged
+min_positive_seeds: 7              # the paired gain must be > 0 in at least 7 of the 10 seeds
+max_accuracy_drop: 0.005           # mean accuracy may not fall by more than 0.5 points, unchanged
+min_strict_gain: 0.0               # mean macro-F1 on the strict subset (896) may not fall, unchanged
+# Between two qualifying strategies (unchanged): if their primary means differ by less than min_mean_gain, the higher
+# mean Black-grass F1 wins, then the order below.
+tie_metric: black_grass_f1
+preference: [B1, B2]
+# The decision requires all ten seeds of all three arms; no decision is taken on incomplete data.
+# The 95 % confidence intervals of the analysis are descriptive and are not part of this rule.

@@ -1,0 +1,6 @@
+Notebook,Report,Result,Checks
+notebookaaee266647 v2 (Phase 1),outputs/phase1_verification.json,PASS,11 PASS / 17 (rest INFO)
+notebooke07d2b60b8 v1 (E1/E2),outputs/comparison/phase2_verification.json,PASS,148/148 PASS
+"notebook3ea7077983 v1 (E3/E4 smoke, E1/E2 reload)",outputs_e3_e4/smoke_comparison/phase2_verification.json,PASS,36/36 PASS
+notebook428cc7fd3f v1 (E3/E4),outputs_e3_e4/comparison_e3_e4/phase2_verification.json,PASS,148/148 PASS
+notebook428cc7fd3f v1 (all four models),outputs_e3_e4/comparison_all_four/phase2_verification.json,PASS,292/292 PASS

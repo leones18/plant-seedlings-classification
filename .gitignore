@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Data: never commit the Kaggle images or archives
+/data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Model artefacts and raw run outputs (large; kept in private backups)
+/outputs/
+/runs/
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+hashes.pkl
+
+# Raw Kaggle downloads and complete backups
+kaggle_output/
+results/kaggle_backup*/
+results/*/raw/
+results/*/analysis/review/
+results/*/overnight/
+results/*/pdf_pages/
+
+# Credentials and tokens: never commit
+kaggle.json
+.kaggle/
+*.pem
+*.key
+id_rsa*
+credentials*.json
+secrets*
+.netrc
+
+# Generated reports and local tooling files that are not part of the release
+*.docx
+.claude/
+.cursor/
+.codex/
+CLAUDE.md
+AGENTS.md
+memory/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.log
+*.tmp

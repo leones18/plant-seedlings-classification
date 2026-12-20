@@ -1,0 +1,217 @@
+{
+  "n_train": 196,
+  "n_val": 49,
+  "cases": [
+    {
+      "arm": "A2",
+      "seed": 0,
+      "new code": "dropout absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": false,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "seed": 0,
+      "new code": "dropout=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "seed": 0,
+      "new code": "dropout=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "seed": 0,
+      "new code": "(old code) absent vs 0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "same_files": true
+    },
+    {
+      "arm": "A2",
+      "seed": 3,
+      "new code": "dropout absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": false,
+      "val_macro_f1": 0.02040816326530612
+    },
+    {
+      "arm": "A2",
+      "seed": 3,
+      "new code": "dropout=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.02040816326530612
+    },
+    {
+      "arm": "A2",
+      "seed": 3,
+      "new code": "dropout=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.02040816326530612
+    },
+    {
+      "arm": "A2",
+      "seed": 3,
+      "new code": "(old code) absent vs 0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "same_files": true
+    },
+    {
+      "arm": "C0",
+      "seed": 0,
+      "new code": "dropout absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": false,
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "arm": "C0",
+      "seed": 0,
+      "new code": "dropout=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "arm": "C0",
+      "seed": 0,
+      "new code": "dropout=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "arm": "C0",
+      "seed": 0,
+      "new code": "(old code) absent vs 0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "same_files": true
+    },
+    {
+      "arm": "C0",
+      "seed": 3,
+      "new code": "dropout absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": false,
+      "val_macro_f1": 0.20391936968023927
+    },
+    {
+      "arm": "C0",
+      "seed": 3,
+      "new code": "dropout=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.20391936968023927
+    },
+    {
+      "arm": "C0",
+      "seed": 3,
+      "new code": "dropout=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "dropout_key_in_saved_config": true,
+      "val_macro_f1": 0.20391936968023927
+    },
+    {
+      "arm": "C0",
+      "seed": 3,
+      "new code": "(old code) absent vs 0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "same_files": true
+    }
+  ],
+  "A2_negative_control_other_seed_differs": true,
+  "A2_negative_control_dropout_0.2_changes_the_weights": true,
+  "C0_negative_control_other_seed_differs": true,
+  "C0_negative_control_dropout_0.2_changes_the_weights": true,
+  "files_differing_between_archived_and_current_src": [
+    "src/plant_seedlings/models/factory.py"
+  ],
+  "archived_factory_sha256": "c372759c4d7b73e0e702ed0ba166db0236bcba6348b6242e935d2bd0649c9ebf",
+  "archived_factory_equals_phase4b_snapshot": true,
+  "train_script_unchanged_since_phase4b": true,
+  "overall": "PASS"
+}

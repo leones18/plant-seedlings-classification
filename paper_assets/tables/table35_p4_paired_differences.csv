@@ -1,0 +1,481 @@
+arm,baseline,seed,metric,difference,difference_points,unit
+A1,B0,0,val_accuracy,0.0,0.0,percentage points
+A1,B0,1,val_accuracy,-0.001052631578947305,-0.10526315789473051,percentage points
+A1,B0,2,val_accuracy,0.0,0.0,percentage points
+A1,B0,3,val_accuracy,0.004210526315789442,0.42105263157894424,percentage points
+A1,B0,4,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A1,B0,5,val_accuracy,0.0,0.0,percentage points
+A1,B0,6,val_accuracy,0.001052631578947305,0.10526315789473051,percentage points
+A1,B0,7,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A1,B0,8,val_accuracy,0.002105263157894721,0.21052631578947212,percentage points
+A1,B0,9,val_accuracy,0.015789473684210464,1.5789473684210464,percentage points
+A1,B0,0,val_macro_f1,0.00020208771257612668,0.020208771257612668,percentage points
+A1,B0,1,val_macro_f1,0.00037820931872789565,0.037820931872789565,percentage points
+A1,B0,2,val_macro_f1,0.00042021399419267524,0.042021399419267524,percentage points
+A1,B0,3,val_macro_f1,0.004245578594473276,0.4245578594473276,percentage points
+A1,B0,4,val_macro_f1,0.0010775166198861985,0.10775166198861985,percentage points
+A1,B0,5,val_macro_f1,-0.000890123069994031,-0.0890123069994031,percentage points
+A1,B0,6,val_macro_f1,0.0015758072443913251,0.1575807244391325,percentage points
+A1,B0,7,val_macro_f1,0.0029994440045714166,0.29994440045714166,percentage points
+A1,B0,8,val_macro_f1,-0.0009151604212903619,-0.09151604212903619,percentage points
+A1,B0,9,val_macro_f1,0.01652546717616954,1.652546717616954,percentage points
+A1,B0,0,val_balanced_accuracy,0.0011704111562185204,0.11704111562185204,percentage points
+A1,B0,1,val_balanced_accuracy,-0.002709498884914674,-0.2709498884914674,percentage points
+A1,B0,2,val_balanced_accuracy,0.0010636742052511083,0.10636742052511083,percentage points
+A1,B0,3,val_balanced_accuracy,0.0030408642932133745,0.30408642932133745,percentage points
+A1,B0,4,val_balanced_accuracy,0.0003968651566481629,0.03968651566481629,percentage points
+A1,B0,5,val_balanced_accuracy,0.0011340874507800303,0.11340874507800303,percentage points
+A1,B0,6,val_balanced_accuracy,0.0020528589503530092,0.20528589503530092,percentage points
+A1,B0,7,val_balanced_accuracy,0.005764854290199906,0.5764854290199906,percentage points
+A1,B0,8,val_balanced_accuracy,-0.0021732851849429746,-0.21732851849429746,percentage points
+A1,B0,9,val_balanced_accuracy,0.014304800940370122,1.4304800940370122,percentage points
+A1,B0,0,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A1,B0,1,strict_accuracy,-0.0011160714285715079,-0.11160714285715079,percentage points
+A1,B0,2,strict_accuracy,0.0,0.0,percentage points
+A1,B0,3,strict_accuracy,0.004464285714285698,0.44642857142856984,percentage points
+A1,B0,4,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A1,B0,5,strict_accuracy,0.0,0.0,percentage points
+A1,B0,6,strict_accuracy,0.0033482142857143016,0.33482142857143016,percentage points
+A1,B0,7,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A1,B0,8,strict_accuracy,0.0022321428571429047,0.22321428571429047,percentage points
+A1,B0,9,strict_accuracy,0.014508928571428603,1.4508928571428603,percentage points
+A1,B0,0,strict_macro_f1,0.0018207862301242717,0.18207862301242717,percentage points
+A1,B0,1,strict_macro_f1,0.0005337325623353539,0.05337325623353539,percentage points
+A1,B0,2,strict_macro_f1,0.0003429551945088871,0.03429551945088871,percentage points
+A1,B0,3,strict_macro_f1,0.00449760075351624,0.449760075351624,percentage points
+A1,B0,4,strict_macro_f1,0.0012262145824394333,0.12262145824394333,percentage points
+A1,B0,5,strict_macro_f1,-0.0009777272854424313,-0.09777272854424313,percentage points
+A1,B0,6,strict_macro_f1,0.004084581767732742,0.40845817677327423,percentage points
+A1,B0,7,strict_macro_f1,0.002975090549220516,0.2975090549220516,percentage points
+A1,B0,8,strict_macro_f1,-0.0007504348630811286,-0.07504348630811286,percentage points
+A1,B0,9,strict_macro_f1,0.015797793515157754,1.5797793515157754,percentage points
+A1,B0,0,strict_balanced_accuracy,0.003185059577441973,0.3185059577441973,percentage points
+A1,B0,1,strict_balanced_accuracy,-0.0025701749324520407,-0.25701749324520407,percentage points
+A1,B0,2,strict_balanced_accuracy,0.0009615444932166151,0.0961544493216615,percentage points
+A1,B0,3,strict_balanced_accuracy,0.003119726078098739,0.3119726078098739,percentage points
+A1,B0,4,strict_balanced_accuracy,0.0004540164148254533,0.04540164148254533,percentage points
+A1,B0,5,strict_balanced_accuracy,0.0009797900154132622,0.09797900154132622,percentage points
+A1,B0,6,strict_balanced_accuracy,0.004505170391593594,0.45051703915935937,percentage points
+A1,B0,7,strict_balanced_accuracy,0.005662098325127318,0.5662098325127318,percentage points
+A1,B0,8,strict_balanced_accuracy,-0.00215834120696623,-0.215834120696623,percentage points
+A1,B0,9,strict_balanced_accuracy,0.014392591255907528,1.4392591255907528,percentage points
+A1,B0,0,minority_recall,0.005390835579514919,0.5390835579514919,percentage points
+A1,B0,1,minority_recall,-0.0026954177897574594,-0.26954177897574594,percentage points
+A1,B0,2,minority_recall,0.0032467532467531646,0.32467532467531646,percentage points
+A1,B0,3,minority_recall,0.000141163184641524,0.0141163184641524,percentage points
+A1,B0,4,minority_recall,-0.00041017227235451426,-0.041017227235451426,percentage points
+A1,B0,5,minority_recall,0.0019117187301963545,0.19117187301963545,percentage points
+A1,B0,6,minority_recall,0.003303184407376314,0.3303184407376314,percentage points
+A1,B0,7,minority_recall,0.013948207507088473,1.3948207507088473,percentage points
+A1,B0,8,minority_recall,-0.00988789131880674,-0.9887891318806741,percentage points
+A1,B0,9,minority_recall,0.01252687794794105,1.252687794794105,percentage points
+A1,B0,0,black_grass_recall,0.037735849056603765,3.7735849056603765,percentage points
+A1,B0,1,black_grass_recall,-0.018867924528301883,-1.8867924528301883,percentage points
+A1,B0,2,black_grass_recall,0.0,0.0,percentage points
+A1,B0,3,black_grass_recall,0.0,0.0,percentage points
+A1,B0,4,black_grass_recall,0.018867924528301883,1.8867924528301883,percentage points
+A1,B0,5,black_grass_recall,0.018867924528301883,1.8867924528301883,percentage points
+A1,B0,6,black_grass_recall,0.018867924528301883,1.8867924528301883,percentage points
+A1,B0,7,black_grass_recall,0.05660377358490565,5.660377358490565,percentage points
+A1,B0,8,black_grass_recall,-0.037735849056603765,-3.7735849056603765,percentage points
+A1,B0,9,black_grass_recall,0.037735849056603765,3.7735849056603765,percentage points
+A1,B0,0,black_grass_precision,0.04166666666666663,4.1666666666666625,percentage points
+A1,B0,1,black_grass_precision,0.08645640074211502,8.645640074211503,percentage points
+A1,B0,2,black_grass_precision,-0.01843137254901961,-1.843137254901961,percentage points
+A1,B0,3,black_grass_precision,0.0329331046312179,3.29331046312179,percentage points
+A1,B0,4,black_grass_precision,0.018867924528301883,1.8867924528301883,percentage points
+A1,B0,5,black_grass_precision,-0.04670329670329676,-4.670329670329676,percentage points
+A1,B0,6,black_grass_precision,-0.016153846153846185,-1.6153846153846185,percentage points
+A1,B0,7,black_grass_precision,-0.0663265306122448,-6.632653061224481,percentage points
+A1,B0,8,black_grass_precision,0.061919504643962786,6.191950464396278,percentage points
+A1,B0,9,black_grass_precision,0.15897435897435896,15.897435897435896,percentage points
+A1,B0,0,black_grass_f1,0.03960396039603964,3.960396039603964,percentage points
+A1,B0,1,black_grass_f1,0.0326797385620915,3.26797385620915,percentage points
+A1,B0,2,black_grass_f1,-0.008775205377147155,-0.8775205377147155,percentage points
+A1,B0,3,black_grass_f1,0.016771488469601747,1.6771488469601747,percentage points
+A1,B0,4,black_grass_f1,0.018867924528301883,1.8867924528301883,percentage points
+A1,B0,5,black_grass_f1,-0.014504150283966788,-1.4504150283966788,percentage points
+A1,B0,6,black_grass_f1,0.0020342117429495987,0.20342117429495987,percentage points
+A1,B0,7,black_grass_f1,-0.004137434790429828,-0.4137434790429828,percentage points
+A1,B0,8,black_grass_f1,0.012937062937062982,1.2937062937062982,percentage points
+A1,B0,9,black_grass_f1,0.10147492625368726,10.147492625368725,percentage points
+A1,B0,0,bg_as_lsb,-2.0,-2.0,images
+A1,B0,1,bg_as_lsb,1.0,1.0,images
+A1,B0,2,bg_as_lsb,0.0,0.0,images
+A1,B0,3,bg_as_lsb,0.0,0.0,images
+A1,B0,4,bg_as_lsb,-1.0,-1.0,images
+A1,B0,5,bg_as_lsb,-1.0,-1.0,images
+A1,B0,6,bg_as_lsb,0.0,0.0,images
+A1,B0,7,bg_as_lsb,-2.0,-2.0,images
+A1,B0,8,bg_as_lsb,1.0,1.0,images
+A1,B0,9,bg_as_lsb,-2.0,-2.0,images
+A1,B0,0,lsb_as_bg,-2.0,-2.0,images
+A1,B0,1,lsb_as_bg,-6.0,-6.0,images
+A1,B0,2,lsb_as_bg,1.0,1.0,images
+A1,B0,3,lsb_as_bg,-2.0,-2.0,images
+A1,B0,4,lsb_as_bg,-1.0,-1.0,images
+A1,B0,5,lsb_as_bg,4.0,4.0,images
+A1,B0,6,lsb_as_bg,1.0,1.0,images
+A1,B0,7,lsb_as_bg,5.0,5.0,images
+A1,B0,8,lsb_as_bg,-3.0,-3.0,images
+A1,B0,9,lsb_as_bg,-9.0,-9.0,images
+A2,B0,0,val_accuracy,0.004210526315789553,0.42105263157895534,percentage points
+A2,B0,1,val_accuracy,0.006315789473684275,0.6315789473684275,percentage points
+A2,B0,2,val_accuracy,0.0063157894736841635,0.6315789473684164,percentage points
+A2,B0,3,val_accuracy,0.0052631578947367474,0.5263157894736747,percentage points
+A2,B0,4,val_accuracy,0.0031578947368421373,0.31578947368421373,percentage points
+A2,B0,5,val_accuracy,0.006315789473684275,0.6315789473684275,percentage points
+A2,B0,6,val_accuracy,-0.002105263157894832,-0.21052631578948322,percentage points
+A2,B0,7,val_accuracy,0.002105263157894721,0.21052631578947212,percentage points
+A2,B0,8,val_accuracy,0.004210526315789442,0.42105263157894424,percentage points
+A2,B0,9,val_accuracy,0.017894736842105186,1.7894736842105186,percentage points
+A2,B0,0,val_macro_f1,0.006804653881680056,0.6804653881680056,percentage points
+A2,B0,1,val_macro_f1,0.008249539126666816,0.8249539126666816,percentage points
+A2,B0,2,val_macro_f1,0.008125818439671861,0.8125818439671861,percentage points
+A2,B0,3,val_macro_f1,0.006982235214221033,0.6982235214221033,percentage points
+A2,B0,4,val_macro_f1,0.004638670666377243,0.46386706663772426,percentage points
+A2,B0,5,val_macro_f1,0.005472819557917452,0.5472819557917452,percentage points
+A2,B0,6,val_macro_f1,-0.0017708847599013922,-0.17708847599013922,percentage points
+A2,B0,7,val_macro_f1,0.00407931689416563,0.407931689416563,percentage points
+A2,B0,8,val_macro_f1,0.004295604392716923,0.4295604392716923,percentage points
+A2,B0,9,val_macro_f1,0.01954510892418604,1.9545108924186039,percentage points
+A2,B0,0,val_balanced_accuracy,0.00941771120346424,0.9417711203464241,percentage points
+A2,B0,1,val_balanced_accuracy,0.0057023210920699174,0.5702321092069917,percentage points
+A2,B0,2,val_balanced_accuracy,0.008438104141985758,0.8438104141985758,percentage points
+A2,B0,3,val_balanced_accuracy,0.007180212229801808,0.7180212229801808,percentage points
+A2,B0,4,val_balanced_accuracy,0.0029127231688513833,0.2912723168851383,percentage points
+A2,B0,5,val_balanced_accuracy,0.005511760852697556,0.5511760852697556,percentage points
+A2,B0,6,val_balanced_accuracy,-0.001501568727226954,-0.1501568727226954,percentage points
+A2,B0,7,val_balanced_accuracy,0.006265441170891783,0.6265441170891783,percentage points
+A2,B0,8,val_balanced_accuracy,0.002732185604712223,0.2732185604712223,percentage points
+A2,B0,9,val_balanced_accuracy,0.017420715707743728,1.7420715707743728,percentage points
+A2,B0,0,strict_accuracy,0.004464285714285698,0.44642857142856984,percentage points
+A2,B0,1,strict_accuracy,0.006696428571428492,0.6696428571428492,percentage points
+A2,B0,2,strict_accuracy,0.006696428571428603,0.6696428571428603,percentage points
+A2,B0,3,strict_accuracy,0.005580357142857206,0.5580357142857206,percentage points
+A2,B0,4,strict_accuracy,0.0033482142857143016,0.33482142857143016,percentage points
+A2,B0,5,strict_accuracy,0.006696428571428492,0.6696428571428492,percentage points
+A2,B0,6,strict_accuracy,-0.0022321428571427937,-0.22321428571427937,percentage points
+A2,B0,7,strict_accuracy,0.0022321428571429047,0.22321428571429047,percentage points
+A2,B0,8,strict_accuracy,0.006696428571428603,0.6696428571428603,percentage points
+A2,B0,9,strict_accuracy,0.017857142857142905,1.7857142857142905,percentage points
+A2,B0,0,strict_macro_f1,0.007225980271990062,0.7225980271990062,percentage points
+A2,B0,1,strict_macro_f1,0.008814773272413534,0.8814773272413534,percentage points
+A2,B0,2,strict_macro_f1,0.008838067897437352,0.8838067897437352,percentage points
+A2,B0,3,strict_macro_f1,0.007327399807705137,0.7327399807705137,percentage points
+A2,B0,4,strict_macro_f1,0.005032303629506352,0.5032303629506352,percentage points
+A2,B0,5,strict_macro_f1,0.0059041552589320645,0.5904155258932064,percentage points
+A2,B0,6,strict_macro_f1,-0.001964915677201695,-0.1964915677201695,percentage points
+A2,B0,7,strict_macro_f1,0.004098987448832414,0.4098987448832414,percentage points
+A2,B0,8,strict_macro_f1,0.0070160289964124045,0.7016028996412405,percentage points
+A2,B0,9,strict_macro_f1,0.02007174342468887,2.007174342468887,percentage points
+A2,B0,0,strict_balanced_accuracy,0.009980615558997319,0.9980615558997319,percentage points
+A2,B0,1,strict_balanced_accuracy,0.006234181843578268,0.6234181843578268,percentage points
+A2,B0,2,strict_balanced_accuracy,0.009330600398765432,0.9330600398765432,percentage points
+A2,B0,3,strict_balanced_accuracy,0.007601267457722383,0.7601267457722383,percentage points
+A2,B0,4,strict_balanced_accuracy,0.003248425860864157,0.3248425860864157,percentage points
+A2,B0,5,strict_balanced_accuracy,0.00588127461032395,0.588127461032395,percentage points
+A2,B0,6,strict_balanced_accuracy,-0.001672646849777526,-0.1672646849777526,percentage points
+A2,B0,7,strict_balanced_accuracy,0.006160869483955778,0.6160869483955778,percentage points
+A2,B0,8,strict_balanced_accuracy,0.005397187039959506,0.5397187039959506,percentage points
+A2,B0,9,strict_balanced_accuracy,0.01914635439096679,1.914635439096679,percentage points
+A2,B0,0,minority_recall,0.019829432257652213,1.9829432257652213,percentage points
+A2,B0,1,minority_recall,0.005709807433945335,0.5709807433945335,percentage points
+A2,B0,2,minority_recall,0.013887261221141367,1.3887261221141367,percentage points
+A2,B0,3,minority_recall,0.009831460158183591,0.9831460158183591,percentage points
+A2,B0,4,minority_recall,0.0026954177897574594,0.26954177897574594,percentage points
+A2,B0,5,minority_recall,0.002873226459546574,0.2873226459546574,percentage points
+A2,B0,6,minority_recall,-0.001303952112577389,-0.1303952112577389,percentage points
+A2,B0,7,minority_recall,0.013715843904523184,1.3715843904523184,percentage points
+A2,B0,8,minority_recall,-0.000288794763188438,-0.0288794763188438,percentage points
+A2,B0,9,minority_recall,0.01595143986448322,1.595143986448322,percentage points
+A2,B0,0,black_grass_recall,0.09433962264150941,9.433962264150942,percentage points
+A2,B0,1,black_grass_recall,0.0,0.0,percentage points
+A2,B0,2,black_grass_recall,0.07547169811320753,7.547169811320753,percentage points
+A2,B0,3,black_grass_recall,0.018867924528301883,1.8867924528301883,percentage points
+A2,B0,4,black_grass_recall,0.018867924528301883,1.8867924528301883,percentage points
+A2,B0,5,black_grass_recall,-0.018867924528301883,-1.8867924528301883,percentage points
+A2,B0,6,black_grass_recall,-0.018867924528301883,-1.8867924528301883,percentage points
+A2,B0,7,black_grass_recall,0.037735849056603765,3.7735849056603765,percentage points
+A2,B0,8,black_grass_recall,-0.037735849056603765,-3.7735849056603765,percentage points
+A2,B0,9,black_grass_recall,0.0,0.0,percentage points
+A2,B0,0,black_grass_precision,-0.02840909090909094,-2.840909090909094,percentage points
+A2,B0,1,black_grass_precision,0.08727272727272728,8.727272727272728,percentage points
+A2,B0,2,black_grass_precision,0.022264150943396288,2.226415094339629,percentage points
+A2,B0,3,black_grass_precision,0.034680134680134755,3.4680134680134755,percentage points
+A2,B0,4,black_grass_precision,0.05512393636699964,5.512393636699963,percentage points
+A2,B0,5,black_grass_precision,0.054487179487179516,5.448717948717952,percentage points
+A2,B0,6,black_grass_precision,-0.020000000000000018,-2.0000000000000018,percentage points
+A2,B0,7,black_grass_precision,-0.05177626606198027,-5.177626606198027,percentage points
+A2,B0,8,black_grass_precision,0.061919504643962786,6.191950464396278,percentage points
+A2,B0,9,black_grass_precision,0.15666666666666662,15.666666666666663,percentage points
+A2,B0,0,black_grass_f1,0.03483681701503483,3.4836817015034827,percentage points
+A2,B0,1,black_grass_f1,0.0431499460625675,4.31499460625675,percentage points
+A2,B0,2,black_grass_f1,0.049642791720095225,4.9642791720095225,percentage points
+A2,B0,3,black_grass_f1,0.026998961578400982,2.699896157840098,percentage points
+A2,B0,4,black_grass_f1,0.036647314949201704,3.6647314949201704,percentage points
+A2,B0,5,black_grass_f1,0.015652993870815757,1.5652993870815757,percentage points
+A2,B0,6,black_grass_f1,-0.01941747572815533,-1.9417475728155331,percentage points
+A2,B0,7,black_grass_f1,-0.005680776983690516,-0.5680776983690516,percentage points
+A2,B0,8,black_grass_f1,0.012937062937062982,1.2937062937062982,percentage points
+A2,B0,9,black_grass_f1,0.08076295214365492,8.076295214365492,percentage points
+A2,B0,0,bg_as_lsb,-4.0,-4.0,images
+A2,B0,1,bg_as_lsb,1.0,1.0,images
+A2,B0,2,bg_as_lsb,-3.0,-3.0,images
+A2,B0,3,bg_as_lsb,0.0,0.0,images
+A2,B0,4,bg_as_lsb,-2.0,-2.0,images
+A2,B0,5,bg_as_lsb,0.0,0.0,images
+A2,B0,6,bg_as_lsb,0.0,0.0,images
+A2,B0,7,bg_as_lsb,-1.0,-1.0,images
+A2,B0,8,bg_as_lsb,2.0,2.0,images
+A2,B0,9,bg_as_lsb,0.0,0.0,images
+A2,B0,0,lsb_as_bg,2.0,2.0,images
+A2,B0,1,lsb_as_bg,-5.0,-5.0,images
+A2,B0,2,lsb_as_bg,-2.0,-2.0,images
+A2,B0,3,lsb_as_bg,-1.0,-1.0,images
+A2,B0,4,lsb_as_bg,-3.0,-3.0,images
+A2,B0,5,lsb_as_bg,-2.0,-2.0,images
+A2,B0,6,lsb_as_bg,1.0,1.0,images
+A2,B0,7,lsb_as_bg,4.0,4.0,images
+A2,B0,8,lsb_as_bg,-2.0,-2.0,images
+A2,B0,9,lsb_as_bg,-9.0,-9.0,images
+A3,C0,0,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A3,C0,1,val_accuracy,0.0,0.0,percentage points
+A3,C0,2,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A3,C0,3,val_accuracy,0.0,0.0,percentage points
+A3,C0,4,val_accuracy,0.002105263157894721,0.21052631578947212,percentage points
+A3,C0,5,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A3,C0,6,val_accuracy,0.004210526315789442,0.42105263157894424,percentage points
+A3,C0,7,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A3,C0,8,val_accuracy,0.002105263157894721,0.21052631578947212,percentage points
+A3,C0,9,val_accuracy,0.004210526315789553,0.42105263157895534,percentage points
+A3,C0,0,val_macro_f1,-0.0002448567555055625,-0.024485675550556252,percentage points
+A3,C0,1,val_macro_f1,0.0008126079772472483,0.08126079772472483,percentage points
+A3,C0,2,val_macro_f1,0.00018421472117680082,0.018421472117680082,percentage points
+A3,C0,3,val_macro_f1,0.0009731707533240375,0.09731707533240375,percentage points
+A3,C0,4,val_macro_f1,0.0018635449232274892,0.18635449232274892,percentage points
+A3,C0,5,val_macro_f1,0.0016086334680569525,0.16086334680569525,percentage points
+A3,C0,6,val_macro_f1,0.004983614626338451,0.49836146263384506,percentage points
+A3,C0,7,val_macro_f1,0.0019089051269127744,0.19089051269127744,percentage points
+A3,C0,8,val_macro_f1,0.002699354768482154,0.2699354768482154,percentage points
+A3,C0,9,val_macro_f1,0.005854916669671972,0.5854916669671972,percentage points
+A3,C0,0,val_balanced_accuracy,-0.001143879651313573,-0.1143879651313573,percentage points
+A3,C0,1,val_balanced_accuracy,0.00017292917315148149,0.01729291731514815,percentage points
+A3,C0,2,val_balanced_accuracy,-0.0008903987951823789,-0.08903987951823789,percentage points
+A3,C0,3,val_balanced_accuracy,-0.0007875115517408382,-0.07875115517408382,percentage points
+A3,C0,4,val_balanced_accuracy,-0.000994850237633571,-0.0994850237633571,percentage points
+A3,C0,5,val_balanced_accuracy,2.154993693226359e-05,0.002154993693226359,percentage points
+A3,C0,6,val_balanced_accuracy,0.0040433970074387204,0.40433970074387204,percentage points
+A3,C0,7,val_balanced_accuracy,0.0008090614886731018,0.08090614886731018,percentage points
+A3,C0,8,val_balanced_accuracy,0.0019691922006733753,0.19691922006733753,percentage points
+A3,C0,9,val_balanced_accuracy,0.007091248351822732,0.7091248351822732,percentage points
+A3,C0,0,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A3,C0,1,strict_accuracy,0.0,0.0,percentage points
+A3,C0,2,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A3,C0,3,strict_accuracy,0.0,0.0,percentage points
+A3,C0,4,strict_accuracy,0.0022321428571429047,0.22321428571429047,percentage points
+A3,C0,5,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A3,C0,6,strict_accuracy,0.0044642857142858094,0.44642857142858094,percentage points
+A3,C0,7,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A3,C0,8,strict_accuracy,0.0022321428571429047,0.22321428571429047,percentage points
+A3,C0,9,strict_accuracy,0.004464285714285698,0.44642857142856984,percentage points
+A3,C0,0,strict_macro_f1,-0.00018883430616600805,-0.018883430616600805,percentage points
+A3,C0,1,strict_macro_f1,0.0007582930477029182,0.07582930477029182,percentage points
+A3,C0,2,strict_macro_f1,8.61361294182128e-05,0.00861361294182128,percentage points
+A3,C0,3,strict_macro_f1,0.0009171007811998866,0.09171007811998866,percentage points
+A3,C0,4,strict_macro_f1,0.0017315648165961983,0.17315648165961983,percentage points
+A3,C0,5,strict_macro_f1,0.0015916481928271997,0.15916481928271997,percentage points
+A3,C0,6,strict_macro_f1,0.005250010359419743,0.5250010359419743,percentage points
+A3,C0,7,strict_macro_f1,0.0018799239400317802,0.18799239400317802,percentage points
+A3,C0,8,strict_macro_f1,0.0029477431977410484,0.29477431977410484,percentage points
+A3,C0,9,strict_macro_f1,0.0062407083445730205,0.624070834457302,percentage points
+A3,C0,0,strict_balanced_accuracy,-0.0011221691246054988,-0.11221691246054988,percentage points
+A3,C0,1,strict_balanced_accuracy,7.159836182935031e-05,0.007159836182935031,percentage points
+A3,C0,2,strict_balanced_accuracy,-0.0010457744400277358,-0.10457744400277358,percentage points
+A3,C0,3,strict_balanced_accuracy,-0.000841556385264286,-0.0841556385264286,percentage points
+A3,C0,4,strict_balanced_accuracy,-0.0011563366732451064,-0.11563366732451064,percentage points
+A3,C0,5,strict_balanced_accuracy,-3.2494896590962163e-05,-0.0032494896590962163,percentage points
+A3,C0,6,strict_balanced_accuracy,0.004294791573552725,0.42947915735527253,percentage points
+A3,C0,7,strict_balanced_accuracy,0.0008090614886732128,0.08090614886732128,percentage points
+A3,C0,8,strict_balanced_accuracy,0.0021546966869343542,0.21546966869343542,percentage points
+A3,C0,9,strict_balanced_accuracy,0.0075119348235508365,0.7511934823550837,percentage points
+A3,C0,0,minority_recall,-0.005942171036510624,-0.5942171036510624,percentage points
+A3,C0,1,minority_recall,0.0,0.0,percentage points
+A3,C0,2,minority_recall,-0.005390835579514697,-0.5390835579514697,percentage points
+A3,C0,3,minority_recall,-0.002144082332761532,-0.21440823327615322,percentage points
+A3,C0,4,minority_recall,-0.00753491791227634,-0.753491791227634,percentage points
+A3,C0,5,minority_recall,-0.002144082332761532,-0.21440823327615322,percentage points
+A3,C0,6,minority_recall,0.0032467532467531646,0.32467532467531646,percentage points
+A3,C0,7,minority_recall,0.0,0.0,percentage points
+A3,C0,8,minority_recall,0.002285245517403167,0.22852455174031672,percentage points
+A3,C0,9,minority_recall,0.011743178888379835,1.1743178888379835,percentage points
+A3,C0,0,black_grass_recall,-0.018867924528301883,-1.8867924528301883,percentage points
+A3,C0,1,black_grass_recall,0.0,0.0,percentage points
+A3,C0,2,black_grass_recall,-0.037735849056603765,-3.7735849056603765,percentage points
+A3,C0,3,black_grass_recall,-0.037735849056603765,-3.7735849056603765,percentage points
+A3,C0,4,black_grass_recall,-0.07547169811320753,-7.547169811320753,percentage points
+A3,C0,5,black_grass_recall,-0.037735849056603765,-3.7735849056603765,percentage points
+A3,C0,6,black_grass_recall,0.0,0.0,percentage points
+A3,C0,7,black_grass_recall,0.0,0.0,percentage points
+A3,C0,8,black_grass_recall,0.037735849056603765,3.7735849056603765,percentage points
+A3,C0,9,black_grass_recall,0.037735849056603765,3.7735849056603765,percentage points
+A3,C0,0,black_grass_precision,0.01800720288115243,1.8007202881152429,percentage points
+A3,C0,1,black_grass_precision,-0.01998299319727892,-1.998299319727892,percentage points
+A3,C0,2,black_grass_precision,0.01715686274509809,1.715686274509809,percentage points
+A3,C0,3,black_grass_precision,0.03208556149732622,3.208556149732622,percentage points
+A3,C0,4,black_grass_precision,0.04591836734693877,4.591836734693877,percentage points
+A3,C0,5,black_grass_precision,0.03525641025641024,3.525641025641024,percentage points
+A3,C0,6,black_grass_precision,0.038415366146458574,3.8415366146458574,percentage points
+A3,C0,7,black_grass_precision,0.0,0.0,percentage points
+A3,C0,8,black_grass_precision,0.020784313725490278,2.0784313725490278,percentage points
+A3,C0,9,black_grass_precision,0.0016666666666665941,0.1666666666666594,percentage points
+A3,C0,0,black_grass_f1,-0.0015082956259426794,-0.15082956259426794,percentage points
+A3,C0,1,black_grass_f1,-0.009124441855950405,-0.9124441855950405,percentage points
+A3,C0,2,black_grass_f1,-0.012185833968011983,-1.2185833968011983,percentage points
+A3,C0,3,black_grass_f1,-0.002849002849002913,-0.2849002849002913,percentage points
+A3,C0,4,black_grass_f1,-0.015470408346824893,-1.5470408346824893,percentage points
+A3,C0,5,black_grass_f1,-0.003394625176803223,-0.3394625176803223,percentage points
+A3,C0,6,black_grass_f1,0.018099547511312264,1.8099547511312264,percentage points
+A3,C0,7,black_grass_f1,0.0,0.0,percentage points
+A3,C0,8,black_grass_f1,0.02968633308439128,2.968633308439128,percentage points
+A3,C0,9,black_grass_f1,0.021147745842545307,2.1147745842545307,percentage points
+A3,C0,0,bg_as_lsb,1.0,1.0,images
+A3,C0,1,bg_as_lsb,1.0,1.0,images
+A3,C0,2,bg_as_lsb,2.0,2.0,images
+A3,C0,3,bg_as_lsb,2.0,2.0,images
+A3,C0,4,bg_as_lsb,4.0,4.0,images
+A3,C0,5,bg_as_lsb,2.0,2.0,images
+A3,C0,6,bg_as_lsb,0.0,0.0,images
+A3,C0,7,bg_as_lsb,1.0,1.0,images
+A3,C0,8,bg_as_lsb,-2.0,-2.0,images
+A3,C0,9,bg_as_lsb,-2.0,-2.0,images
+A3,C0,0,lsb_as_bg,-1.0,-1.0,images
+A3,C0,1,lsb_as_bg,1.0,1.0,images
+A3,C0,2,lsb_as_bg,-1.0,-1.0,images
+A3,C0,3,lsb_as_bg,-2.0,-2.0,images
+A3,C0,4,lsb_as_bg,-3.0,-3.0,images
+A3,C0,5,lsb_as_bg,-2.0,-2.0,images
+A3,C0,6,lsb_as_bg,-2.0,-2.0,images
+A3,C0,7,lsb_as_bg,0.0,0.0,images
+A3,C0,8,lsb_as_bg,-1.0,-1.0,images
+A3,C0,9,lsb_as_bg,1.0,1.0,images
+A4,C0,0,val_accuracy,0.0,0.0,percentage points
+A4,C0,1,val_accuracy,0.0,0.0,percentage points
+A4,C0,2,val_accuracy,0.002105263157894832,0.21052631578948322,percentage points
+A4,C0,3,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A4,C0,4,val_accuracy,0.0031578947368421373,0.31578947368421373,percentage points
+A4,C0,5,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A4,C0,6,val_accuracy,0.0,0.0,percentage points
+A4,C0,7,val_accuracy,0.001052631578947416,0.10526315789474161,percentage points
+A4,C0,8,val_accuracy,0.002105263157894721,0.21052631578947212,percentage points
+A4,C0,9,val_accuracy,0.004210526315789553,0.42105263157895534,percentage points
+A4,C0,0,val_macro_f1,0.00023428324058794026,0.023428324058794026,percentage points
+A4,C0,1,val_macro_f1,-0.00026596490206620693,-0.026596490206620693,percentage points
+A4,C0,2,val_macro_f1,0.0012207999146034432,0.12207999146034432,percentage points
+A4,C0,3,val_macro_f1,0.0020653293354430113,0.20653293354430113,percentage points
+A4,C0,4,val_macro_f1,0.002870302496804533,0.2870302496804533,percentage points
+A4,C0,5,val_macro_f1,0.0005467084138306433,0.05467084138306433,percentage points
+A4,C0,6,val_macro_f1,-0.0001439450662357178,-0.014394506623571779,percentage points
+A4,C0,7,val_macro_f1,0.0021040463648631658,0.21040463648631658,percentage points
+A4,C0,8,val_macro_f1,0.002532857632448371,0.2532857632448371,percentage points
+A4,C0,9,val_macro_f1,0.0059362895160886,0.59362895160886,percentage points
+A4,C0,0,val_balanced_accuracy,0.00111091740971625,0.111091740971625,percentage points
+A4,C0,1,val_balanced_accuracy,0.0011091239016549626,0.11091239016549626,percentage points
+A4,C0,2,val_balanced_accuracy,0.002622449199632837,0.2622449199632837,percentage points
+A4,C0,3,val_balanced_accuracy,0.0001702331136951285,0.01702331136951285,percentage points
+A4,C0,4,val_balanced_accuracy,-0.00035871792211195075,-0.035871792211195075,percentage points
+A4,C0,5,val_balanced_accuracy,0.0009577446654358557,0.09577446654358557,percentage points
+A4,C0,6,val_balanced_accuracy,-0.00037352171165483394,-0.037352171165483394,percentage points
+A4,C0,7,val_balanced_accuracy,0.0020668685670910403,0.20668685670910403,percentage points
+A4,C0,8,val_balanced_accuracy,0.0005771305694741713,0.05771305694741713,percentage points
+A4,C0,9,val_balanced_accuracy,0.009202904967703152,0.9202904967703152,percentage points
+A4,C0,0,strict_accuracy,0.0,0.0,percentage points
+A4,C0,1,strict_accuracy,0.0,0.0,percentage points
+A4,C0,2,strict_accuracy,0.0022321428571427937,0.22321428571427937,percentage points
+A4,C0,3,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A4,C0,4,strict_accuracy,0.0033482142857143016,0.33482142857143016,percentage points
+A4,C0,5,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A4,C0,6,strict_accuracy,0.0,0.0,percentage points
+A4,C0,7,strict_accuracy,0.0011160714285713969,0.11160714285713969,percentage points
+A4,C0,8,strict_accuracy,0.0022321428571429047,0.22321428571429047,percentage points
+A4,C0,9,strict_accuracy,0.004464285714285698,0.44642857142856984,percentage points
+A4,C0,0,strict_macro_f1,0.00010910052828283501,0.0109100528282835,percentage points
+A4,C0,1,strict_macro_f1,-0.000252841715822516,-0.025284171582251602,percentage points
+A4,C0,2,strict_macro_f1,0.0013502590421939908,0.13502590421939908,percentage points
+A4,C0,3,strict_macro_f1,0.0020628732868056554,0.20628732868056554,percentage points
+A4,C0,4,strict_macro_f1,0.002870858703155066,0.2870858703155066,percentage points
+A4,C0,5,strict_macro_f1,0.0005995577838858734,0.059955778388587344,percentage points
+A4,C0,6,strict_macro_f1,-0.00033045028951661504,-0.033045028951661504,percentage points
+A4,C0,7,strict_macro_f1,0.0020095905742647524,0.20095905742647524,percentage points
+A4,C0,8,strict_macro_f1,0.002670946516694195,0.2670946516694195,percentage points
+A4,C0,9,strict_macro_f1,0.0063931635233478445,0.6393163523347845,percentage points
+A4,C0,0,strict_balanced_accuracy,0.0009398315941587798,0.09398315941587798,percentage points
+A4,C0,1,strict_balanced_accuracy,0.0010348155070946108,0.10348155070946108,percentage points
+A4,C0,2,strict_balanced_accuracy,0.002698204559864248,0.2698204559864248,percentage points
+A4,C0,3,strict_balanced_accuracy,8.916586340990129e-05,0.00891658634099013,percentage points
+A4,C0,4,strict_balanced_accuracy,-0.0004188735464013549,-0.04188735464013549,percentage points
+A4,C0,5,strict_balanced_accuracy,0.0009307222486741873,0.09307222486741873,percentage points
+A4,C0,6,strict_balanced_accuracy,-0.0005814952243523575,-0.058149522435235745,percentage points
+A4,C0,7,strict_balanced_accuracy,0.001965537755768909,0.1965537755768909,percentage points
+A4,C0,8,strict_balanced_accuracy,0.0007001719075043766,0.07001719075043766,percentage points
+A4,C0,9,strict_balanced_accuracy,0.009721815826099434,0.9721815826099434,percentage points
+A4,C0,0,minority_recall,0.002285245517403056,0.22852455174030561,percentage points
+A4,C0,1,minority_recall,0.0026954177897574594,0.26954177897574594,percentage points
+A4,C0,2,minority_recall,0.0026954177897574594,0.26954177897574594,percentage points
+A4,C0,3,minority_recall,-0.001592746875765827,-0.1592746875765827,percentage points
+A4,C0,4,minority_recall,-0.00753491791227634,-0.753491791227634,percentage points
+A4,C0,5,minority_recall,0.0005513354569957052,0.05513354569957052,percentage points
+A4,C0,6,minority_recall,-0.002144082332761532,-0.21440823327615322,percentage points
+A4,C0,7,minority_recall,0.0032467532467531646,0.32467532467531646,percentage points
+A4,C0,8,minority_recall,-0.0026954177897572373,-0.26954177897572373,percentage points
+A4,C0,9,minority_recall,0.017544186740249046,1.7544186740249046,percentage points
+A4,C0,0,black_grass_recall,0.037735849056603765,3.7735849056603765,percentage points
+A4,C0,1,black_grass_recall,0.018867924528301883,1.8867924528301883,percentage points
+A4,C0,2,black_grass_recall,0.018867924528301883,1.8867924528301883,percentage points
+A4,C0,3,black_grass_recall,-0.05660377358490565,-5.660377358490565,percentage points
+A4,C0,4,black_grass_recall,-0.07547169811320753,-7.547169811320753,percentage points
+A4,C0,5,black_grass_recall,-0.018867924528301883,-1.8867924528301883,percentage points
+A4,C0,6,black_grass_recall,-0.037735849056603765,-3.7735849056603765,percentage points
+A4,C0,7,black_grass_recall,0.0,0.0,percentage points
+A4,C0,8,black_grass_recall,-0.018867924528301883,-1.8867924528301883,percentage points
+A4,C0,9,black_grass_recall,0.05660377358490565,5.660377358490565,percentage points
+A4,C0,0,black_grass_precision,-0.048319327731092376,-4.831932773109237,percentage points
+A4,C0,1,black_grass_precision,-0.03799019607843135,-3.799019607843135,percentage points
+A4,C0,2,black_grass_precision,-0.01664816870144281,-1.6648168701442811,percentage points
+A4,C0,3,black_grass_precision,0.05009276437847865,5.0092764378478645,percentage points
+A4,C0,4,black_grass_precision,0.06547619047619047,6.547619047619047,percentage points
+A4,C0,5,black_grass_precision,0.01692307692307682,1.6923076923076819,percentage points
+A4,C0,6,black_grass_precision,-0.0024009603841536054,-0.24009603841536054,percentage points
+A4,C0,7,black_grass_precision,-0.018099547511312153,-1.8099547511312153,percentage points
+A4,C0,8,black_grass_precision,0.03872340425531917,3.872340425531917,percentage points
+A4,C0,9,black_grass_precision,-0.01602564102564108,-1.602564102564108,percentage points
+A4,C0,0,black_grass_f1,-0.0056457304163725075,-0.5645730416372507,percentage points
+A4,C0,1,black_grass_f1,-0.007616146230007725,-0.7616146230007725,percentage points
+A4,C0,2,black_grass_f1,0.0014513788098694524,0.14513788098694524,percentage points
+A4,C0,3,black_grass_f1,-0.004357298474945592,-0.43572984749455923,percentage points
+A4,C0,4,black_grass_f1,-0.006540103551639476,-0.6540103551639476,percentage points
+A4,C0,5,black_grass_f1,-0.0016643550624132475,-0.16643550624132475,percentage points
+A4,C0,6,black_grass_f1,-0.0211161387631974,-2.11161387631974,percentage points
+A4,C0,7,black_grass_f1,-0.00879120879120876,-0.879120879120876,percentage points
+A4,C0,8,black_grass_f1,0.007378640776698919,0.7378640776698919,percentage points
+A4,C0,9,black_grass_f1,0.022442244224422314,2.2442244224422314,percentage points
+A4,C0,0,bg_as_lsb,-1.0,-1.0,images
+A4,C0,1,bg_as_lsb,-1.0,-1.0,images
+A4,C0,2,bg_as_lsb,-1.0,-1.0,images
+A4,C0,3,bg_as_lsb,2.0,2.0,images
+A4,C0,4,bg_as_lsb,4.0,4.0,images
+A4,C0,5,bg_as_lsb,0.0,0.0,images
+A4,C0,6,bg_as_lsb,2.0,2.0,images
+A4,C0,7,bg_as_lsb,1.0,1.0,images
+A4,C0,8,bg_as_lsb,1.0,1.0,images
+A4,C0,9,bg_as_lsb,-3.0,-3.0,images
+A4,C0,0,lsb_as_bg,3.0,3.0,images
+A4,C0,1,lsb_as_bg,2.0,2.0,images
+A4,C0,2,lsb_as_bg,1.0,1.0,images
+A4,C0,3,lsb_as_bg,-3.0,-3.0,images
+A4,C0,4,lsb_as_bg,-4.0,-4.0,images
+A4,C0,5,lsb_as_bg,-1.0,-1.0,images
+A4,C0,6,lsb_as_bg,0.0,0.0,images
+A4,C0,7,lsb_as_bg,1.0,1.0,images
+A4,C0,8,lsb_as_bg,-2.0,-2.0,images
+A4,C0,9,lsb_as_bg,2.0,2.0,images

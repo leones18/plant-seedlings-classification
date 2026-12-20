@@ -1,0 +1,5 @@
+model,arm,baseline,overfitting,underfitting_signs
+efficientnet_b0,D1,A2,not distinguishable,False
+efficientnet_b0,D2,A2,not distinguishable,False
+convnext_tiny,D3,C0,not distinguishable,False
+convnext_tiny,D4,C0,not distinguishable,False

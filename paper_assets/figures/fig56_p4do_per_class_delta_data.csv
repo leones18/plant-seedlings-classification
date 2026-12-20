@@ -1,0 +1,145 @@
+arm,class,metric,delta
+D1,Black-grass,precision,0.004696126211109597
+D2,Black-grass,precision,-0.008269360190162556
+D3,Black-grass,precision,0.002310136554678821
+D4,Black-grass,precision,-0.00873999702194972
+D1,Charlock,precision,0.0
+D2,Charlock,precision,0.0
+D3,Charlock,precision,0.0012658227848101333
+D4,Charlock,precision,0.0012658227848101333
+D1,Cleavers,precision,0.0
+D2,Cleavers,precision,0.0
+D3,Cleavers,precision,0.0
+D4,Cleavers,precision,0.0
+D1,Common Chickweed,precision,0.0031029754577371893
+D2,Common Chickweed,precision,0.004670179629121196
+D3,Common Chickweed,precision,-2.569896772475211e-05
+D4,Common Chickweed,precision,0.004767007605559925
+D1,Common wheat,precision,0.002272727272727315
+D2,Common wheat,precision,-0.0023082817069866035
+D3,Common wheat,precision,0.0020008596604341733
+D4,Common wheat,precision,0.0014318224736011853
+D1,Fat Hen,precision,-0.0009987113402062375
+D2,Fat Hen,precision,0.004145189003436411
+D3,Fat Hen,precision,-0.001052631578947305
+D4,Fat Hen,precision,-0.0031144872490503905
+D1,Loose Silky-bent,precision,0.00309811570572871
+D2,Loose Silky-bent,precision,-0.008725050586268823
+D3,Loose Silky-bent,precision,-2.7215443215822255e-05
+D4,Loose Silky-bent,precision,0.001393769610211093
+D1,Maize,precision,0.0
+D2,Maize,precision,-0.0022222222222222365
+D3,Maize,precision,-0.002272727272727093
+D4,Maize,precision,-0.004497298567065933
+D1,Scentless Mayweed,precision,-0.0009152070088678244
+D2,Scentless Mayweed,precision,-0.004431186922083441
+D3,Scentless Mayweed,precision,0.0008974463571835845
+D4,Scentless Mayweed,precision,8.144091569040057e-05
+D1,Shepherds Purse,precision,-0.0021276595744680327
+D2,Shepherds Purse,precision,-0.0021276595744680327
+D3,Shepherds Purse,precision,0.0021276595744680327
+D4,Shepherds Purse,precision,0.0021276595744680327
+D1,Small-flowered Cranesbill,precision,0.0
+D2,Small-flowered Cranesbill,precision,0.0
+D3,Small-flowered Cranesbill,precision,0.0
+D4,Small-flowered Cranesbill,precision,0.0
+D1,Sugar beet,precision,-3.3300033300043275e-05
+D2,Sugar beet,precision,-0.007725607725607708
+D3,Sugar beet,precision,0.0
+D4,Sugar beet,precision,3.3300033300043275e-05
+D1,Black-grass,recall,0.009433962264150941
+D2,Black-grass,recall,-0.02452830188679256
+D3,Black-grass,recall,0.0
+D4,Black-grass,recall,0.0
+D1,Charlock,recall,0.0
+D2,Charlock,recall,-0.0012820512820512775
+D3,Charlock,recall,0.0
+D4,Charlock,recall,0.0
+D1,Cleavers,recall,0.0
+D2,Cleavers,recall,0.0
+D3,Cleavers,recall,0.0
+D4,Cleavers,recall,0.0
+D1,Common Chickweed,recall,-0.0024590163934424814
+D2,Common Chickweed,recall,-0.003278688524590123
+D3,Common Chickweed,recall,0.0
+D4,Common Chickweed,recall,0.0
+D1,Common wheat,recall,0.0
+D2,Common wheat,recall,0.0
+D3,Common wheat,recall,0.002272727272727315
+D4,Common wheat,recall,-0.004545454545454519
+D1,Fat Hen,recall,0.001052631578947305
+D2,Fat Hen,recall,-0.0010526315789475271
+D3,Fat Hen,recall,0.001052631578947305
+D4,Fat Hen,recall,0.001052631578947305
+D1,Loose Silky-bent,recall,0.003816793893129722
+D2,Loose Silky-bent,recall,-0.003053435114503733
+D3,Loose Silky-bent,recall,0.0
+D4,Loose Silky-bent,recall,-0.004580152671755822
+D1,Maize,recall,0.0
+D2,Maize,recall,0.0
+D3,Maize,recall,0.002272727272727315
+D4,Maize,recall,0.006818181818181834
+D1,Scentless Mayweed,recall,0.0009708737864076999
+D2,Scentless Mayweed,recall,0.005825242718446533
+D3,Scentless Mayweed,recall,-0.0009708737864076999
+D4,Scentless Mayweed,recall,0.003883495145631133
+D1,Shepherds Purse,recall,-0.0021739130434781373
+D2,Shepherds Purse,recall,-0.006521739130434745
+D3,Shepherds Purse,recall,0.0021739130434781373
+D4,Shepherds Purse,recall,0.0021739130434781373
+D1,Small-flowered Cranesbill,recall,0.0
+D2,Small-flowered Cranesbill,recall,0.0
+D3,Small-flowered Cranesbill,recall,0.0
+D4,Small-flowered Cranesbill,recall,0.0
+D1,Sugar beet,recall,0.0
+D2,Sugar beet,recall,0.0
+D3,Sugar beet,recall,0.0
+D4,Sugar beet,recall,0.0
+D1,Black-grass,f1,0.007042420595970378
+D2,Black-grass,f1,-0.01685604250652195
+D3,Black-grass,f1,0.0010474292695140663
+D4,Black-grass,f1,-0.004520328493921255
+D1,Charlock,f1,0.0
+D2,Charlock,f1,-0.000645161290322549
+D3,Charlock,f1,0.0006369426751591245
+D4,Charlock,f1,0.0006369426751591245
+D1,Cleavers,f1,0.0
+D2,Cleavers,f1,0.0
+D3,Cleavers,f1,0.0
+D4,Cleavers,f1,0.0
+D1,Common Chickweed,f1,0.00035523890818200954
+D2,Common Chickweed,f1,0.0007367431494949006
+D3,Common Chickweed,f1,-6.5424269577452066e-06
+D4,Common Chickweed,f1,0.0024125443600961916
+D1,Common wheat,f1,0.001123301985370917
+D2,Common wheat,f1,-0.0011216374137722473
+D3,Common wheat,f1,0.002200254557362502
+D4,Common wheat,f1,-0.0013962992256709716
+D1,Fat Hen,f1,1.644782403953382e-05
+D2,Fat Hen,f1,0.0015540578273812722
+D3,Fat Hen,f1,1.1198208286655742e-05
+D4,Fat Hen,f1,-0.0010360971874130431
+D1,Loose Silky-bent,f1,0.0034390691637746773
+D2,Loose Silky-bent,f1,-0.006003657525508244
+D3,Loose Silky-bent,f1,-2.6904966487273363e-05
+D4,Loose Silky-bent,f1,-0.001597367081544121
+D1,Maize,f1,0.0
+D2,Maize,f1,-0.0011235955056179137
+D3,Maize,f1,5.285412262145961e-05
+D4,Maize,f1,0.0012016923694838644
+D1,Scentless Mayweed,f1,1.878504514185586e-05
+D2,Scentless Mayweed,f1,0.0006078292074440661
+D3,Scentless Mayweed,f1,-1.379806553858387e-05
+D4,Scentless Mayweed,f1,0.001969670485046926
+D1,Shepherds Purse,f1,-0.0021741699161055283
+D2,Shepherds Purse,f1,-0.004396392138327654
+D3,Shepherds Purse,f1,0.002198589940525464
+D4,Shepherds Purse,f1,0.002198589940525464
+D1,Small-flowered Cranesbill,f1,0.0
+D2,Small-flowered Cranesbill,f1,0.0
+D3,Small-flowered Cranesbill,f1,0.0
+D4,Small-flowered Cranesbill,f1,0.0
+D1,Sugar beet,f1,-8.323955193012544e-06
+D2,Sugar beet,f1,-0.0038539912543708033
+D3,Sugar beet,f1,0.0
+D4,Sugar beet,f1,8.323955193012544e-06

@@ -1,0 +1,67 @@
+{
+ "efficientnet_b0": {
+  "runs": 20,
+  "expected_run_minutes": 16.6,
+  "conservative_run_minutes": 18.2,
+  "expected_session_hours": 5.73,
+  "conservative_session_hours": 6.34,
+  "observed_phase4b_session_hours": 5.59,
+  "basis": {
+   "n": 20,
+   "wall_mean_s": 974.2,
+   "wall_max_s": 1058.6,
+   "epochs_mean": 28.3,
+   "epochs_max": 30,
+   "epoch_s_mean": 33.9,
+   "epoch_s_max": 34.8,
+   "overhead_s": 15.2
+  },
+  "assumed_expected_epochs": 29
+ },
+ "convnext_tiny": {
+  "runs": 20,
+  "expected_run_minutes": 13.5,
+  "conservative_run_minutes": 17.3,
+  "expected_session_hours": 4.69,
+  "conservative_session_hours": 6.04,
+  "observed_phase4b_session_hours": 4.51,
+  "basis": {
+   "n": 20,
+   "wall_mean_s": 781.3,
+   "wall_max_s": 977.7,
+   "epochs_mean": 24.1,
+   "epochs_max": 30,
+   "epoch_s_mean": 31.8,
+   "epoch_s_max": 33.0,
+   "overhead_s": 14.1
+  },
+  "assumed_expected_epochs": 25
+ },
+ "fixed_session_cost_minutes": {
+  "expected_min": 11.6,
+  "conservative_min": 16
+ },
+ "gpu_hours_needed": {
+  "expected_session_hours": 10.42,
+  "conservative_session_hours": 12.38
+ },
+ "margin_against_12h_session_limit": {
+  "efficientnet_b0": {
+   "expected_h": 6.27,
+   "conservative_h": 5.66
+  },
+  "convnext_tiny": {
+   "expected_h": 7.31,
+   "conservative_h": 5.96
+  }
+ },
+ "kaggle_quota": "not queried by this fork (no Kaggle access); compare gpu_hours_needed with the weekly quota before launching",
+ "wall_clock_hours_including_queue": {
+  "parallel_expected": 6.0,
+  "parallel_conservative_incl_queue_4_5h": 10.8,
+  "sequential_expected": 10.9,
+  "sequential_conservative_incl_queue_4_5h_each": 21.4,
+  "assumptions": "expected: queue 0.25 h per session; conservative: 4.5 h queue per session (worst case seen in Phase 4)"
+ },
+ "note": "The 12 h limit is per session; the notebooks start no new run after 11 h; an unfinished session is resumed from its saved output (verified runs are copied). Two parallel sessions use both of Kaggle's 2 concurrent batch GPU sessions."
+}

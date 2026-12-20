@@ -1,0 +1,20 @@
+{
+  "threshold": 0.95,
+  "n_images": 4750,
+  "n_excluded": 419,
+  "digest_sha256": "d77d2dc44663a7055c1e874d10d5ad276156a470319ad31d3f8016e42db6b77d",
+  "embeddings_file": "embeddings.npy",
+  "per_class": {
+    "Black-grass": 27,
+    "Charlock": 2,
+    "Cleavers": 8,
+    "Common Chickweed": 118,
+    "Common wheat": 7,
+    "Fat Hen": 24,
+    "Loose Silky-bent": 107,
+    "Scentless Mayweed": 6,
+    "Shepherds Purse": 18,
+    "Small-flowered Cranesbill": 72,
+    "Sugar beet": 30
+  }
+}

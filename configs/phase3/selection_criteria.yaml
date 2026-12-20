@@ -1,0 +1,18 @@
+# Phase 3 selection criteria - fixed on 2026-11-28 and approved by the project owner BEFORE any full Phase-3 run exists
+# (one change on approval: improvement in 2 of 3 seeds instead of all 3). Practical decision rules, NOT significance tests.
+# They are applied mechanically by plant_seedlings.phase3.apply_selection. All metrics are validation metrics of the
+# best checkpoint (monitor val_macro_f1); mean over the seeds; deltas are paired by seed against B0.
+baseline: B0
+seeds: [0, 1, 2]
+primary_metric: val_macro_f1       # full validation set (950 images)
+min_mean_gain: 0.0025              # +0.25 points; B0 seed SD is 0.17 points, one image is about 0.1 points
+min_positive_seeds: 2              # the paired gain must be > 0 in at least two of the three seeds
+max_accuracy_drop: 0.005           # mean accuracy may not fall by more than 0.5 points
+min_strict_gain: 0.0               # mean macro-F1 on the strict subset (896) may not fall
+# Between two qualifying strategies: if their primary means differ by less than min_mean_gain, the higher mean
+# Black-grass F1 wins, then the order below (weighted loss first: every training image is still seen in each epoch).
+tie_metric: black_grass_f1
+# Always reported next to the decision (paired per seed), but not decisive:
+# minority_recall, black_grass_recall, black_grass_precision, black_grass_f1
+preference: [B1, B2]
+# B3 (best strategy on ConvNeXt-Tiny, lr 1e-4) is proposed only if a strategy qualifies.

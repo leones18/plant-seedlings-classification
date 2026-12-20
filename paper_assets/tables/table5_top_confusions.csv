@@ -1,0 +1,21 @@
+model,true_class,predicted_class,count_3_seeds,mean_per_run,percent_of_true_class
+simple_cnn,Black-grass,Loose Silky-bent,52,17.333333333333332,32.70440251572327
+simple_cnn,Shepherds Purse,Scentless Mayweed,22,7.333333333333333,15.942028985507244
+simple_cnn,Shepherds Purse,Common Chickweed,21,7.0,15.217391304347828
+simple_cnn,Loose Silky-bent,Black-grass,10,3.3333333333333335,2.5445292620865136
+simple_cnn,Scentless Mayweed,Shepherds Purse,8,2.6666666666666665,2.5889967637540456
+resnet18,Black-grass,Loose Silky-bent,25,8.333333333333334,15.723270440251572
+resnet18,Loose Silky-bent,Black-grass,22,7.333333333333333,5.597964376590331
+resnet18,Black-grass,Common wheat,4,1.3333333333333333,2.515723270440252
+resnet18,Scentless Mayweed,Common Chickweed,3,1.0,0.9708737864077669
+resnet18,Common wheat,Fat Hen,3,1.0,2.272727272727273
+efficientnet_b0,Black-grass,Loose Silky-bent,16,5.333333333333333,10.062893081761008
+efficientnet_b0,Loose Silky-bent,Black-grass,13,4.333333333333333,3.307888040712468
+efficientnet_b0,Shepherds Purse,Scentless Mayweed,3,1.0,2.1739130434782608
+efficientnet_b0,Maize,Common wheat,3,1.0,2.272727272727273
+efficientnet_b0,Common Chickweed,Scentless Mayweed,3,1.0,0.819672131147541
+convnext_tiny,Black-grass,Loose Silky-bent,13,4.333333333333333,8.176100628930817
+convnext_tiny,Loose Silky-bent,Black-grass,7,2.3333333333333335,1.7811704834605597
+convnext_tiny,Scentless Mayweed,Common Chickweed,4,1.3333333333333333,1.2944983818770228
+convnext_tiny,Fat Hen,Sugar beet,4,1.3333333333333333,1.4035087719298245
+convnext_tiny,Sugar beet,Common Chickweed,3,1.0,1.2987012987012987

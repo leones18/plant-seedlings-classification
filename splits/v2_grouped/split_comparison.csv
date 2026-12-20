@@ -1,0 +1,13 @@
+label,old_train,old_val,new_train,new_val,moved_to_val,moved_to_train
+Black-grass,210,53,210,53,0,0
+Charlock,312,78,312,78,0,0
+Cleavers,229,58,229,58,0,0
+Common Chickweed,489,122,489,122,10,10
+Common wheat,177,44,177,44,0,0
+Fat Hen,380,95,380,95,0,0
+Loose Silky-bent,523,131,523,131,3,3
+Maize,177,44,177,44,0,0
+Scentless Mayweed,413,103,413,103,1,1
+Shepherds Purse,185,46,185,46,0,0
+Small-flowered Cranesbill,397,99,397,99,4,4
+Sugar beet,308,77,308,77,0,0

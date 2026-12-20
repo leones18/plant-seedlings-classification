@@ -1,0 +1,79 @@
+{
+ "efficientnet_b0": {
+  "runs": 20,
+  "expected_run_minutes": 14.6,
+  "conservative_run_minutes": 16.6,
+  "expected_session_hours": 5.18,
+  "conservative_session_hours": 6.04,
+  "basis": {
+   "n": 20,
+   "wall_mean_s": 848.5,
+   "wall_max_s": 965.5,
+   "epochs_mean": 27.9,
+   "epochs_max": 30,
+   "epoch_s_mean": 29.8,
+   "epoch_s_max": 31.7,
+   "overhead_s": 13.7
+  },
+  "assumed_expected_epochs": 29
+ },
+ "convnext_tiny": {
+  "runs": 20,
+  "expected_run_minutes": 14.9,
+  "conservative_run_minutes": 19.1,
+  "expected_session_hours": 5.26,
+  "conservative_session_hours": 6.86,
+  "basis": {
+   "n": 27,
+   "wall_mean_s": 869.9,
+   "wall_max_s": 1100.9,
+   "epochs_mean": 26.3,
+   "epochs_max": 30,
+   "epoch_s_mean": 32.5,
+   "epoch_s_max": 36.4,
+   "overhead_s": 14.8
+  },
+  "assumed_expected_epochs": 27
+ },
+ "fixed_session_cost_minutes": {
+  "expected_min": 18,
+  "conservative_min": 30
+ },
+ "gpu_hours_needed": {
+  "expected_session_hours": 10.44,
+  "conservative_session_hours": 12.9
+ },
+ "kaggle_limits_checked_read_only": {
+  "command": ".venv/bin/kaggle quota",
+  "gpu_used_h": 0.0,
+  "gpu_remaining_h": 30.0,
+  "gpu_total_h": 30.0,
+  "reset": "2026-12-26T00:00:00+00:00",
+  "session_limit_h": 12,
+  "output_limit_gb": 20,
+  "concurrent_batch_gpu_sessions": 2,
+  "tpu_remaining_h": 20.0
+ },
+ "margin_against_quota": {
+  "expected_h": 19.6,
+  "conservative_h": 17.1
+ },
+ "margin_against_12h_session_limit": {
+  "efficientnet_b0": {
+   "expected_h": 6.82,
+   "conservative_h": 5.96
+  },
+  "convnext_tiny": {
+   "expected_h": 6.74,
+   "conservative_h": 5.14
+  }
+ },
+ "wall_clock_hours_including_queue": {
+  "parallel_expected": 5.8,
+  "parallel_conservative_incl_queue_4_5h": 11.4,
+  "sequential_expected": 11.4,
+  "sequential_conservative_incl_queue_4_5h_each": 21.9,
+  "assumptions": "expected: queue 0.25 h per session; conservative: 4.5 h queue per session (worst case seen in Phase 4)"
+ },
+ "note": "The 12 h limit is per session, the notebooks stop starting new runs 11 h after the start; a session that does not finish is resumed from its saved output (verified runs are copied). Two parallel sessions use 2 of the max. 2 concurrent GPU sessions."
+}

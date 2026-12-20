@@ -1,0 +1,13 @@
+# Phase 4c, D2: EfficientNet-B0 + CutMix (A2) + classifier dropout p = 0.4 (timm drop_rate: the architecture's own functional dropout
+# after global average pooling, before the final linear layer; no layer is added, stochastic depth stays 0, label smoothing 0).
+# Everything else is inherited unchanged from ../phase4/a2_efficientnet_b0_cutmix.yaml (A2 has p = 0.0); the only differences to
+# the reference arm are model.dropout and the output flag that also stores the unmodified validation logits (calibration analysis,
+# no influence on training). p is fixed before any run (docs/phase4_dropout_plan.md); no sweep.
+_base_: ../phase4/a2_efficientnet_b0_cutmix.yaml
+experiment_name: d2_efficientnet_b0_cutmix_do040
+
+model:
+  dropout: 0.4
+
+output:
+  save_val_logits: true

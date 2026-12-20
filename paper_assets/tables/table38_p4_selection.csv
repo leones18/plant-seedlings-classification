@@ -1,0 +1,17 @@
+arm,baseline,criterion,observed,threshold,passed,arm_qualifies,fragile,selected_for_architecture
+A1,B0,mean_gain,0.002561904117370406,>= 0.0025,True,True,True,A2
+A1,B0,positive_seeds,8.0,>= 7 of 10,True,True,True,A2
+A1,B0,accuracy_guard,0.002421052631578946,>= -0.005,True,True,True,A2
+A1,B0,strict_guard,0.002955059300651164,>= 0.0,True,True,True,A2
+A2,B0,mean_gain,0.006642288233770166,>= 0.0025,True,True,False,A2
+A2,B0,positive_seeds,9.0,>= 7 of 10,True,True,False,A2
+A2,B0,accuracy_guard,0.005368421052631567,>= -0.005,True,True,False,A2
+A2,B0,strict_guard,0.00723645243307165,>= 0.0,True,True,False,A2
+A3,C0,mean_gain,0.002064410627893232,>= 0.0025,False,False,False,none (keep baseline)
+A3,C0,positive_seeds,9.0,>= 7 of 10,True,False,False,none (keep baseline)
+A3,C0,accuracy_guard,0.0016842105263158102,>= -0.005,True,False,False,none (keep baseline)
+A3,C0,strict_guard,0.0021214294503344,>= 0.0,True,False,False,none (keep baseline)
+A4,C0,mean_gain,0.0017100706946367784,>= 0.0025,False,False,False,none (keep baseline)
+A4,C0,positive_seeds,8.0,>= 7 of 10,True,False,False,none (keep baseline)
+A4,C0,accuracy_guard,0.0014736842105263492,>= -0.005,True,False,False,none (keep baseline)
+A4,C0,strict_guard,0.001748305795329108,>= 0.0,True,False,False,none (keep baseline)

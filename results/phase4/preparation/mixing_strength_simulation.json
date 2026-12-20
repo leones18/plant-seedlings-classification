@@ -1,0 +1,28 @@
+{
+ "mixup": {
+  "alpha": 0.2,
+  "prob": 1.0,
+  "mean_minor_share": 0.10085706544339125,
+  "median": 0.023491839832216928,
+  "p_minor_gt_0.05": 0.41702,
+  "p_minor_gt_0.1": 0.326005,
+  "p_minor_gt_0.25": 0.171365,
+  "p_minor_gt_0.4": 0.06373,
+  "mean_over_all_batches": 0.10085706544339125
+ },
+ "cutmix": {
+  "alpha": 1.0,
+  "prob": 0.5,
+  "mean_pasted_share_if_mixed": 0.3159185859109269,
+  "mean_unclipped_share": 0.5,
+  "median": 0.30078125,
+  "p_share_gt_0.1": 0.863,
+  "p_share_gt_0.25": 0.5979,
+  "p_share_gt_0.5": 0.17118333333333333,
+  "mean_pasted_share_all_batches": 0.15795929295546346,
+  "batches_mixed": 0.5
+ },
+ "mixup_alpha_0.4": {
+  "mean_minor_share": 0.16033942513816488
+ }
+}

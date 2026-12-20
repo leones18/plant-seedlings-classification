@@ -1,0 +1,15 @@
+# Phase 2, E3: EfficientNet-B0, ImageNet weights (timm tag efficientnet_b0.ra_in1k), full fine-tuning with a new
+# 12-class head. Everything except model and learning rate is inherited from base.yaml, i.e. identical to E1/E2
+# (pinned split v2d, input 224, augmentation, AdamW + cosine, batch 32, early stopping on val macro-F1).
+# The learning rate is chosen by the sweep {1e-3, 3e-4, 1e-4} (seed 0); 3e-4 is only the default.
+_base_: ../base.yaml
+experiment_name: e3_efficientnet_b0
+
+model:
+  name: efficientnet_b0
+  timm_name: efficientnet_b0.ra_in1k
+  pretrained: true
+  dropout: 0.0        # classifier dropout off, as for E2 (timm's default of 0.2 is not used)
+
+train:
+  lr: 0.0003

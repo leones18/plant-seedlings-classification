@@ -1,0 +1,137 @@
+{
+  "decisions": [
+    {
+      "model": "efficientnet_b0",
+      "decided": true,
+      "selected": "A2",
+      "verdicts": {
+        "A1": {
+          "mean_gain": 0.0025619041173704283,
+          "gain_per_seed": {
+            "0": 0.00020208771257612668,
+            "1": 0.00037820931872789565,
+            "2": 0.0004202139941928973,
+            "3": 0.004245578594473498,
+            "4": 0.0010775166198859765,
+            "5": -0.000890123069994031,
+            "6": 0.0015758072443913251,
+            "7": 0.0029994440045714166,
+            "8": -0.0009151604212903619,
+            "9": 0.01652546717616954
+          },
+          "tests": {
+            "mean_gain": true,
+            "positive_seeds": true,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": true,
+          "fragile": true
+        },
+        "A2": {
+          "mean_gain": 0.006642288233770189,
+          "gain_per_seed": {
+            "0": 0.006804653881680167,
+            "1": 0.008249539126666816,
+            "2": 0.008125818439672083,
+            "3": 0.006982235214221033,
+            "4": 0.004638670666377243,
+            "5": 0.005472819557917452,
+            "6": -0.0017708847599013922,
+            "7": 0.004079316894165519,
+            "8": 0.004295604392716923,
+            "9": 0.01954510892418604
+          },
+          "tests": {
+            "mean_gain": true,
+            "positive_seeds": true,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": true,
+          "fragile": false
+        }
+      }
+    },
+    {
+      "model": "convnext_tiny",
+      "decided": true,
+      "selected": null,
+      "verdicts": {
+        "A3": {
+          "mean_gain": 0.0020644106278932097,
+          "gain_per_seed": {
+            "0": -0.00024485675550567354,
+            "1": 0.0008126079772472483,
+            "2": 0.00018421472117646776,
+            "3": 0.0009731707533240375,
+            "4": 0.0018635449232276002,
+            "5": 0.0016086334680569525,
+            "6": 0.004983614626338451,
+            "7": 0.0019089051269126633,
+            "8": 0.002699354768482376,
+            "9": 0.005854916669671972
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": true,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": false,
+          "fragile": false
+        },
+        "A4": {
+          "mean_gain": 0.0017100706946367894,
+          "gain_per_seed": {
+            "0": 0.00023428324058794026,
+            "1": -0.00026596490206620693,
+            "2": 0.0012207999146033321,
+            "3": 0.0020653293354430113,
+            "4": 0.0028703024968046442,
+            "5": 0.0005467084138306433,
+            "6": -0.0001439450662357178,
+            "7": 0.0021040463648630547,
+            "8": 0.002532857632448593,
+            "9": 0.0059362895160886
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": true,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": false,
+          "fragile": false
+        }
+      }
+    }
+  ],
+  "missing": [],
+  "assumptions": "95 % interval of the mean paired difference: mean +/- t(0.975, n-1) * s / sqrt(n). It assumes that the per-seed differences are independent and approximately normally distributed (not testable with so few values). A seed only varies head initialisation, data order or sampling, augmentation and GPU non-determinism; the split and the 950 validation images are fixed, so the interval says nothing about new images. It is not adjusted for the many metrics and arms compared. The extension was decided after seeds 0-2 had been observed (supplementary, not preregistered; the interval for the new seeds 3-9 alone is shown as a sensitivity analysis). Checkpoints were selected on the same validation set. For seeds 0-2 the baselines come from an earlier Kaggle session than the balanced runs; for seeds 3-9 they share one session. Pairing is tighter for weighted loss (same sample order as the baseline of the seed) than for weighted sampling.",
+  "criteria": {
+    "baseline": "B0",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "primary_metric": "val_macro_f1",
+    "min_mean_gain": 0.0025,
+    "min_positive_seeds": 7,
+    "max_accuracy_drop": 0.005,
+    "min_strict_gain": 0.0,
+    "tie_metric": "black_grass_f1",
+    "preference": [
+      "A1",
+      "A2"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+# Phase 4, A4: convnext_tiny with CutMix (batch level, soft-target cross-entropy). Everything else is inherited
+# from the Phase-2 config of the baseline at its selected learning rate 0.0001, so that the unbalanced baseline runs (seeds
+# 0-9) are the comparison. alpha and the application probability are fixed before any run (docs/phase4_plan.md); no sweep.
+_base_: ../phase2/e4_convnext_tiny.yaml
+experiment_name: a4_convnext_tiny_cutmix
+
+train:
+  lr: 0.0001
+
+mixing:
+  method: cutmix
+  alpha: 1.0
+  prob: 0.5

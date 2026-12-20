@@ -1,0 +1,14 @@
+class,train,validation,strict_validation,total,val_share_percent
+Black-grass,210,53,49,263,20.2
+Charlock,312,78,78,390,20.0
+Cleavers,229,58,57,287,20.2
+Common Chickweed,489,122,114,611,20.0
+Common wheat,177,44,43,221,19.9
+Fat Hen,380,95,90,475,20.0
+Loose Silky-bent,523,131,113,654,20.0
+Maize,177,44,44,221,19.9
+Scentless Mayweed,413,103,103,516,20.0
+Shepherds Purse,185,46,42,231,19.9
+Small-flowered Cranesbill,397,99,92,496,20.0
+Sugar beet,308,77,71,385,20.0
+All classes,3800,950,896,4750,20.0

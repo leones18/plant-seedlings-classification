@@ -1,0 +1,65 @@
+{
+ "runs": [
+  {
+   "arm": "A1",
+   "model": "efficientnet_b0",
+   "method": "mixup",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "batches_per_epoch": 7,
+   "mixed_batches_total": 28,
+   "batches_total": 28,
+   "mean_lambda": 0.44735972217495945,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.01818181818181818,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true
+  },
+  {
+   "arm": "A2",
+   "model": "efficientnet_b0",
+   "method": "cutmix",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "batches_per_epoch": 7,
+   "mixed_batches_total": 16,
+   "batches_total": 28,
+   "mean_lambda": 0.7503336588541667,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.01818181818181818,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true
+  },
+  {
+   "arm": "A3",
+   "model": "convnext_tiny",
+   "method": "mixup",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "batches_per_epoch": 7,
+   "mixed_batches_total": 28,
+   "batches_total": 28,
+   "mean_lambda": 0.44735972217495945,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.28898225957049484,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true
+  },
+  {
+   "arm": "A4",
+   "model": "convnext_tiny",
+   "method": "cutmix",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "batches_per_epoch": 7,
+   "mixed_batches_total": 16,
+   "batches_total": 28,
+   "mean_lambda": 0.7503336588541667,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.2717948717948718,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true
+  }
+ ],
+ "overall": "PASS"
+}

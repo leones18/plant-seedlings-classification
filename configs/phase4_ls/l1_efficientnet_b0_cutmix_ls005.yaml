@@ -1,0 +1,12 @@
+# Phase 4b, L1: EfficientNet-B0 + CutMix (A2) + label smoothing epsilon = 0.05 (q = (1 - eps) * t + eps / K, K = 12; applied once, to the final target).
+# Everything else is inherited unchanged from ../phase4/a2_efficientnet_b0_cutmix.yaml; the only differences to the reference arm are train.label_smoothing and the
+# output flag that also stores the unmodified validation logits (calibration analysis, no influence on training). epsilon is
+# fixed before any run (docs/phase4_label_smoothing_plan.md); no sweep.
+_base_: ../phase4/a2_efficientnet_b0_cutmix.yaml
+experiment_name: l1_efficientnet_b0_cutmix_ls005
+
+train:
+  label_smoothing: 0.05
+
+output:
+  save_val_logits: true

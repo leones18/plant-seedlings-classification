@@ -1,0 +1,14 @@
+# Phase 4b, L3: ConvNeXt-Tiny baseline (C0, no mixing) + label smoothing epsilon = 0.05 (q = (1 - eps) * onehot + eps / K, K = 12).
+# Everything else is inherited unchanged from the Phase-2 ConvNeXt-Tiny config at its selected learning rate 0.0001, i.e. the
+# configuration of C0; the only differences to C0 are train.label_smoothing and the output flag that also stores the unmodified
+# validation logits (calibration analysis, no influence on training). epsilon is fixed before any run
+# (docs/phase4_label_smoothing_plan.md); no sweep.
+_base_: ../phase2/e4_convnext_tiny.yaml
+experiment_name: l3_convnext_tiny_ls005
+
+train:
+  lr: 0.0001
+  label_smoothing: 0.05
+
+output:
+  save_val_logits: true

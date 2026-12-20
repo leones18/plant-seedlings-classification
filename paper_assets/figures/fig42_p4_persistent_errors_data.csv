@@ -1,0 +1,90 @@
+filepath,true,wrong_B0_of_10,wrong_A1_of_10,wrong_A2_of_10,wrong_C0_of_10,wrong_A3_of_10,wrong_A4_of_10,wrong_of_60_runs,strict_subset,most_frequent_wrong_prediction,runs_with_that_prediction,mean_top_probability_when_wrong
+Black-grass/75ef53b3b.png,Black-grass,10,10,10,10,10,10,60,True,Loose Silky-bent,60,0.9899237723333333
+Cleavers/09da4f213.png,Cleavers,10,10,10,10,10,10,60,True,Common wheat,56,0.8249418505
+Cleavers/184e9eb16.png,Cleavers,10,10,10,10,10,10,60,True,Common Chickweed,60,0.9876320161666666
+Common Chickweed/ef255fde9.png,Common Chickweed,10,10,10,10,10,10,60,True,Scentless Mayweed,60,0.961202423
+Sugar beet/979a39f22.png,Sugar beet,9,10,10,10,10,10,59,True,Common Chickweed,35,0.7020414057627119
+Black-grass/da4f48653.png,Black-grass,9,10,9,10,10,10,58,True,Loose Silky-bent,58,0.9072894068965516
+Loose Silky-bent/b204c0ea0.png,Loose Silky-bent,10,10,6,10,10,10,56,True,Black-grass,56,0.9265633914285714
+Black-grass/c66bab8b6.png,Black-grass,9,7,10,4,6,3,39,True,Loose Silky-bent,39,0.8298333146153846
+Loose Silky-bent/e51811621.png,Loose Silky-bent,7,8,7,8,3,6,39,True,Black-grass,35,0.734402271025641
+Black-grass/ed4b42936.png,Black-grass,3,3,5,5,10,9,35,True,Loose Silky-bent,35,0.8108494628571428
+Loose Silky-bent/f9aca9f1f.png,Loose Silky-bent,5,4,3,7,8,8,35,True,Black-grass,35,0.6919571242857142
+Black-grass/dca86daba.png,Black-grass,5,4,3,8,7,6,33,True,Common wheat,33,0.8390817399999999
+Fat Hen/ba5c8f87f.png,Fat Hen,2,2,1,10,10,8,33,True,Sugar beet,30,0.8810081778787879
+Scentless Mayweed/a3290e2dc.png,Scentless Mayweed,7,4,7,6,3,4,31,True,Common Chickweed,31,0.8722394706451613
+Maize/4a1929689.png,Maize,8,6,0,5,3,0,22,True,Common wheat,22,0.8270834068181819
+Shepherds Purse/b886d79e6.png,Shepherds Purse,9,8,4,0,0,0,21,True,Scentless Mayweed,21,0.8359859257142856
+Loose Silky-bent/c5688e1f8.png,Loose Silky-bent,7,3,7,1,0,2,20,True,Black-grass,20,0.737216168
+Black-grass/a37d61200.png,Black-grass,3,2,2,2,3,3,15,True,Loose Silky-bent,15,0.6637227933333333
+Black-grass/a87fd277c.png,Black-grass,4,0,0,3,3,2,12,True,Loose Silky-bent,12,0.7631685408333332
+Black-grass/ac47ebc4d.png,Black-grass,4,3,2,1,1,1,12,True,Loose Silky-bent,12,0.6906549808333334
+Black-grass/a1cb5a321.png,Black-grass,2,1,0,2,1,5,11,True,Loose Silky-bent,11,0.7194374545454546
+Black-grass/db337c4e7.png,Black-grass,0,3,0,2,1,4,10,True,Common wheat,8,0.6808682909999999
+Loose Silky-bent/20df07699.png,Loose Silky-bent,4,1,4,0,0,0,9,True,Black-grass,9,0.6547887322222223
+Loose Silky-bent/6bbc3e3dd.png,Loose Silky-bent,2,5,2,0,0,0,9,True,Black-grass,9,0.7324588255555556
+Cleavers/ef4a36963.png,Cleavers,3,3,2,0,0,0,8,True,Sugar beet,8,0.8002282625
+Loose Silky-bent/2399027ab.png,Loose Silky-bent,1,4,1,1,1,0,8,True,Black-grass,8,0.5954894100000001
+Black-grass/e5f50d22a.png,Black-grass,1,0,0,2,3,1,7,True,Loose Silky-bent,7,0.6787637285714286
+Fat Hen/f605d4fb8.png,Fat Hen,0,7,0,0,0,0,7,True,Cleavers,7,0.6466680985714286
+Loose Silky-bent/ac6377773.png,Loose Silky-bent,1,0,0,2,0,3,6,True,Black-grass,6,0.6887096433333334
+Fat Hen/8a8b1f0fd.png,Fat Hen,3,1,1,0,0,0,5,True,Loose Silky-bent,4,0.567454892
+Black-grass/3b7266ac3.png,Black-grass,0,2,2,0,0,0,4,False,Loose Silky-bent,4,0.619429975
+Black-grass/88fceea2f.png,Black-grass,0,0,3,0,1,0,4,True,Loose Silky-bent,4,0.68066009
+Black-grass/fb487c5a4.png,Black-grass,1,2,1,0,0,0,4,True,Common wheat,2,0.5354253075000001
+Loose Silky-bent/48ed4a318.png,Loose Silky-bent,2,0,1,0,0,1,4,True,Black-grass,4,0.72116706
+Loose Silky-bent/c88c61e2b.png,Loose Silky-bent,2,0,1,1,0,0,4,True,Black-grass,4,0.6194579149999999
+Shepherds Purse/bd1e1acdd.png,Shepherds Purse,0,2,0,0,2,0,4,True,Scentless Mayweed,4,0.717871275
+Black-grass/37d85d833.png,Black-grass,2,0,1,0,0,0,3,True,Loose Silky-bent,3,0.69474226
+Black-grass/b937353c0.png,Black-grass,3,0,0,0,0,0,3,True,Loose Silky-bent,3,0.7978200833333333
+Black-grass/b9dfffe2a.png,Black-grass,0,2,0,1,0,0,3,True,Loose Silky-bent,3,0.5573569366666666
+Common wheat/0975602f4.png,Common wheat,2,0,1,0,0,0,3,True,Black-grass,2,0.6663986900000001
+Common wheat/373a8d06b.png,Common wheat,2,0,1,0,0,0,3,True,Black-grass,3,0.6910223000000001
+Common wheat/4a65b156c.png,Common wheat,0,3,0,0,0,0,3,True,Black-grass,3,0.6687325466666666
+Fat Hen/91c33cc1c.png,Fat Hen,1,0,0,2,0,0,3,True,Sugar beet,2,0.6980433333333332
+Loose Silky-bent/30512e18a.png,Loose Silky-bent,1,1,0,1,0,0,3,True,Black-grass,3,0.6134185666666666
+Loose Silky-bent/a34a04820.png,Loose Silky-bent,1,1,1,0,0,0,3,True,Common Chickweed,2,0.6749582733333334
+Scentless Mayweed/e850905dd.png,Scentless Mayweed,0,0,3,0,0,0,3,True,Common Chickweed,3,0.5835962666666666
+Black-grass/6182bd48c.png,Black-grass,0,1,0,0,1,0,2,True,Loose Silky-bent,2,0.6392831299999999
+Black-grass/d3c72d4c3.png,Black-grass,1,0,1,0,0,0,2,True,Common wheat,2,0.665995595
+Common Chickweed/56a3e134b.png,Common Chickweed,0,2,0,0,0,0,2,True,Common wheat,2,0.751918925
+Common Chickweed/e44eed3d0.png,Common Chickweed,2,0,0,0,0,0,2,True,Fat Hen,2,0.668812865
+Fat Hen/009004da3.png,Fat Hen,2,0,0,0,0,0,2,True,Black-grass,2,0.6614547
+Fat Hen/bbee46239.png,Fat Hen,1,1,0,0,0,0,2,True,Loose Silky-bent,1,0.56213036
+Loose Silky-bent/01ad79c2e.png,Loose Silky-bent,1,1,0,0,0,0,2,False,Black-grass,2,0.6543642000000001
+Loose Silky-bent/44f0c7749.png,Loose Silky-bent,0,1,1,0,0,0,2,True,Black-grass,2,0.5622427249999999
+Loose Silky-bent/70ea37ffc.png,Loose Silky-bent,2,0,0,0,0,0,2,True,Black-grass,2,0.6836719
+Loose Silky-bent/8bfc50c8e.png,Loose Silky-bent,1,0,0,0,0,1,2,True,Black-grass,2,0.66087302
+Maize/b273efc22.png,Maize,1,0,0,1,0,0,2,True,Common wheat,2,0.70165625
+Scentless Mayweed/1ab17251b.png,Scentless Mayweed,0,0,1,1,0,0,2,True,Common Chickweed,2,0.737694425
+Black-grass/5e65dbdd7.png,Black-grass,1,0,0,0,0,0,1,True,Loose Silky-bent,1,0.51557636
+Black-grass/675a6956e.png,Black-grass,0,1,0,0,0,0,1,True,Loose Silky-bent,1,0.5751096
+Charlock/de0e95661.png,Charlock,1,0,0,0,0,0,1,True,Common Chickweed,1,0.9005592
+Common Chickweed/2d4fc5fe9.png,Common Chickweed,0,1,0,0,0,0,1,True,Scentless Mayweed,1,0.4994664
+Common Chickweed/dd76f845f.png,Common Chickweed,0,0,0,1,0,0,1,True,Scentless Mayweed,1,0.5414371
+Common wheat/aa7edaf4c.png,Common wheat,0,0,0,1,0,0,1,True,Black-grass,1,0.93779194
+Fat Hen/85e6fa66d.png,Fat Hen,0,1,0,0,0,0,1,True,Common Chickweed,1,0.31492382
+Fat Hen/f18419d0c.png,Fat Hen,0,0,0,1,0,0,1,True,Charlock,1,0.38185728
+Loose Silky-bent/0bc960ef0.png,Loose Silky-bent,0,0,1,0,0,0,1,False,Black-grass,1,0.5636728
+Loose Silky-bent/2240f47fd.png,Loose Silky-bent,1,0,0,0,0,0,1,True,Black-grass,1,0.5230221
+Loose Silky-bent/299fcd56d.png,Loose Silky-bent,1,0,0,0,0,0,1,True,Scentless Mayweed,1,0.6340799
+Loose Silky-bent/3b5cbd2cb.png,Loose Silky-bent,0,0,0,0,0,1,1,True,Black-grass,1,0.5395619
+Loose Silky-bent/559dae100.png,Loose Silky-bent,0,1,0,0,0,0,1,True,Black-grass,1,0.5306787
+Loose Silky-bent/6e04be655.png,Loose Silky-bent,0,0,1,0,0,0,1,True,Black-grass,1,0.51848793
+Loose Silky-bent/75902535c.png,Loose Silky-bent,1,0,0,0,0,0,1,True,Black-grass,1,0.7662794
+Loose Silky-bent/9c46a8faf.png,Loose Silky-bent,0,0,0,1,0,0,1,True,Black-grass,1,0.7805951
+Loose Silky-bent/af355776d.png,Loose Silky-bent,1,0,0,0,0,0,1,True,Black-grass,1,0.72782433
+Loose Silky-bent/b0aee48c3.png,Loose Silky-bent,1,0,0,0,0,0,1,True,Black-grass,1,0.5466819
+Loose Silky-bent/b983cb52d.png,Loose Silky-bent,1,0,0,0,0,0,1,False,Black-grass,1,0.72465026
+Loose Silky-bent/ffbc907bc.png,Loose Silky-bent,1,0,0,0,0,0,1,True,Black-grass,1,0.9478438
+Scentless Mayweed/4205830a0.png,Scentless Mayweed,0,0,1,0,0,0,1,True,Common Chickweed,1,0.68553156
+Scentless Mayweed/45d74776a.png,Scentless Mayweed,0,0,0,1,0,0,1,True,Shepherds Purse,1,0.8468321
+Scentless Mayweed/c8c89b850.png,Scentless Mayweed,0,1,0,0,0,0,1,True,Common Chickweed,1,0.7329901
+Scentless Mayweed/efdb1fd72.png,Scentless Mayweed,1,0,0,0,0,0,1,True,Shepherds Purse,1,0.9682654
+Shepherds Purse/416478ca2.png,Shepherds Purse,1,0,0,0,0,0,1,True,Scentless Mayweed,1,0.5975361
+Shepherds Purse/70aedd14d.png,Shepherds Purse,0,1,0,0,0,0,1,True,Common Chickweed,1,0.5265071
+Shepherds Purse/9617b5025.png,Shepherds Purse,0,1,0,0,0,0,1,True,Scentless Mayweed,1,0.5443101
+Shepherds Purse/a0ec33869.png,Shepherds Purse,0,0,0,1,0,0,1,True,Common Chickweed,1,0.8816339
+Shepherds Purse/b085af335.png,Shepherds Purse,0,0,0,0,0,1,1,True,Common Chickweed,1,0.58863366
+Shepherds Purse/d30a460b4.png,Shepherds Purse,0,0,0,1,0,0,1,True,Scentless Mayweed,1,0.6113537
+Sugar beet/ad5397f8a.png,Sugar beet,1,0,0,0,0,0,1,True,Charlock,1,0.8639507

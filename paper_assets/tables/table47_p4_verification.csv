@@ -1,0 +1,17 @@
+item,passed,total
+independent verification: reference,5,5
+independent verification: per-run artifacts,840,840
+independent verification: run matrix,6,6
+independent verification: experimental conditions,200,200
+independent verification: integrity and identity,220,220
+independent verification: mixing records,80,80
+independent verification: checkpoints,60,60
+"independent verification: Kaggle gates, logs and sources",108,108
+independent verification: criteria,1,1
+independent verification: cross-check of the analysis files,9,9
+independent verification: earlier artifacts,1,1
+extension backup files readable,708,708
+Phase-1/2 backup files unchanged (MANIFEST.csv),621,621
+Phase-3 backup files unchanged (MANIFEST_PHASE3.csv),936,936
+Phase-3 extension backup files unchanged (MANIFEST_PHASE3_EXT.csv),723,723
+project files recorded before the runs unchanged,3161,3161

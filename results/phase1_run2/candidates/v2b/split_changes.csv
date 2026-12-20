@@ -1,0 +1,31 @@
+filepath,label,old_split,new_split,reason,group,group_size
+Loose Silky-bent/8bfc50c8e.png,Loose Silky-bent,val,train,duplicate_group,Black-grass/2aa60045d.png,5
+Black-grass/bac2710a2.png,Black-grass,train,val,duplicate_group,Black-grass/675a6956e.png,12
+Black-grass/ebd2350df.png,Black-grass,train,val,duplicate_group,Black-grass/675a6956e.png,12
+Loose Silky-bent/19c867cbf.png,Loose Silky-bent,train,val,duplicate_group,Black-grass/675a6956e.png,12
+Loose Silky-bent/30512e18a.png,Loose Silky-bent,train,val,duplicate_group,Black-grass/675a6956e.png,12
+Loose Silky-bent/9c46a8faf.png,Loose Silky-bent,train,val,duplicate_group,Black-grass/675a6956e.png,12
+Common Chickweed/2e795ccf1.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/2e795ccf1.png,2
+Common Chickweed/30a166665.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/30a166665.png,2
+Common Chickweed/34455bf75.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/34455bf75.png,2
+Common Chickweed/8d6288d95.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/4d9ece5a7.png,2
+Common Chickweed/517dd299e.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/517dd299e.png,2
+Common Chickweed/58aeb692f.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/58aeb692f.png,2
+Common Chickweed/af005febb.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/5b4b5f5ca.png,2
+Common Chickweed/763b0b8cd.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/763b0b8cd.png,2
+Common Chickweed/82525f45c.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/82525f45c.png,2
+Common Chickweed/d07b7062b.png,Common Chickweed,val,train,duplicate_group,Common Chickweed/d07b7062b.png,2
+Loose Silky-bent/501d5f235.png,Loose Silky-bent,val,train,duplicate_group,Loose Silky-bent/501d5f235.png,2
+Black-grass/13a7f553a.png,Black-grass,val,train,rebalance,Black-grass/13a7f553a.png,1
+Black-grass/d622ca3d2.png,Black-grass,val,train,rebalance,Black-grass/d622ca3d2.png,1
+Common Chickweed/d018c5d19.png,Common Chickweed,train,val,rebalance,Common Chickweed/d018c5d19.png,1
+Common Chickweed/289e929b2.png,Common Chickweed,train,val,rebalance,Common Chickweed/289e929b2.png,1
+Common Chickweed/b4e188202.png,Common Chickweed,train,val,rebalance,Common Chickweed/b4e188202.png,1
+Common Chickweed/604fddba7.png,Common Chickweed,train,val,rebalance,Common Chickweed/604fddba7.png,1
+Common Chickweed/aa83de6bb.png,Common Chickweed,train,val,rebalance,Common Chickweed/aa83de6bb.png,1
+Common Chickweed/6232a5fcb.png,Common Chickweed,train,val,rebalance,Common Chickweed/6232a5fcb.png,1
+Common Chickweed/1007fd84f.png,Common Chickweed,train,val,rebalance,Common Chickweed/1007fd84f.png,1
+Common Chickweed/f84bd627e.png,Common Chickweed,train,val,rebalance,Common Chickweed/f84bd627e.png,1
+Common Chickweed/1120761ef.png,Common Chickweed,train,val,rebalance,Common Chickweed/1120761ef.png,1
+Common Chickweed/7b1018f5f.png,Common Chickweed,train,val,rebalance,Common Chickweed/7b1018f5f.png,1
+Loose Silky-bent/44f0c7749.png,Loose Silky-bent,val,train,rebalance,Loose Silky-bent/44f0c7749.png,1

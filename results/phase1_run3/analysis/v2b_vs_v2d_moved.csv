@@ -1,0 +1,39 @@
+filepath,label,v1,v2b,v2d,group_size_v2b,group_size_v2d,cause
+Black-grass/13a7f553a.png,Black-grass,val,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Black-grass/bac2710a2.png,Black-grass,train,val,train,12,1,in v2b nur wegen einer jetzt entfernten Kante verschoben -> zurück auf v1-Seite
+Black-grass/d622ca3d2.png,Black-grass,val,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Black-grass/ebd2350df.png,Black-grass,train,val,train,12,1,in v2b nur wegen einer jetzt entfernten Kante verschoben -> zurück auf v1-Seite
+Common Chickweed/108dfd224.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/1120761ef.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/125c2316a.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/289e929b2.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/29c8ca750.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/604fddba7.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/60fc956cf.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/6232a5fcb.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/62351b320.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/7b1018f5f.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/9b09003fa.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/aa83de6bb.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/ab6338bd1.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/b4e188202.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/bc92f8149.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/d018c5d19.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/d13abd726.png,Common Chickweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Common Chickweed/f84bd627e.png,Common Chickweed,train,val,train,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Loose Silky-bent/19c867cbf.png,Loose Silky-bent,train,val,train,12,1,in v2b nur wegen einer jetzt entfernten Kante verschoben -> zurück auf v1-Seite
+Loose Silky-bent/1f57bde3c.png,Loose Silky-bent,val,val,train,1,2,Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)
+Loose Silky-bent/27b301a16.png,Loose Silky-bent,val,val,train,1,2,Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)
+Loose Silky-bent/44f0c7749.png,Loose Silky-bent,val,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Loose Silky-bent/70ea37ffc.png,Loose Silky-bent,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Loose Silky-bent/8bfc50c8e.png,Loose Silky-bent,val,train,val,5,1,in v2b nur wegen einer jetzt entfernten Kante verschoben -> zurück auf v1-Seite
+Scentless Mayweed/3a4f03cad.png,Scentless Mayweed,val,val,train,1,2,Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)
+Scentless Mayweed/727fe56ac.png,Scentless Mayweed,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Small-flowered Cranesbill/2a1966ff8.png,Small-flowered Cranesbill,val,val,train,1,2,Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)
+Small-flowered Cranesbill/317c8d232.png,Small-flowered Cranesbill,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Small-flowered Cranesbill/5e5e9be4e.png,Small-flowered Cranesbill,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Small-flowered Cranesbill/6b666de44.png,Small-flowered Cranesbill,val,val,train,1,2,Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)
+Small-flowered Cranesbill/789711110.png,Small-flowered Cranesbill,val,val,train,1,2,Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)
+Small-flowered Cranesbill/a3d92fb5a.png,Small-flowered Cranesbill,val,val,train,1,2,Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)
+Small-flowered Cranesbill/cae4dac21.png,Small-flowered Cranesbill,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"
+Small-flowered Cranesbill/ecf58ad3a.png,Small-flowered Cranesbill,train,train,val,1,1,"Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)"

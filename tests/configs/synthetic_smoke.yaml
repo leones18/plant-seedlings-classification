@@ -1,0 +1,8 @@
+# Test-only configuration for the SYNTHETIC data sets created by the tests.
+# Inherits the production smoke config but disables the split-fingerprint check:
+# a synthetic split can never have the fingerprint of the pinned real split v2d.
+# Never use this file for real data - configs/base.yaml keeps the pinned fingerprint.
+_base_: ../../configs/smoke.yaml
+
+data:
+  expected_split_fingerprint: null

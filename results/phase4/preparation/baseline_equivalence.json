@@ -1,0 +1,107 @@
+{
+  "n_train": 196,
+  "n_val": 49,
+  "cases": [
+    {
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "mixing section absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "mixing.method=none",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "mixing section absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "mixing.method=none",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "model": "convnext_tiny",
+      "seed": 0,
+      "new code": "mixing section absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "model": "convnext_tiny",
+      "seed": 0,
+      "new code": "mixing.method=none",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "model": "convnext_tiny",
+      "seed": 3,
+      "new code": "mixing section absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "val_macro_f1": 0.20391936968023927
+    },
+    {
+      "model": "convnext_tiny",
+      "seed": 3,
+      "new code": "mixing.method=none",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "val_macro_f1": 0.20391936968023927
+    }
+  ],
+  "efficientnet_b0_negative_control_other_seed_differs": true,
+  "efficientnet_b0_negative_control_mixup_changes_the_weights": true,
+  "convnext_tiny_negative_control_other_seed_differs": true,
+  "convnext_tiny_negative_control_mixup_changes_the_weights": true,
+  "archived_src_sha256": "5d4ff6d436f3bdce3a04dbec658f2638eb4fea14e58179ca978c9207b876c440",
+  "files_changed_by_phase4": [
+    "src/plant_seedlings/extension.py",
+    "src/plant_seedlings/phase4.py",
+    "src/plant_seedlings/training/engine.py",
+    "src/plant_seedlings/training/mixing.py",
+    "src/plant_seedlings/training/trainer.py"
+  ],
+  "train_script_unchanged": true
+}

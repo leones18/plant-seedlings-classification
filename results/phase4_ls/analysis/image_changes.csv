@@ -1,0 +1,5 @@
+model,arm,reference,images_with_fewer_errors,images_with_more_errors,net_error_count_change,images_wrong_in_all_10_runs,images_wrong_in_all_10_runs_reference
+efficientnet_b0,L1,A2,21,23,3,6,6
+efficientnet_b0,L2,A2,19,20,2,6,6
+convnext_tiny,L3,C0,17,12,-4,8,8
+convnext_tiny,L4,C0,17,17,0,8,8

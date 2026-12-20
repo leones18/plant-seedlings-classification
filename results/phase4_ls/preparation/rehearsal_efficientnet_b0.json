@@ -1,0 +1,29 @@
+{
+  "model": "efficientnet_b0",
+  "notebook_sha256": "5949880a138b65b9d2e1ec18aebc18b6cbed9f5f8a54ac8efe408813db313be7",
+  "pass1": {
+    "completed": 4,
+    "failed": 1
+  },
+  "pass1_failed_run": "L1 seed 1 (exit code 3)",
+  "pass1_killed_run": "L2 seed 2 (orchestrator SIGKILLed mid-run)",
+  "pass2": {
+    "completed": 16,
+    "resumed": 4
+  },
+  "preflight_checks_pass1": "51/51",
+  "reference_logits_reproduced_byte_identical_in_pass2": true,
+  "reference_runs_recovered": 10,
+  "gates_in_report_only_mode": {
+    "PASS": 19,
+    "FAIL": [
+      "NVIDIA Tesla T4, as in every earlier run",
+      "L1: configuration = original B0 seed 0 except seed, name, the CutMix s",
+      "L2: configuration = original B0 seed 0 except seed, name, the CutMix s",
+      "pretrained weights requested by the configuration"
+    ]
+  },
+  "output_files_after_pass2": 375,
+  "minutes": 37.0,
+  "result": "PASS"
+}

@@ -1,0 +1,23 @@
+{
+ "method": "every file listed in the three backup manifests re-hashed on disk (SHA-256)",
+ "MANIFEST.csv": {
+  "files": 621,
+  "not in snapshot (cache files skipped there)": 47,
+  "hash differs on disk": 0,
+  "all skipped are cache": true
+ },
+ "MANIFEST_PHASE3.csv": {
+  "files": 936,
+  "not in snapshot (cache files skipped there)": 59,
+  "hash differs on disk": 0,
+  "all skipped are cache": true
+ },
+ "MANIFEST_PHASE3_EXT.csv": {
+  "files": 723,
+  "not in snapshot (cache files skipped there)": 0,
+  "hash differs on disk": 0,
+  "all skipped are cache": true
+ },
+ "pre-extension snapshot (2259 files) unchanged": 2259,
+ "current snapshot files": 3088
+}

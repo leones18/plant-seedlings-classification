@@ -1,0 +1,13 @@
+# Phase 4, A1: efficientnet_b0 with MixUp (batch level, soft-target cross-entropy). Everything else is inherited
+# from the Phase-2 config of the baseline at its selected learning rate 0.001, so that the unbalanced baseline runs (seeds
+# 0-9) are the comparison. alpha and the application probability are fixed before any run (docs/phase4_plan.md); no sweep.
+_base_: ../phase2/e3_efficientnet_b0.yaml
+experiment_name: a1_efficientnet_b0_mixup
+
+train:
+  lr: 0.001
+
+mixing:
+  method: mixup
+  alpha: 0.2
+  prob: 1.0

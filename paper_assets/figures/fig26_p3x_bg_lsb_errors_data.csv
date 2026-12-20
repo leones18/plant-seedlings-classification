@@ -1,0 +1,13 @@
+arm,true_class,n_predictions,correct,predicted_as_confusion_partner,predicted_as_other_class
+B4,Black-grass,530,469,48,13
+B3,Black-grass,530,475,40,15
+C0,Black-grass,530,480,40,10
+B2,Black-grass,530,469,54,7
+B1,Black-grass,530,476,41,13
+B0,Black-grass,530,472,51,7
+B4,Loose Silky-bent,1310,1272,37,1
+B3,Loose Silky-bent,1310,1267,42,1
+C0,Loose Silky-bent,1310,1278,32,0
+B2,Loose Silky-bent,1310,1268,41,1
+B1,Loose Silky-bent,1310,1243,67,0
+B0,Loose Silky-bent,1310,1256,51,3

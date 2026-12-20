@@ -1,0 +1,247 @@
+{
+ "method": "Srivastava 2014: JMLR PDF (jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf) text extracted with a custom zlib stream parser (readable; some ligature escapes cleaned). Hinton 2012 (1207.0580), EfficientNet (1905.11946), ConvNeXt (2201.03545), Stochastic Depth (1603.09382), CutMix (1905.04899): ar5iv.labs.arxiv.org HTML full text converted to plain text. Code: raw.githubusercontent.com, timm tag v1.0.30 (efficientnet.py, convnext.py, layers/classifier.py); torchvision from main branch (no tag pinned). Locations for JMLR cited by section/figure, not page number (PDF page mapping unreliable).",
+ "papers_read": [
+  "Srivastava et al. 2014 JMLR 15:1929-1958 (full PDF text)",
+  "Hinton et al. 2012 arXiv 1207.0580 (ar5iv, supplementary)",
+  "Tan & Le 2019 arXiv 1905.11946",
+  "Liu et al. 2022 arXiv 2201.03545",
+  "Huang et al. 2016 arXiv 1603.09382",
+  "Yun et al. 2019 arXiv 1905.04899",
+  "timm v1.0.30 efficientnet.py, convnext.py, layers/classifier.py",
+  "torchvision main efficientnet.py, convnext.py"
+ ],
+ "claims": [
+  {
+   "id": "1a",
+   "claim": "Units are dropped at random during training; p is the RETENTION probability",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Sec. 1 (Introduction); App. A.4",
+   "status": "verified",
+   "note": "'each unit is retained with a fixed probability p'. A.4: 'p = 1 implies no dropout and low values of p mean more dropout'. So drop probability = 1-p."
+  },
+  {
+   "id": "1b",
+   "claim": "At test time weights scaled by p (inverted-dropout equivalent: scale by 1/p = 1/(1-drop) at train time)",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Sec. 2 (Motivation/Fig. 2); Sec. 10 (Conclusions)",
+   "status": "verified",
+   "note": "Test time: 'outgoing weights of that unit are multiplied by p'. Conclusions: alternative is scaling retained activations 'by 1/p at training time and not modifying the weights at test time', equivalent given appropriate learning-rate/init scaling."
+  },
+  {
+   "id": "1c",
+   "claim": "Dropout prevents co-adaptation of units",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Abstract; Sec. 7.1",
+   "status": "verified",
+   "note": "Abstract: 'This prevents units from co-adapting too much.' Sec 7.1: 'dropout prevents co-adaptation by making the presence of other hidden units unreliable' (stated as a hypothesis, supported by feature visualisations, Fig. 7)."
+  },
+  {
+   "id": "1d",
+   "claim": "Interpretation as approximate averaging of exponentially many thinned networks",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Abstract; Sec. 2",
+   "status": "verified",
+   "note": "Abstract: 'dropout samples from an exponential number of different thinned networks'; test-time scaled single net 'approximate[s] the effect of averaging the predictions of all these thinned networks'. Sec 6.4: equally-weighted averaging of exponentially many models with shared weights."
+  },
+  {
+   "id": "1e",
+   "claim": "Typical retention 0.5 for hidden units",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Sec. 1; App. A.4",
+   "status": "verified",
+   "note": "Sec 1: p 'can simply be set at 0.5, which seems to be close to optimal for a wide range of networks and tasks'. A.4 gives a RANGE: 'typical values of p for hidden units are in the range 0.5 to 0.8' (so 0.5 is the lower end of typical, not a single typical value)."
+  },
+  {
+   "id": "1f",
+   "claim": "Retention around 0.8 for inputs",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Sec. 1; App. A.4; MNIST experiments",
+   "status": "verified",
+   "note": "A.4: for real-valued inputs (image patches, speech frames) 'a typical value is 0.8'; Sec 1: optimal input retention 'usually closer to 1 than to 0.5'. Dropout was used with p=0.8 on input layers in experiments. Precursor (Hinton 2012, 1207.0580) uses 20% dropout on input units = retention 0.8, 50% on hidden."
+  },
+  {
+   "id": "1g",
+   "claim": "Dropout increases training time (2-3x) / slower convergence",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Sec. 11 (Conclusions)",
+   "status": "verified",
+   "note": "'A dropout network typically takes 2-3 times longer to train than a standard neural network' of the same architecture; cause: noisy parameter updates. Trade-off between overfitting and training time."
+  },
+  {
+   "id": "1h",
+   "claim": "Too much dropout (small retention) underfits (figure varying p)",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "Sec. 7.3, Fig. 9a; App. A.4",
+   "status": "verified",
+   "note": "Fig 9a (MNIST, 784-2048-2048-2048-10, fixed width): 'small p means very few units will turn on... this has led to underfitting since the training error is also high'; test error goes down as p increases, flat for 0.4<=p<=0.8, then rises. A.4: smaller p 'slows down the training and leads to underfitting'. Note: in Fig 9a width is held constant; underfitting is shown for small p at fixed width."
+  },
+  {
+   "id": "1i",
+   "claim": "Hidden-layer width should be increased when using dropout (n/p units)",
+   "source": "Srivastava et al. 2014, JMLR 15:1929-1958",
+   "location": "App. A.2 / Sec. 7.3",
+   "status": "verified",
+   "note": "'a good dropout net should have at least n/p units' (n = optimal size without dropout). Extra, relevant to head-only dropout."
+  },
+  {
+   "id": "2a",
+   "claim": "Hinton 2012 precursor: hidden dropout 0.5; test-time mean network with halved outgoing weights; prevents co-adaptation",
+   "source": "Hinton et al. 2012, arXiv 1207.0580 (ar5iv full text)",
+   "location": "Abstract; main text",
+   "status": "verified",
+   "note": "Hidden units omitted 'with a probability of 0.5'; 'mean network ... outgoing weights halved'; 'prevents complex co-adaptations'. Supplementary source only; JMLR text was readable and was the primary source."
+  },
+  {
+   "id": "3a",
+   "claim": "Dropout ratio increases linearly from 0.2 (B0) to 0.5 (B7)",
+   "source": "EfficientNet (Tan & Le 2019), arXiv 1905.11946",
+   "location": "Sec. 5.1 (ImageNet training settings)",
+   "status": "verified",
+   "note": "'we linearly increase dropout ratio from 0.2 for EfficientNet-B0 to 0.5 for B7'; justified by 'bigger models need more regularization'."
+  },
+  {
+   "id": "3b",
+   "claim": "Stochastic depth with survival probability 0.8",
+   "source": "EfficientNet (Tan & Le 2019), arXiv 1905.11946",
+   "location": "Sec. 5.1",
+   "status": "verified",
+   "note": "'stochastic depth (Huang et al., 2016) with survival probability 0.8' (i.e. drop-path 0.2)."
+  },
+  {
+   "id": "3c",
+   "claim": "Other training settings: AutoAugment, SiLU (Swish-1), RMSProp",
+   "source": "EfficientNet (Tan & Le 2019), arXiv 1905.11946",
+   "location": "Sec. 5.1",
+   "status": "verified",
+   "note": "'RMSProp optimizer with decay 0.9 and momentum 0.9 ... SiLU (Swish-1) activation ... AutoAugment'; weight decay 1e-5, batch-norm momentum 0.99."
+  },
+  {
+   "id": "4a",
+   "claim": "Training recipe regularisation: stochastic depth and label smoothing, plus Mixup/CutMix/RandAugment/Random Erasing",
+   "source": "ConvNeXt (Liu et al. 2022), arXiv 2201.03545",
+   "location": "Sec. 2 / Sec. 3.2 text; App. A.1 Table 5",
+   "status": "verified",
+   "note": "'We regularize the networks with Stochastic Depth and Label Smoothing'; Mixup 0.8, CutMix 1.0, RandAugment (9,0.5), Random Erasing 0.25, label smoothing 0.1, EMA 0.9999 (IN-1K, None for 22K)."
+  },
+  {
+   "id": "4b",
+   "claim": "Stochastic depth rates per model; ConvNeXt-T 0.1",
+   "source": "ConvNeXt (Liu et al. 2022), arXiv 2201.03545",
+   "location": "App. A.1, Table 5",
+   "status": "verified",
+   "note": "IN-1K column '0.1/0.4/0.5/0.5' for ConvNeXt-T/S/B/L; IN-22K pre-training '0.0/0.0/0.1/0.1/0.2' for T/S/B/L/XL. Isotropic S/B/L: 0.1/0.2/0.5."
+  },
+  {
+   "id": "4c",
+   "claim": "Whether head dropout is used in the ConvNeXt recipe",
+   "source": "ConvNeXt (Liu et al. 2022), arXiv 2201.03545",
+   "location": "Sec. 3.2; Table 5 (whole paper text)",
+   "status": "not_found",
+   "note": "The word 'dropout' does not occur anywhere in the ConvNeXt paper text (0 matches) and Table 5 has no dropout row. Regularisers listed: stochastic depth, label smoothing (+Mixup, CutMix, RandAugment, Random Erasing, EMA). Safe wording: 'the paper's recipe lists no dropout'. Table 5 does list 'head init scale: None'."
+  },
+  {
+   "id": "5a",
+   "claim": "Randomly drops entire residual blocks, bypassed by identity skip, during training",
+   "source": "Huang et al. 2016, Deep Networks with Stochastic Depth, arXiv 1603.09382",
+   "location": "Abstract; Sec. 3",
+   "status": "verified",
+   "note": "'randomly dropping entire ResBlocks during training and bypassing their transformations through skip connections'; abstract: 'randomly drop a subset of layers and bypass them with the identity function'. Full network used at test time."
+  },
+  {
+   "id": "5b",
+   "claim": "Linear decay rule for survival probability",
+   "source": "Huang et al. 2016, Deep Networks with Stochastic Depth, arXiv 1603.09382",
+   "location": "Sec. 3, Eq. 4, Fig. 2",
+   "status": "verified",
+   "note": "'a simple linear decay rule from p_0=1 for the input, to p_L for the last ResBlock'; p_L=0.5 used throughout. Early blocks more reliably present. Linear decay beat uniform; robust for p_L in 0.4-0.8 (Fig. 8). NB: Eq. 4 p_l = 1 - (l/L)(1-p_L)."
+  },
+  {
+   "id": "5c",
+   "claim": "Different from unit-wise dropout (shorter not thinner network)",
+   "source": "Huang et al. 2016, Deep Networks with Stochastic Depth, arXiv 1603.09382",
+   "location": "Sec. 2 (Related work, Dropout paragraph)",
+   "status": "verified",
+   "note": "'Different from Dropout, we make the network shorter instead of thinner'. Also: 'Dropout gives practically no improvement when used on 110-layer ResNets with Batch Normalization' (their CIFAR-10 experiments) and 'Anecdotally, Dropout loses effectiveness when used in combination with Batch Normalization'."
+  },
+  {
+   "id": "5d",
+   "claim": "Block outputs recalibrated at test time by survival probability",
+   "source": "Huang et al. 2016, Deep Networks with Stochastic Depth, arXiv 1603.09382",
+   "location": "Sec. 3 (Eq. 5)",
+   "status": "verified",
+   "note": "Test-time update rule scales each residual branch by p_l (expected participation); branches are not scaled at train time (non-inverted form). Implementations (timm/torchvision) use the inverted form (divide by survival at train time)."
+  },
+  {
+   "id": "6a",
+   "claim": "CutMix paper mentions dropout-type regularisers (dropout, Cutout, DropBlock) as related",
+   "source": "CutMix (Yun et al. 2019), arXiv 1905.04899",
+   "location": "Sec. 1; Sec. 2 (Regional dropout)",
+   "status": "verified",
+   "note": "'dropout for randomly dropping hidden activations and regional dropout for erasing random regions on the input'; DropBlock 'generalized the regional dropout to the feature space'. CutMix is framed as retaining the regularisation effect of regional dropout."
+  },
+  {
+   "id": "6b",
+   "claim": "What CutMix says about combining with (standard) dropout",
+   "source": "CutMix (Yun et al. 2019), arXiv 1905.04899",
+   "location": "whole paper; Sec. 4 'Combination of regularization methods'",
+   "status": "not_found",
+   "note": "No experiment or statement combining CutMix with classical dropout. The only combination text concerns Cutout+label smoothing, DropBlock+label smoothing, Cutout+Mixup. Sec 4 notes (ImageNet) 'Stochastic Depth, Cutout, Mixup, and CutMix require a greater number of training epochs till convergence' (300 epochs used). Mentions dropout only as a widely used method ('weight decay, dropout, and Batch Normalization')."
+  },
+  {
+   "id": "7a",
+   "claim": "timm EfficientNet.forward_head applies F.dropout(drop_rate) after global pool, before classifier",
+   "source": "timm v1.0.30 timm/models/efficientnet.py (huggingface/pytorch-image-models, tag v1.0.30)",
+   "location": "forward_head, ~line 344-347",
+   "status": "verified",
+   "note": "x = self.global_pool(x); if self.drop_rate > 0.: x = F.dropout(x, p=self.drop_rate, training=self.training); return self.classifier(x). as_sequential also uses nn.Dropout(self.drop_rate) before classifier."
+  },
+  {
+   "id": "7b",
+   "claim": "timm EfficientNet default drop_rate and drop_path_rate are 0; efficientnet_b0 does not set them",
+   "source": "timm v1.0.30 timm/models/efficientnet.py (v1.0.30)",
+   "location": "EfficientNet.__init__ signature ~lines 97-98; efficientnet_b0 ~line 2078",
+   "status": "verified",
+   "note": "__init__ defaults drop_rate: float = 0., drop_path_rate: float = 0.; efficientnet_b0 passes no drop args (only a comment: 'for train, drop_rate should be 0.2, drop_path_rate should be 0.2'). So pretrained timm B0 has no regularisation active unless passed at create_model."
+  },
+  {
+   "id": "8a",
+   "claim": "timm ConvNeXt defaults drop_rate=0, drop_path_rate=0 (convnext_tiny sets neither)",
+   "source": "timm/models/convnext.py (v1.0.30)",
+   "location": "ConvNeXt.__init__ ~lines 366-367; convnext_tiny ~line 1281",
+   "status": "verified",
+   "note": "drop_rate: float = 0., drop_path_rate: float = 0.; convnext_tiny model_args = depths (3,3,9,3), dims (96,192,384,768) only. Docstring: drop_rate = 'Head pre-classifier dropout rate', drop_path_rate = 'Stochastic depth drop rate'."
+  },
+  {
+   "id": "8b",
+   "claim": "timm ConvNeXt head.drop placed before final fc (pool -> norm -> flatten -> pre_logits -> drop -> fc)",
+   "source": "timm layers/classifier.py + models/convnext.py (v1.0.30)",
+   "location": "NormMlpClassifierHead.forward; convnext.py ~line 476",
+   "status": "verified",
+   "note": "NormMlpClassifierHead.forward: global_pool, norm, flatten, pre_logits, then self.drop(x), then self.fc(x); self.drop = nn.Dropout(drop_rate), default drop_rate 0. ConvNeXt uses NormMlpClassifierHead unless head_norm_first=True (then ClassifierHead, with drop_rate also passed). Dropout acts on the pooled+normalised feature vector (768-d for tiny)."
+  },
+  {
+   "id": "8c",
+   "claim": "timm ConvNeXt drop_path_rate is stagewise-linear (calculate_drop_path_rates, stagewise=True)",
+   "source": "timm/models/convnext.py (v1.0.30)",
+   "location": "~line 425",
+   "status": "verified",
+   "note": "dp_rates = calculate_drop_path_rates(drop_path_rate, depths, stagewise=True); per-block rates passed to each stage. Exact scheduling form of the helper not inspected."
+  },
+  {
+   "id": "9a",
+   "claim": "torchvision efficientnet_b0: dropout=0.2, stochastic_depth_prob=0.2, Dropout before Linear in classifier",
+   "source": "torchvision/models/efficientnet.py (main; tag not pinned)",
+   "location": "EfficientNet.__init__ ~lines 237-238, 314-318; efficientnet_b0 ~line 747-772",
+   "status": "verified",
+   "note": "efficientnet_b0 calls kwargs.pop('dropout', 0.2); EfficientNet default stochastic_depth_prob: float = 0.2; classifier = nn.Sequential(nn.Dropout(p=dropout, inplace=True), nn.Linear(...)). Per-block sd_prob = stochastic_depth_prob * stage_block_id / total_stage_blocks (linear). Other variants: b1 0.2, b2/b3 0.3, b4/b5 0.4, b6/b7 0.5."
+  },
+  {
+   "id": "9b",
+   "claim": "torchvision convnext_tiny: stochastic_depth_prob=0.1, classifier has no dropout",
+   "source": "torchvision/models/convnext.py (main; tag not pinned)",
+   "location": "convnext_tiny ~line 317; ConvNeXt.__init__ ~lines 140, 160-162",
+   "status": "verified",
+   "note": "stochastic_depth_prob = kwargs.pop('stochastic_depth_prob', 0.1); classifier = Sequential(norm_layer, Flatten(1), Linear) (no Dropout). Per-block prob = stochastic_depth_prob * stage_block_id/(total_stage_blocks-1). Small 0.4, base 0.5, large 0.5."
+  }
+ ]
+}

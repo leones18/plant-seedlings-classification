@@ -1,0 +1,45 @@
+review_id,category,edge_change_vs_v2b,images_changed_if_reverted,changed_in_own_classes,changed_in_other_classes_rng_cascade
+D09,bloße visuelle Ähnlichkeit,Kante entfernt,18,4.0,14.0
+D11,bloße visuelle Ähnlichkeit,Kante entfernt,18,4.0,14.0
+D55,bloße visuelle Ähnlichkeit,Kante entfernt,12,2.0,10.0
+D02,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D03,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D04,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D06,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D07,bloße visuelle Ähnlichkeit,Kante entfernt,2,2.0,0.0
+D08,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D10,bloße visuelle Ähnlichkeit,Kante entfernt,18,4.0,14.0
+D12,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D52,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D56,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D58,bloße visuelle Ähnlichkeit,Kante entfernt,0,0.0,0.0
+D25,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D28,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D29,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D32,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D33,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D35,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D36,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D42,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D45,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D50,bestätigtes Duplikat,keine (Kante bleibt),0,0.0,0.0
+D59,bloße visuelle Ähnlichkeit,Kante entfernt,8,2.0,6.0
+D61,unklar,keine (Kante bleibt),0,0.0,0.0
+D62,unklar,keine (Kante bleibt),0,0.0,0.0
+D64,unklar,keine (Kante bleibt),0,0.0,0.0
+E01,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E02,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E03,wahrscheinliche Wiederholungsaufnahme,Kante hinzugefügt,4,4.0,0.0
+E04,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E05,wahrscheinliche Wiederholungsaufnahme,Kante hinzugefügt,4,4.0,0.0
+E06,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E07,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E08,bestätigtes Duplikat,Kante hinzugefügt,8,2.0,6.0
+E09,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E10,bestätigtes Duplikat,Kante hinzugefügt,8,2.0,6.0
+E11,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E12,wahrscheinliche Wiederholungsaufnahme,Kante hinzugefügt,4,4.0,0.0
+E13,bloße visuelle Ähnlichkeit,keine (keine Kante),0,0.0,0.0
+E14,wahrscheinliche Wiederholungsaufnahme,Kante hinzugefügt,4,4.0,0.0
+E15,bestätigtes Duplikat,Kante hinzugefügt,6,2.0,4.0
+X01,wahrscheinliche Wiederholungsaufnahme,Kante hinzugefügt,0,0.0,0.0

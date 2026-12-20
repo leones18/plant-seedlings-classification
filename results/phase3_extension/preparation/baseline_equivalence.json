@@ -1,0 +1,45 @@
+{
+  "n_train": 196,
+  "n_val": 49,
+  "cases": [
+    {
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "model": "convnext_tiny",
+      "seed": 0,
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "model": "convnext_tiny",
+      "seed": 3,
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "val_macro_f1": 0.20391936968023927
+    }
+  ],
+  "efficientnet_b0_negative_control_other_seed_differs": true,
+  "convnext_tiny_negative_control_other_seed_differs": true,
+  "phase2_code_sha256_of_src": "a7806b1a5bec4eb0f16d0f83fbb7b7b8b5a78ae6c7cbd7ef23e6623feb73b513"
+}

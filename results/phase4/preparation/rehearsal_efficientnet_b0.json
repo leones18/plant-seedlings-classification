@@ -1,0 +1,15 @@
+{
+  "model": "efficientnet_b0",
+  "notebook_sha256": "ff0979923944ad005be21b5789ccba92424cf251b1abf51f8ba3ed6dbc9ff608",
+  "pass1": {
+    "completed": 5,
+    "failed": 1
+  },
+  "pass2": {
+    "completed": 15,
+    "resumed": 5
+  },
+  "output_files_after_pass2": 343,
+  "minutes": 19.8,
+  "result": "PASS"
+}

@@ -1,0 +1,865 @@
+arm,true,pred,count_3_seeds,row_percent
+B0,Black-grass,Black-grass,140,88.0503144654088
+B0,Black-grass,Charlock,0,0.0
+B0,Black-grass,Cleavers,0,0.0
+B0,Black-grass,Common Chickweed,0,0.0
+B0,Black-grass,Common wheat,3,1.8867924528301887
+B0,Black-grass,Fat Hen,0,0.0
+B0,Black-grass,Loose Silky-bent,16,10.062893081761008
+B0,Black-grass,Maize,0,0.0
+B0,Black-grass,Scentless Mayweed,0,0.0
+B0,Black-grass,Shepherds Purse,0,0.0
+B0,Black-grass,Small-flowered Cranesbill,0,0.0
+B0,Black-grass,Sugar beet,0,0.0
+B0,Charlock,Black-grass,0,0.0
+B0,Charlock,Charlock,234,100.0
+B0,Charlock,Cleavers,0,0.0
+B0,Charlock,Common Chickweed,0,0.0
+B0,Charlock,Common wheat,0,0.0
+B0,Charlock,Fat Hen,0,0.0
+B0,Charlock,Loose Silky-bent,0,0.0
+B0,Charlock,Maize,0,0.0
+B0,Charlock,Scentless Mayweed,0,0.0
+B0,Charlock,Shepherds Purse,0,0.0
+B0,Charlock,Small-flowered Cranesbill,0,0.0
+B0,Charlock,Sugar beet,0,0.0
+B0,Cleavers,Black-grass,0,0.0
+B0,Cleavers,Charlock,0,0.0
+B0,Cleavers,Cleavers,167,95.97701149425288
+B0,Cleavers,Common Chickweed,3,1.7241379310344827
+B0,Cleavers,Common wheat,3,1.7241379310344827
+B0,Cleavers,Fat Hen,0,0.0
+B0,Cleavers,Loose Silky-bent,0,0.0
+B0,Cleavers,Maize,0,0.0
+B0,Cleavers,Scentless Mayweed,0,0.0
+B0,Cleavers,Shepherds Purse,0,0.0
+B0,Cleavers,Small-flowered Cranesbill,0,0.0
+B0,Cleavers,Sugar beet,1,0.5747126436781609
+B0,Common Chickweed,Black-grass,0,0.0
+B0,Common Chickweed,Charlock,0,0.0
+B0,Common Chickweed,Cleavers,0,0.0
+B0,Common Chickweed,Common Chickweed,362,98.90710382513662
+B0,Common Chickweed,Common wheat,0,0.0
+B0,Common Chickweed,Fat Hen,1,0.273224043715847
+B0,Common Chickweed,Loose Silky-bent,0,0.0
+B0,Common Chickweed,Maize,0,0.0
+B0,Common Chickweed,Scentless Mayweed,3,0.819672131147541
+B0,Common Chickweed,Shepherds Purse,0,0.0
+B0,Common Chickweed,Small-flowered Cranesbill,0,0.0
+B0,Common Chickweed,Sugar beet,0,0.0
+B0,Common wheat,Black-grass,0,0.0
+B0,Common wheat,Charlock,0,0.0
+B0,Common wheat,Cleavers,0,0.0
+B0,Common wheat,Common Chickweed,0,0.0
+B0,Common wheat,Common wheat,132,100.0
+B0,Common wheat,Fat Hen,0,0.0
+B0,Common wheat,Loose Silky-bent,0,0.0
+B0,Common wheat,Maize,0,0.0
+B0,Common wheat,Scentless Mayweed,0,0.0
+B0,Common wheat,Shepherds Purse,0,0.0
+B0,Common wheat,Small-flowered Cranesbill,0,0.0
+B0,Common wheat,Sugar beet,0,0.0
+B0,Fat Hen,Black-grass,0,0.0
+B0,Fat Hen,Charlock,0,0.0
+B0,Fat Hen,Cleavers,0,0.0
+B0,Fat Hen,Common Chickweed,0,0.0
+B0,Fat Hen,Common wheat,0,0.0
+B0,Fat Hen,Fat Hen,285,100.0
+B0,Fat Hen,Loose Silky-bent,0,0.0
+B0,Fat Hen,Maize,0,0.0
+B0,Fat Hen,Scentless Mayweed,0,0.0
+B0,Fat Hen,Shepherds Purse,0,0.0
+B0,Fat Hen,Small-flowered Cranesbill,0,0.0
+B0,Fat Hen,Sugar beet,0,0.0
+B0,Loose Silky-bent,Black-grass,13,3.307888040712468
+B0,Loose Silky-bent,Charlock,0,0.0
+B0,Loose Silky-bent,Cleavers,0,0.0
+B0,Loose Silky-bent,Common Chickweed,0,0.0
+B0,Loose Silky-bent,Common wheat,0,0.0
+B0,Loose Silky-bent,Fat Hen,0,0.0
+B0,Loose Silky-bent,Loose Silky-bent,380,96.69211195928753
+B0,Loose Silky-bent,Maize,0,0.0
+B0,Loose Silky-bent,Scentless Mayweed,0,0.0
+B0,Loose Silky-bent,Shepherds Purse,0,0.0
+B0,Loose Silky-bent,Small-flowered Cranesbill,0,0.0
+B0,Loose Silky-bent,Sugar beet,0,0.0
+B0,Maize,Black-grass,0,0.0
+B0,Maize,Charlock,0,0.0
+B0,Maize,Cleavers,0,0.0
+B0,Maize,Common Chickweed,0,0.0
+B0,Maize,Common wheat,3,2.272727272727273
+B0,Maize,Fat Hen,0,0.0
+B0,Maize,Loose Silky-bent,0,0.0
+B0,Maize,Maize,129,97.72727272727273
+B0,Maize,Scentless Mayweed,0,0.0
+B0,Maize,Shepherds Purse,0,0.0
+B0,Maize,Small-flowered Cranesbill,0,0.0
+B0,Maize,Sugar beet,0,0.0
+B0,Scentless Mayweed,Black-grass,0,0.0
+B0,Scentless Mayweed,Charlock,0,0.0
+B0,Scentless Mayweed,Cleavers,0,0.0
+B0,Scentless Mayweed,Common Chickweed,0,0.0
+B0,Scentless Mayweed,Common wheat,0,0.0
+B0,Scentless Mayweed,Fat Hen,0,0.0
+B0,Scentless Mayweed,Loose Silky-bent,0,0.0
+B0,Scentless Mayweed,Maize,0,0.0
+B0,Scentless Mayweed,Scentless Mayweed,309,100.0
+B0,Scentless Mayweed,Shepherds Purse,0,0.0
+B0,Scentless Mayweed,Small-flowered Cranesbill,0,0.0
+B0,Scentless Mayweed,Sugar beet,0,0.0
+B0,Shepherds Purse,Black-grass,0,0.0
+B0,Shepherds Purse,Charlock,0,0.0
+B0,Shepherds Purse,Cleavers,0,0.0
+B0,Shepherds Purse,Common Chickweed,0,0.0
+B0,Shepherds Purse,Common wheat,0,0.0
+B0,Shepherds Purse,Fat Hen,0,0.0
+B0,Shepherds Purse,Loose Silky-bent,0,0.0
+B0,Shepherds Purse,Maize,0,0.0
+B0,Shepherds Purse,Scentless Mayweed,3,2.1739130434782608
+B0,Shepherds Purse,Shepherds Purse,135,97.82608695652173
+B0,Shepherds Purse,Small-flowered Cranesbill,0,0.0
+B0,Shepherds Purse,Sugar beet,0,0.0
+B0,Small-flowered Cranesbill,Black-grass,0,0.0
+B0,Small-flowered Cranesbill,Charlock,0,0.0
+B0,Small-flowered Cranesbill,Cleavers,0,0.0
+B0,Small-flowered Cranesbill,Common Chickweed,0,0.0
+B0,Small-flowered Cranesbill,Common wheat,0,0.0
+B0,Small-flowered Cranesbill,Fat Hen,0,0.0
+B0,Small-flowered Cranesbill,Loose Silky-bent,0,0.0
+B0,Small-flowered Cranesbill,Maize,0,0.0
+B0,Small-flowered Cranesbill,Scentless Mayweed,0,0.0
+B0,Small-flowered Cranesbill,Shepherds Purse,0,0.0
+B0,Small-flowered Cranesbill,Small-flowered Cranesbill,297,100.0
+B0,Small-flowered Cranesbill,Sugar beet,0,0.0
+B0,Sugar beet,Black-grass,0,0.0
+B0,Sugar beet,Charlock,0,0.0
+B0,Sugar beet,Cleavers,0,0.0
+B0,Sugar beet,Common Chickweed,2,0.8658008658008658
+B0,Sugar beet,Common wheat,0,0.0
+B0,Sugar beet,Fat Hen,1,0.4329004329004329
+B0,Sugar beet,Loose Silky-bent,0,0.0
+B0,Sugar beet,Maize,0,0.0
+B0,Sugar beet,Scentless Mayweed,0,0.0
+B0,Sugar beet,Shepherds Purse,0,0.0
+B0,Sugar beet,Small-flowered Cranesbill,0,0.0
+B0,Sugar beet,Sugar beet,228,98.7012987012987
+C0,Black-grass,Black-grass,143,89.937106918239
+C0,Black-grass,Charlock,0,0.0
+C0,Black-grass,Cleavers,0,0.0
+C0,Black-grass,Common Chickweed,0,0.0
+C0,Black-grass,Common wheat,3,1.8867924528301887
+C0,Black-grass,Fat Hen,0,0.0
+C0,Black-grass,Loose Silky-bent,13,8.176100628930817
+C0,Black-grass,Maize,0,0.0
+C0,Black-grass,Scentless Mayweed,0,0.0
+C0,Black-grass,Shepherds Purse,0,0.0
+C0,Black-grass,Small-flowered Cranesbill,0,0.0
+C0,Black-grass,Sugar beet,0,0.0
+C0,Charlock,Black-grass,0,0.0
+C0,Charlock,Charlock,234,100.0
+C0,Charlock,Cleavers,0,0.0
+C0,Charlock,Common Chickweed,0,0.0
+C0,Charlock,Common wheat,0,0.0
+C0,Charlock,Fat Hen,0,0.0
+C0,Charlock,Loose Silky-bent,0,0.0
+C0,Charlock,Maize,0,0.0
+C0,Charlock,Scentless Mayweed,0,0.0
+C0,Charlock,Shepherds Purse,0,0.0
+C0,Charlock,Small-flowered Cranesbill,0,0.0
+C0,Charlock,Sugar beet,0,0.0
+C0,Cleavers,Black-grass,0,0.0
+C0,Cleavers,Charlock,0,0.0
+C0,Cleavers,Cleavers,168,96.55172413793103
+C0,Cleavers,Common Chickweed,3,1.7241379310344827
+C0,Cleavers,Common wheat,3,1.7241379310344827
+C0,Cleavers,Fat Hen,0,0.0
+C0,Cleavers,Loose Silky-bent,0,0.0
+C0,Cleavers,Maize,0,0.0
+C0,Cleavers,Scentless Mayweed,0,0.0
+C0,Cleavers,Shepherds Purse,0,0.0
+C0,Cleavers,Small-flowered Cranesbill,0,0.0
+C0,Cleavers,Sugar beet,0,0.0
+C0,Common Chickweed,Black-grass,0,0.0
+C0,Common Chickweed,Charlock,0,0.0
+C0,Common Chickweed,Cleavers,0,0.0
+C0,Common Chickweed,Common Chickweed,363,99.18032786885246
+C0,Common Chickweed,Common wheat,0,0.0
+C0,Common Chickweed,Fat Hen,0,0.0
+C0,Common Chickweed,Loose Silky-bent,0,0.0
+C0,Common Chickweed,Maize,0,0.0
+C0,Common Chickweed,Scentless Mayweed,3,0.819672131147541
+C0,Common Chickweed,Shepherds Purse,0,0.0
+C0,Common Chickweed,Small-flowered Cranesbill,0,0.0
+C0,Common Chickweed,Sugar beet,0,0.0
+C0,Common wheat,Black-grass,0,0.0
+C0,Common wheat,Charlock,0,0.0
+C0,Common wheat,Cleavers,0,0.0
+C0,Common wheat,Common Chickweed,0,0.0
+C0,Common wheat,Common wheat,132,100.0
+C0,Common wheat,Fat Hen,0,0.0
+C0,Common wheat,Loose Silky-bent,0,0.0
+C0,Common wheat,Maize,0,0.0
+C0,Common wheat,Scentless Mayweed,0,0.0
+C0,Common wheat,Shepherds Purse,0,0.0
+C0,Common wheat,Small-flowered Cranesbill,0,0.0
+C0,Common wheat,Sugar beet,0,0.0
+C0,Fat Hen,Black-grass,0,0.0
+C0,Fat Hen,Charlock,0,0.0
+C0,Fat Hen,Cleavers,0,0.0
+C0,Fat Hen,Common Chickweed,0,0.0
+C0,Fat Hen,Common wheat,0,0.0
+C0,Fat Hen,Fat Hen,281,98.59649122807016
+C0,Fat Hen,Loose Silky-bent,0,0.0
+C0,Fat Hen,Maize,0,0.0
+C0,Fat Hen,Scentless Mayweed,0,0.0
+C0,Fat Hen,Shepherds Purse,0,0.0
+C0,Fat Hen,Small-flowered Cranesbill,0,0.0
+C0,Fat Hen,Sugar beet,4,1.4035087719298245
+C0,Loose Silky-bent,Black-grass,7,1.7811704834605597
+C0,Loose Silky-bent,Charlock,0,0.0
+C0,Loose Silky-bent,Cleavers,0,0.0
+C0,Loose Silky-bent,Common Chickweed,0,0.0
+C0,Loose Silky-bent,Common wheat,0,0.0
+C0,Loose Silky-bent,Fat Hen,0,0.0
+C0,Loose Silky-bent,Loose Silky-bent,386,98.21882951653944
+C0,Loose Silky-bent,Maize,0,0.0
+C0,Loose Silky-bent,Scentless Mayweed,0,0.0
+C0,Loose Silky-bent,Shepherds Purse,0,0.0
+C0,Loose Silky-bent,Small-flowered Cranesbill,0,0.0
+C0,Loose Silky-bent,Sugar beet,0,0.0
+C0,Maize,Black-grass,0,0.0
+C0,Maize,Charlock,0,0.0
+C0,Maize,Cleavers,0,0.0
+C0,Maize,Common Chickweed,0,0.0
+C0,Maize,Common wheat,0,0.0
+C0,Maize,Fat Hen,0,0.0
+C0,Maize,Loose Silky-bent,0,0.0
+C0,Maize,Maize,132,100.0
+C0,Maize,Scentless Mayweed,0,0.0
+C0,Maize,Shepherds Purse,0,0.0
+C0,Maize,Small-flowered Cranesbill,0,0.0
+C0,Maize,Sugar beet,0,0.0
+C0,Scentless Mayweed,Black-grass,0,0.0
+C0,Scentless Mayweed,Charlock,0,0.0
+C0,Scentless Mayweed,Cleavers,0,0.0
+C0,Scentless Mayweed,Common Chickweed,4,1.2944983818770228
+C0,Scentless Mayweed,Common wheat,0,0.0
+C0,Scentless Mayweed,Fat Hen,0,0.0
+C0,Scentless Mayweed,Loose Silky-bent,0,0.0
+C0,Scentless Mayweed,Maize,0,0.0
+C0,Scentless Mayweed,Scentless Mayweed,304,98.38187702265373
+C0,Scentless Mayweed,Shepherds Purse,1,0.3236245954692557
+C0,Scentless Mayweed,Small-flowered Cranesbill,0,0.0
+C0,Scentless Mayweed,Sugar beet,0,0.0
+C0,Shepherds Purse,Black-grass,0,0.0
+C0,Shepherds Purse,Charlock,0,0.0
+C0,Shepherds Purse,Cleavers,0,0.0
+C0,Shepherds Purse,Common Chickweed,0,0.0
+C0,Shepherds Purse,Common wheat,0,0.0
+C0,Shepherds Purse,Fat Hen,0,0.0
+C0,Shepherds Purse,Loose Silky-bent,0,0.0
+C0,Shepherds Purse,Maize,0,0.0
+C0,Shepherds Purse,Scentless Mayweed,0,0.0
+C0,Shepherds Purse,Shepherds Purse,138,100.0
+C0,Shepherds Purse,Small-flowered Cranesbill,0,0.0
+C0,Shepherds Purse,Sugar beet,0,0.0
+C0,Small-flowered Cranesbill,Black-grass,0,0.0
+C0,Small-flowered Cranesbill,Charlock,0,0.0
+C0,Small-flowered Cranesbill,Cleavers,0,0.0
+C0,Small-flowered Cranesbill,Common Chickweed,0,0.0
+C0,Small-flowered Cranesbill,Common wheat,0,0.0
+C0,Small-flowered Cranesbill,Fat Hen,0,0.0
+C0,Small-flowered Cranesbill,Loose Silky-bent,0,0.0
+C0,Small-flowered Cranesbill,Maize,0,0.0
+C0,Small-flowered Cranesbill,Scentless Mayweed,0,0.0
+C0,Small-flowered Cranesbill,Shepherds Purse,0,0.0
+C0,Small-flowered Cranesbill,Small-flowered Cranesbill,297,100.0
+C0,Small-flowered Cranesbill,Sugar beet,0,0.0
+C0,Sugar beet,Black-grass,0,0.0
+C0,Sugar beet,Charlock,0,0.0
+C0,Sugar beet,Cleavers,0,0.0
+C0,Sugar beet,Common Chickweed,3,1.2987012987012987
+C0,Sugar beet,Common wheat,0,0.0
+C0,Sugar beet,Fat Hen,0,0.0
+C0,Sugar beet,Loose Silky-bent,0,0.0
+C0,Sugar beet,Maize,0,0.0
+C0,Sugar beet,Scentless Mayweed,0,0.0
+C0,Sugar beet,Shepherds Purse,0,0.0
+C0,Sugar beet,Small-flowered Cranesbill,0,0.0
+C0,Sugar beet,Sugar beet,228,98.7012987012987
+B1,Black-grass,Black-grass,146,91.82389937106919
+B1,Black-grass,Charlock,0,0.0
+B1,Black-grass,Cleavers,0,0.0
+B1,Black-grass,Common Chickweed,0,0.0
+B1,Black-grass,Common wheat,2,1.257861635220126
+B1,Black-grass,Fat Hen,0,0.0
+B1,Black-grass,Loose Silky-bent,11,6.918238993710692
+B1,Black-grass,Maize,0,0.0
+B1,Black-grass,Scentless Mayweed,0,0.0
+B1,Black-grass,Shepherds Purse,0,0.0
+B1,Black-grass,Small-flowered Cranesbill,0,0.0
+B1,Black-grass,Sugar beet,0,0.0
+B1,Charlock,Black-grass,0,0.0
+B1,Charlock,Charlock,234,100.0
+B1,Charlock,Cleavers,0,0.0
+B1,Charlock,Common Chickweed,0,0.0
+B1,Charlock,Common wheat,0,0.0
+B1,Charlock,Fat Hen,0,0.0
+B1,Charlock,Loose Silky-bent,0,0.0
+B1,Charlock,Maize,0,0.0
+B1,Charlock,Scentless Mayweed,0,0.0
+B1,Charlock,Shepherds Purse,0,0.0
+B1,Charlock,Small-flowered Cranesbill,0,0.0
+B1,Charlock,Sugar beet,0,0.0
+B1,Cleavers,Black-grass,0,0.0
+B1,Cleavers,Charlock,0,0.0
+B1,Cleavers,Cleavers,167,95.97701149425288
+B1,Cleavers,Common Chickweed,3,1.7241379310344827
+B1,Cleavers,Common wheat,3,1.7241379310344827
+B1,Cleavers,Fat Hen,0,0.0
+B1,Cleavers,Loose Silky-bent,0,0.0
+B1,Cleavers,Maize,0,0.0
+B1,Cleavers,Scentless Mayweed,0,0.0
+B1,Cleavers,Shepherds Purse,0,0.0
+B1,Cleavers,Small-flowered Cranesbill,0,0.0
+B1,Cleavers,Sugar beet,1,0.5747126436781609
+B1,Common Chickweed,Black-grass,0,0.0
+B1,Common Chickweed,Charlock,0,0.0
+B1,Common Chickweed,Cleavers,0,0.0
+B1,Common Chickweed,Common Chickweed,362,98.90710382513662
+B1,Common Chickweed,Common wheat,0,0.0
+B1,Common Chickweed,Fat Hen,1,0.273224043715847
+B1,Common Chickweed,Loose Silky-bent,0,0.0
+B1,Common Chickweed,Maize,0,0.0
+B1,Common Chickweed,Scentless Mayweed,3,0.819672131147541
+B1,Common Chickweed,Shepherds Purse,0,0.0
+B1,Common Chickweed,Small-flowered Cranesbill,0,0.0
+B1,Common Chickweed,Sugar beet,0,0.0
+B1,Common wheat,Black-grass,0,0.0
+B1,Common wheat,Charlock,0,0.0
+B1,Common wheat,Cleavers,0,0.0
+B1,Common wheat,Common Chickweed,0,0.0
+B1,Common wheat,Common wheat,132,100.0
+B1,Common wheat,Fat Hen,0,0.0
+B1,Common wheat,Loose Silky-bent,0,0.0
+B1,Common wheat,Maize,0,0.0
+B1,Common wheat,Scentless Mayweed,0,0.0
+B1,Common wheat,Shepherds Purse,0,0.0
+B1,Common wheat,Small-flowered Cranesbill,0,0.0
+B1,Common wheat,Sugar beet,0,0.0
+B1,Fat Hen,Black-grass,0,0.0
+B1,Fat Hen,Charlock,0,0.0
+B1,Fat Hen,Cleavers,1,0.3508771929824561
+B1,Fat Hen,Common Chickweed,0,0.0
+B1,Fat Hen,Common wheat,0,0.0
+B1,Fat Hen,Fat Hen,282,98.94736842105263
+B1,Fat Hen,Loose Silky-bent,0,0.0
+B1,Fat Hen,Maize,0,0.0
+B1,Fat Hen,Scentless Mayweed,0,0.0
+B1,Fat Hen,Shepherds Purse,0,0.0
+B1,Fat Hen,Small-flowered Cranesbill,1,0.3508771929824561
+B1,Fat Hen,Sugar beet,1,0.3508771929824561
+B1,Loose Silky-bent,Black-grass,17,4.325699745547073
+B1,Loose Silky-bent,Charlock,0,0.0
+B1,Loose Silky-bent,Cleavers,0,0.0
+B1,Loose Silky-bent,Common Chickweed,0,0.0
+B1,Loose Silky-bent,Common wheat,0,0.0
+B1,Loose Silky-bent,Fat Hen,0,0.0
+B1,Loose Silky-bent,Loose Silky-bent,376,95.67430025445293
+B1,Loose Silky-bent,Maize,0,0.0
+B1,Loose Silky-bent,Scentless Mayweed,0,0.0
+B1,Loose Silky-bent,Shepherds Purse,0,0.0
+B1,Loose Silky-bent,Small-flowered Cranesbill,0,0.0
+B1,Loose Silky-bent,Sugar beet,0,0.0
+B1,Maize,Black-grass,0,0.0
+B1,Maize,Charlock,0,0.0
+B1,Maize,Cleavers,0,0.0
+B1,Maize,Common Chickweed,0,0.0
+B1,Maize,Common wheat,2,1.5151515151515151
+B1,Maize,Fat Hen,0,0.0
+B1,Maize,Loose Silky-bent,0,0.0
+B1,Maize,Maize,130,98.48484848484848
+B1,Maize,Scentless Mayweed,0,0.0
+B1,Maize,Shepherds Purse,0,0.0
+B1,Maize,Small-flowered Cranesbill,0,0.0
+B1,Maize,Sugar beet,0,0.0
+B1,Scentless Mayweed,Black-grass,0,0.0
+B1,Scentless Mayweed,Charlock,0,0.0
+B1,Scentless Mayweed,Cleavers,0,0.0
+B1,Scentless Mayweed,Common Chickweed,1,0.3236245954692557
+B1,Scentless Mayweed,Common wheat,0,0.0
+B1,Scentless Mayweed,Fat Hen,0,0.0
+B1,Scentless Mayweed,Loose Silky-bent,0,0.0
+B1,Scentless Mayweed,Maize,0,0.0
+B1,Scentless Mayweed,Scentless Mayweed,308,99.67637540453075
+B1,Scentless Mayweed,Shepherds Purse,0,0.0
+B1,Scentless Mayweed,Small-flowered Cranesbill,0,0.0
+B1,Scentless Mayweed,Sugar beet,0,0.0
+B1,Shepherds Purse,Black-grass,0,0.0
+B1,Shepherds Purse,Charlock,0,0.0
+B1,Shepherds Purse,Cleavers,0,0.0
+B1,Shepherds Purse,Common Chickweed,0,0.0
+B1,Shepherds Purse,Common wheat,0,0.0
+B1,Shepherds Purse,Fat Hen,0,0.0
+B1,Shepherds Purse,Loose Silky-bent,0,0.0
+B1,Shepherds Purse,Maize,0,0.0
+B1,Shepherds Purse,Scentless Mayweed,2,1.4492753623188406
+B1,Shepherds Purse,Shepherds Purse,136,98.55072463768117
+B1,Shepherds Purse,Small-flowered Cranesbill,0,0.0
+B1,Shepherds Purse,Sugar beet,0,0.0
+B1,Small-flowered Cranesbill,Black-grass,0,0.0
+B1,Small-flowered Cranesbill,Charlock,0,0.0
+B1,Small-flowered Cranesbill,Cleavers,0,0.0
+B1,Small-flowered Cranesbill,Common Chickweed,0,0.0
+B1,Small-flowered Cranesbill,Common wheat,0,0.0
+B1,Small-flowered Cranesbill,Fat Hen,0,0.0
+B1,Small-flowered Cranesbill,Loose Silky-bent,0,0.0
+B1,Small-flowered Cranesbill,Maize,0,0.0
+B1,Small-flowered Cranesbill,Scentless Mayweed,0,0.0
+B1,Small-flowered Cranesbill,Shepherds Purse,0,0.0
+B1,Small-flowered Cranesbill,Small-flowered Cranesbill,297,100.0
+B1,Small-flowered Cranesbill,Sugar beet,0,0.0
+B1,Sugar beet,Black-grass,0,0.0
+B1,Sugar beet,Charlock,0,0.0
+B1,Sugar beet,Cleavers,0,0.0
+B1,Sugar beet,Common Chickweed,2,0.8658008658008658
+B1,Sugar beet,Common wheat,0,0.0
+B1,Sugar beet,Fat Hen,0,0.0
+B1,Sugar beet,Loose Silky-bent,0,0.0
+B1,Sugar beet,Maize,0,0.0
+B1,Sugar beet,Scentless Mayweed,0,0.0
+B1,Sugar beet,Shepherds Purse,0,0.0
+B1,Sugar beet,Small-flowered Cranesbill,0,0.0
+B1,Sugar beet,Sugar beet,229,99.13419913419914
+B3,Black-grass,Black-grass,142,89.30817610062893
+B3,Black-grass,Charlock,0,0.0
+B3,Black-grass,Cleavers,0,0.0
+B3,Black-grass,Common Chickweed,0,0.0
+B3,Black-grass,Common wheat,4,2.515723270440252
+B3,Black-grass,Fat Hen,0,0.0
+B3,Black-grass,Loose Silky-bent,13,8.176100628930817
+B3,Black-grass,Maize,0,0.0
+B3,Black-grass,Scentless Mayweed,0,0.0
+B3,Black-grass,Shepherds Purse,0,0.0
+B3,Black-grass,Small-flowered Cranesbill,0,0.0
+B3,Black-grass,Sugar beet,0,0.0
+B3,Charlock,Black-grass,0,0.0
+B3,Charlock,Charlock,234,100.0
+B3,Charlock,Cleavers,0,0.0
+B3,Charlock,Common Chickweed,0,0.0
+B3,Charlock,Common wheat,0,0.0
+B3,Charlock,Fat Hen,0,0.0
+B3,Charlock,Loose Silky-bent,0,0.0
+B3,Charlock,Maize,0,0.0
+B3,Charlock,Scentless Mayweed,0,0.0
+B3,Charlock,Shepherds Purse,0,0.0
+B3,Charlock,Small-flowered Cranesbill,0,0.0
+B3,Charlock,Sugar beet,0,0.0
+B3,Cleavers,Black-grass,0,0.0
+B3,Cleavers,Charlock,0,0.0
+B3,Cleavers,Cleavers,168,96.55172413793103
+B3,Cleavers,Common Chickweed,3,1.7241379310344827
+B3,Cleavers,Common wheat,3,1.7241379310344827
+B3,Cleavers,Fat Hen,0,0.0
+B3,Cleavers,Loose Silky-bent,0,0.0
+B3,Cleavers,Maize,0,0.0
+B3,Cleavers,Scentless Mayweed,0,0.0
+B3,Cleavers,Shepherds Purse,0,0.0
+B3,Cleavers,Small-flowered Cranesbill,0,0.0
+B3,Cleavers,Sugar beet,0,0.0
+B3,Common Chickweed,Black-grass,0,0.0
+B3,Common Chickweed,Charlock,0,0.0
+B3,Common Chickweed,Cleavers,0,0.0
+B3,Common Chickweed,Common Chickweed,362,98.90710382513662
+B3,Common Chickweed,Common wheat,0,0.0
+B3,Common Chickweed,Fat Hen,1,0.273224043715847
+B3,Common Chickweed,Loose Silky-bent,0,0.0
+B3,Common Chickweed,Maize,0,0.0
+B3,Common Chickweed,Scentless Mayweed,3,0.819672131147541
+B3,Common Chickweed,Shepherds Purse,0,0.0
+B3,Common Chickweed,Small-flowered Cranesbill,0,0.0
+B3,Common Chickweed,Sugar beet,0,0.0
+B3,Common wheat,Black-grass,0,0.0
+B3,Common wheat,Charlock,0,0.0
+B3,Common wheat,Cleavers,0,0.0
+B3,Common wheat,Common Chickweed,0,0.0
+B3,Common wheat,Common wheat,132,100.0
+B3,Common wheat,Fat Hen,0,0.0
+B3,Common wheat,Loose Silky-bent,0,0.0
+B3,Common wheat,Maize,0,0.0
+B3,Common wheat,Scentless Mayweed,0,0.0
+B3,Common wheat,Shepherds Purse,0,0.0
+B3,Common wheat,Small-flowered Cranesbill,0,0.0
+B3,Common wheat,Sugar beet,0,0.0
+B3,Fat Hen,Black-grass,0,0.0
+B3,Fat Hen,Charlock,0,0.0
+B3,Fat Hen,Cleavers,0,0.0
+B3,Fat Hen,Common Chickweed,0,0.0
+B3,Fat Hen,Common wheat,0,0.0
+B3,Fat Hen,Fat Hen,281,98.59649122807016
+B3,Fat Hen,Loose Silky-bent,0,0.0
+B3,Fat Hen,Maize,0,0.0
+B3,Fat Hen,Scentless Mayweed,0,0.0
+B3,Fat Hen,Shepherds Purse,0,0.0
+B3,Fat Hen,Small-flowered Cranesbill,0,0.0
+B3,Fat Hen,Sugar beet,4,1.4035087719298245
+B3,Loose Silky-bent,Black-grass,11,2.7989821882951653
+B3,Loose Silky-bent,Charlock,0,0.0
+B3,Loose Silky-bent,Cleavers,0,0.0
+B3,Loose Silky-bent,Common Chickweed,0,0.0
+B3,Loose Silky-bent,Common wheat,0,0.0
+B3,Loose Silky-bent,Fat Hen,0,0.0
+B3,Loose Silky-bent,Loose Silky-bent,382,97.20101781170484
+B3,Loose Silky-bent,Maize,0,0.0
+B3,Loose Silky-bent,Scentless Mayweed,0,0.0
+B3,Loose Silky-bent,Shepherds Purse,0,0.0
+B3,Loose Silky-bent,Small-flowered Cranesbill,0,0.0
+B3,Loose Silky-bent,Sugar beet,0,0.0
+B3,Maize,Black-grass,0,0.0
+B3,Maize,Charlock,0,0.0
+B3,Maize,Cleavers,0,0.0
+B3,Maize,Common Chickweed,0,0.0
+B3,Maize,Common wheat,1,0.7575757575757576
+B3,Maize,Fat Hen,0,0.0
+B3,Maize,Loose Silky-bent,0,0.0
+B3,Maize,Maize,131,99.24242424242425
+B3,Maize,Scentless Mayweed,0,0.0
+B3,Maize,Shepherds Purse,0,0.0
+B3,Maize,Small-flowered Cranesbill,0,0.0
+B3,Maize,Sugar beet,0,0.0
+B3,Scentless Mayweed,Black-grass,0,0.0
+B3,Scentless Mayweed,Charlock,0,0.0
+B3,Scentless Mayweed,Cleavers,0,0.0
+B3,Scentless Mayweed,Common Chickweed,2,0.6472491909385114
+B3,Scentless Mayweed,Common wheat,0,0.0
+B3,Scentless Mayweed,Fat Hen,0,0.0
+B3,Scentless Mayweed,Loose Silky-bent,0,0.0
+B3,Scentless Mayweed,Maize,0,0.0
+B3,Scentless Mayweed,Scentless Mayweed,307,99.35275080906149
+B3,Scentless Mayweed,Shepherds Purse,0,0.0
+B3,Scentless Mayweed,Small-flowered Cranesbill,0,0.0
+B3,Scentless Mayweed,Sugar beet,0,0.0
+B3,Shepherds Purse,Black-grass,0,0.0
+B3,Shepherds Purse,Charlock,0,0.0
+B3,Shepherds Purse,Cleavers,0,0.0
+B3,Shepherds Purse,Common Chickweed,0,0.0
+B3,Shepherds Purse,Common wheat,0,0.0
+B3,Shepherds Purse,Fat Hen,0,0.0
+B3,Shepherds Purse,Loose Silky-bent,0,0.0
+B3,Shepherds Purse,Maize,0,0.0
+B3,Shepherds Purse,Scentless Mayweed,1,0.7246376811594203
+B3,Shepherds Purse,Shepherds Purse,137,99.27536231884058
+B3,Shepherds Purse,Small-flowered Cranesbill,0,0.0
+B3,Shepherds Purse,Sugar beet,0,0.0
+B3,Small-flowered Cranesbill,Black-grass,0,0.0
+B3,Small-flowered Cranesbill,Charlock,0,0.0
+B3,Small-flowered Cranesbill,Cleavers,0,0.0
+B3,Small-flowered Cranesbill,Common Chickweed,0,0.0
+B3,Small-flowered Cranesbill,Common wheat,0,0.0
+B3,Small-flowered Cranesbill,Fat Hen,0,0.0
+B3,Small-flowered Cranesbill,Loose Silky-bent,0,0.0
+B3,Small-flowered Cranesbill,Maize,0,0.0
+B3,Small-flowered Cranesbill,Scentless Mayweed,0,0.0
+B3,Small-flowered Cranesbill,Shepherds Purse,0,0.0
+B3,Small-flowered Cranesbill,Small-flowered Cranesbill,297,100.0
+B3,Small-flowered Cranesbill,Sugar beet,0,0.0
+B3,Sugar beet,Black-grass,0,0.0
+B3,Sugar beet,Charlock,0,0.0
+B3,Sugar beet,Cleavers,0,0.0
+B3,Sugar beet,Common Chickweed,1,0.4329004329004329
+B3,Sugar beet,Common wheat,0,0.0
+B3,Sugar beet,Fat Hen,0,0.0
+B3,Sugar beet,Loose Silky-bent,0,0.0
+B3,Sugar beet,Maize,2,0.8658008658008658
+B3,Sugar beet,Scentless Mayweed,0,0.0
+B3,Sugar beet,Shepherds Purse,0,0.0
+B3,Sugar beet,Small-flowered Cranesbill,0,0.0
+B3,Sugar beet,Sugar beet,228,98.7012987012987
+B2,Black-grass,Black-grass,142,89.30817610062893
+B2,Black-grass,Charlock,0,0.0
+B2,Black-grass,Cleavers,0,0.0
+B2,Black-grass,Common Chickweed,0,0.0
+B2,Black-grass,Common wheat,1,0.628930817610063
+B2,Black-grass,Fat Hen,0,0.0
+B2,Black-grass,Loose Silky-bent,16,10.062893081761008
+B2,Black-grass,Maize,0,0.0
+B2,Black-grass,Scentless Mayweed,0,0.0
+B2,Black-grass,Shepherds Purse,0,0.0
+B2,Black-grass,Small-flowered Cranesbill,0,0.0
+B2,Black-grass,Sugar beet,0,0.0
+B2,Charlock,Black-grass,0,0.0
+B2,Charlock,Charlock,234,100.0
+B2,Charlock,Cleavers,0,0.0
+B2,Charlock,Common Chickweed,0,0.0
+B2,Charlock,Common wheat,0,0.0
+B2,Charlock,Fat Hen,0,0.0
+B2,Charlock,Loose Silky-bent,0,0.0
+B2,Charlock,Maize,0,0.0
+B2,Charlock,Scentless Mayweed,0,0.0
+B2,Charlock,Shepherds Purse,0,0.0
+B2,Charlock,Small-flowered Cranesbill,0,0.0
+B2,Charlock,Sugar beet,0,0.0
+B2,Cleavers,Black-grass,0,0.0
+B2,Cleavers,Charlock,0,0.0
+B2,Cleavers,Cleavers,168,96.55172413793103
+B2,Cleavers,Common Chickweed,4,2.2988505747126435
+B2,Cleavers,Common wheat,2,1.1494252873563218
+B2,Cleavers,Fat Hen,0,0.0
+B2,Cleavers,Loose Silky-bent,0,0.0
+B2,Cleavers,Maize,0,0.0
+B2,Cleavers,Scentless Mayweed,0,0.0
+B2,Cleavers,Shepherds Purse,0,0.0
+B2,Cleavers,Small-flowered Cranesbill,0,0.0
+B2,Cleavers,Sugar beet,0,0.0
+B2,Common Chickweed,Black-grass,0,0.0
+B2,Common Chickweed,Charlock,0,0.0
+B2,Common Chickweed,Cleavers,0,0.0
+B2,Common Chickweed,Common Chickweed,363,99.18032786885246
+B2,Common Chickweed,Common wheat,0,0.0
+B2,Common Chickweed,Fat Hen,0,0.0
+B2,Common Chickweed,Loose Silky-bent,0,0.0
+B2,Common Chickweed,Maize,0,0.0
+B2,Common Chickweed,Scentless Mayweed,3,0.819672131147541
+B2,Common Chickweed,Shepherds Purse,0,0.0
+B2,Common Chickweed,Small-flowered Cranesbill,0,0.0
+B2,Common Chickweed,Sugar beet,0,0.0
+B2,Common wheat,Black-grass,2,1.5151515151515151
+B2,Common wheat,Charlock,0,0.0
+B2,Common wheat,Cleavers,0,0.0
+B2,Common wheat,Common Chickweed,0,0.0
+B2,Common wheat,Common wheat,129,97.72727272727273
+B2,Common wheat,Fat Hen,1,0.7575757575757576
+B2,Common wheat,Loose Silky-bent,0,0.0
+B2,Common wheat,Maize,0,0.0
+B2,Common wheat,Scentless Mayweed,0,0.0
+B2,Common wheat,Shepherds Purse,0,0.0
+B2,Common wheat,Small-flowered Cranesbill,0,0.0
+B2,Common wheat,Sugar beet,0,0.0
+B2,Fat Hen,Black-grass,1,0.3508771929824561
+B2,Fat Hen,Charlock,0,0.0
+B2,Fat Hen,Cleavers,0,0.0
+B2,Fat Hen,Common Chickweed,0,0.0
+B2,Fat Hen,Common wheat,0,0.0
+B2,Fat Hen,Fat Hen,282,98.94736842105263
+B2,Fat Hen,Loose Silky-bent,1,0.3508771929824561
+B2,Fat Hen,Maize,0,0.0
+B2,Fat Hen,Scentless Mayweed,0,0.0
+B2,Fat Hen,Shepherds Purse,0,0.0
+B2,Fat Hen,Small-flowered Cranesbill,1,0.3508771929824561
+B2,Fat Hen,Sugar beet,0,0.0
+B2,Loose Silky-bent,Black-grass,10,2.5445292620865136
+B2,Loose Silky-bent,Charlock,0,0.0
+B2,Loose Silky-bent,Cleavers,0,0.0
+B2,Loose Silky-bent,Common Chickweed,0,0.0
+B2,Loose Silky-bent,Common wheat,0,0.0
+B2,Loose Silky-bent,Fat Hen,0,0.0
+B2,Loose Silky-bent,Loose Silky-bent,382,97.20101781170484
+B2,Loose Silky-bent,Maize,0,0.0
+B2,Loose Silky-bent,Scentless Mayweed,1,0.2544529262086514
+B2,Loose Silky-bent,Shepherds Purse,0,0.0
+B2,Loose Silky-bent,Small-flowered Cranesbill,0,0.0
+B2,Loose Silky-bent,Sugar beet,0,0.0
+B2,Maize,Black-grass,0,0.0
+B2,Maize,Charlock,0,0.0
+B2,Maize,Cleavers,0,0.0
+B2,Maize,Common Chickweed,0,0.0
+B2,Maize,Common wheat,3,2.272727272727273
+B2,Maize,Fat Hen,0,0.0
+B2,Maize,Loose Silky-bent,0,0.0
+B2,Maize,Maize,129,97.72727272727273
+B2,Maize,Scentless Mayweed,0,0.0
+B2,Maize,Shepherds Purse,0,0.0
+B2,Maize,Small-flowered Cranesbill,0,0.0
+B2,Maize,Sugar beet,0,0.0
+B2,Scentless Mayweed,Black-grass,0,0.0
+B2,Scentless Mayweed,Charlock,0,0.0
+B2,Scentless Mayweed,Cleavers,0,0.0
+B2,Scentless Mayweed,Common Chickweed,2,0.6472491909385114
+B2,Scentless Mayweed,Common wheat,0,0.0
+B2,Scentless Mayweed,Fat Hen,0,0.0
+B2,Scentless Mayweed,Loose Silky-bent,0,0.0
+B2,Scentless Mayweed,Maize,0,0.0
+B2,Scentless Mayweed,Scentless Mayweed,307,99.35275080906149
+B2,Scentless Mayweed,Shepherds Purse,0,0.0
+B2,Scentless Mayweed,Small-flowered Cranesbill,0,0.0
+B2,Scentless Mayweed,Sugar beet,0,0.0
+B2,Shepherds Purse,Black-grass,0,0.0
+B2,Shepherds Purse,Charlock,0,0.0
+B2,Shepherds Purse,Cleavers,0,0.0
+B2,Shepherds Purse,Common Chickweed,1,0.7246376811594203
+B2,Shepherds Purse,Common wheat,0,0.0
+B2,Shepherds Purse,Fat Hen,0,0.0
+B2,Shepherds Purse,Loose Silky-bent,0,0.0
+B2,Shepherds Purse,Maize,0,0.0
+B2,Shepherds Purse,Scentless Mayweed,3,2.1739130434782608
+B2,Shepherds Purse,Shepherds Purse,134,97.10144927536231
+B2,Shepherds Purse,Small-flowered Cranesbill,0,0.0
+B2,Shepherds Purse,Sugar beet,0,0.0
+B2,Small-flowered Cranesbill,Black-grass,0,0.0
+B2,Small-flowered Cranesbill,Charlock,0,0.0
+B2,Small-flowered Cranesbill,Cleavers,0,0.0
+B2,Small-flowered Cranesbill,Common Chickweed,0,0.0
+B2,Small-flowered Cranesbill,Common wheat,0,0.0
+B2,Small-flowered Cranesbill,Fat Hen,0,0.0
+B2,Small-flowered Cranesbill,Loose Silky-bent,0,0.0
+B2,Small-flowered Cranesbill,Maize,0,0.0
+B2,Small-flowered Cranesbill,Scentless Mayweed,0,0.0
+B2,Small-flowered Cranesbill,Shepherds Purse,0,0.0
+B2,Small-flowered Cranesbill,Small-flowered Cranesbill,297,100.0
+B2,Small-flowered Cranesbill,Sugar beet,0,0.0
+B2,Sugar beet,Black-grass,0,0.0
+B2,Sugar beet,Charlock,0,0.0
+B2,Sugar beet,Cleavers,0,0.0
+B2,Sugar beet,Common Chickweed,2,0.8658008658008658
+B2,Sugar beet,Common wheat,0,0.0
+B2,Sugar beet,Fat Hen,0,0.0
+B2,Sugar beet,Loose Silky-bent,0,0.0
+B2,Sugar beet,Maize,0,0.0
+B2,Sugar beet,Scentless Mayweed,2,0.8658008658008658
+B2,Sugar beet,Shepherds Purse,0,0.0
+B2,Sugar beet,Small-flowered Cranesbill,0,0.0
+B2,Sugar beet,Sugar beet,227,98.26839826839827
+B4,Black-grass,Black-grass,142,89.30817610062893
+B4,Black-grass,Charlock,0,0.0
+B4,Black-grass,Cleavers,0,0.0
+B4,Black-grass,Common Chickweed,0,0.0
+B4,Black-grass,Common wheat,1,0.628930817610063
+B4,Black-grass,Fat Hen,0,0.0
+B4,Black-grass,Loose Silky-bent,16,10.062893081761008
+B4,Black-grass,Maize,0,0.0
+B4,Black-grass,Scentless Mayweed,0,0.0
+B4,Black-grass,Shepherds Purse,0,0.0
+B4,Black-grass,Small-flowered Cranesbill,0,0.0
+B4,Black-grass,Sugar beet,0,0.0
+B4,Charlock,Black-grass,0,0.0
+B4,Charlock,Charlock,234,100.0
+B4,Charlock,Cleavers,0,0.0
+B4,Charlock,Common Chickweed,0,0.0
+B4,Charlock,Common wheat,0,0.0
+B4,Charlock,Fat Hen,0,0.0
+B4,Charlock,Loose Silky-bent,0,0.0
+B4,Charlock,Maize,0,0.0
+B4,Charlock,Scentless Mayweed,0,0.0
+B4,Charlock,Shepherds Purse,0,0.0
+B4,Charlock,Small-flowered Cranesbill,0,0.0
+B4,Charlock,Sugar beet,0,0.0
+B4,Cleavers,Black-grass,0,0.0
+B4,Cleavers,Charlock,0,0.0
+B4,Cleavers,Cleavers,168,96.55172413793103
+B4,Cleavers,Common Chickweed,3,1.7241379310344827
+B4,Cleavers,Common wheat,3,1.7241379310344827
+B4,Cleavers,Fat Hen,0,0.0
+B4,Cleavers,Loose Silky-bent,0,0.0
+B4,Cleavers,Maize,0,0.0
+B4,Cleavers,Scentless Mayweed,0,0.0
+B4,Cleavers,Shepherds Purse,0,0.0
+B4,Cleavers,Small-flowered Cranesbill,0,0.0
+B4,Cleavers,Sugar beet,0,0.0
+B4,Common Chickweed,Black-grass,0,0.0
+B4,Common Chickweed,Charlock,0,0.0
+B4,Common Chickweed,Cleavers,0,0.0
+B4,Common Chickweed,Common Chickweed,361,98.63387978142076
+B4,Common Chickweed,Common wheat,0,0.0
+B4,Common Chickweed,Fat Hen,0,0.0
+B4,Common Chickweed,Loose Silky-bent,0,0.0
+B4,Common Chickweed,Maize,0,0.0
+B4,Common Chickweed,Scentless Mayweed,4,1.092896174863388
+B4,Common Chickweed,Shepherds Purse,0,0.0
+B4,Common Chickweed,Small-flowered Cranesbill,0,0.0
+B4,Common Chickweed,Sugar beet,1,0.273224043715847
+B4,Common wheat,Black-grass,0,0.0
+B4,Common wheat,Charlock,0,0.0
+B4,Common wheat,Cleavers,0,0.0
+B4,Common wheat,Common Chickweed,0,0.0
+B4,Common wheat,Common wheat,132,100.0
+B4,Common wheat,Fat Hen,0,0.0
+B4,Common wheat,Loose Silky-bent,0,0.0
+B4,Common wheat,Maize,0,0.0
+B4,Common wheat,Scentless Mayweed,0,0.0
+B4,Common wheat,Shepherds Purse,0,0.0
+B4,Common wheat,Small-flowered Cranesbill,0,0.0
+B4,Common wheat,Sugar beet,0,0.0
+B4,Fat Hen,Black-grass,0,0.0
+B4,Fat Hen,Charlock,0,0.0
+B4,Fat Hen,Cleavers,0,0.0
+B4,Fat Hen,Common Chickweed,0,0.0
+B4,Fat Hen,Common wheat,0,0.0
+B4,Fat Hen,Fat Hen,281,98.59649122807016
+B4,Fat Hen,Loose Silky-bent,0,0.0
+B4,Fat Hen,Maize,0,0.0
+B4,Fat Hen,Scentless Mayweed,0,0.0
+B4,Fat Hen,Shepherds Purse,0,0.0
+B4,Fat Hen,Small-flowered Cranesbill,0,0.0
+B4,Fat Hen,Sugar beet,4,1.4035087719298245
+B4,Loose Silky-bent,Black-grass,10,2.5445292620865136
+B4,Loose Silky-bent,Charlock,0,0.0
+B4,Loose Silky-bent,Cleavers,0,0.0
+B4,Loose Silky-bent,Common Chickweed,0,0.0
+B4,Loose Silky-bent,Common wheat,0,0.0
+B4,Loose Silky-bent,Fat Hen,1,0.2544529262086514
+B4,Loose Silky-bent,Loose Silky-bent,382,97.20101781170484
+B4,Loose Silky-bent,Maize,0,0.0
+B4,Loose Silky-bent,Scentless Mayweed,0,0.0
+B4,Loose Silky-bent,Shepherds Purse,0,0.0
+B4,Loose Silky-bent,Small-flowered Cranesbill,0,0.0
+B4,Loose Silky-bent,Sugar beet,0,0.0
+B4,Maize,Black-grass,0,0.0
+B4,Maize,Charlock,0,0.0
+B4,Maize,Cleavers,0,0.0
+B4,Maize,Common Chickweed,0,0.0
+B4,Maize,Common wheat,0,0.0
+B4,Maize,Fat Hen,0,0.0
+B4,Maize,Loose Silky-bent,0,0.0
+B4,Maize,Maize,132,100.0
+B4,Maize,Scentless Mayweed,0,0.0
+B4,Maize,Shepherds Purse,0,0.0
+B4,Maize,Small-flowered Cranesbill,0,0.0
+B4,Maize,Sugar beet,0,0.0
+B4,Scentless Mayweed,Black-grass,0,0.0
+B4,Scentless Mayweed,Charlock,0,0.0
+B4,Scentless Mayweed,Cleavers,0,0.0
+B4,Scentless Mayweed,Common Chickweed,1,0.3236245954692557
+B4,Scentless Mayweed,Common wheat,0,0.0
+B4,Scentless Mayweed,Fat Hen,0,0.0
+B4,Scentless Mayweed,Loose Silky-bent,0,0.0
+B4,Scentless Mayweed,Maize,0,0.0
+B4,Scentless Mayweed,Scentless Mayweed,308,99.67637540453075
+B4,Scentless Mayweed,Shepherds Purse,0,0.0
+B4,Scentless Mayweed,Small-flowered Cranesbill,0,0.0
+B4,Scentless Mayweed,Sugar beet,0,0.0
+B4,Shepherds Purse,Black-grass,0,0.0
+B4,Shepherds Purse,Charlock,0,0.0
+B4,Shepherds Purse,Cleavers,0,0.0
+B4,Shepherds Purse,Common Chickweed,0,0.0
+B4,Shepherds Purse,Common wheat,0,0.0
+B4,Shepherds Purse,Fat Hen,0,0.0
+B4,Shepherds Purse,Loose Silky-bent,0,0.0
+B4,Shepherds Purse,Maize,0,0.0
+B4,Shepherds Purse,Scentless Mayweed,1,0.7246376811594203
+B4,Shepherds Purse,Shepherds Purse,137,99.27536231884058
+B4,Shepherds Purse,Small-flowered Cranesbill,0,0.0
+B4,Shepherds Purse,Sugar beet,0,0.0
+B4,Small-flowered Cranesbill,Black-grass,0,0.0
+B4,Small-flowered Cranesbill,Charlock,0,0.0
+B4,Small-flowered Cranesbill,Cleavers,0,0.0
+B4,Small-flowered Cranesbill,Common Chickweed,0,0.0
+B4,Small-flowered Cranesbill,Common wheat,0,0.0
+B4,Small-flowered Cranesbill,Fat Hen,0,0.0
+B4,Small-flowered Cranesbill,Loose Silky-bent,0,0.0
+B4,Small-flowered Cranesbill,Maize,0,0.0
+B4,Small-flowered Cranesbill,Scentless Mayweed,0,0.0
+B4,Small-flowered Cranesbill,Shepherds Purse,0,0.0
+B4,Small-flowered Cranesbill,Small-flowered Cranesbill,297,100.0
+B4,Small-flowered Cranesbill,Sugar beet,0,0.0
+B4,Sugar beet,Black-grass,0,0.0
+B4,Sugar beet,Charlock,0,0.0
+B4,Sugar beet,Cleavers,0,0.0
+B4,Sugar beet,Common Chickweed,0,0.0
+B4,Sugar beet,Common wheat,0,0.0
+B4,Sugar beet,Fat Hen,0,0.0
+B4,Sugar beet,Loose Silky-bent,0,0.0
+B4,Sugar beet,Maize,1,0.4329004329004329
+B4,Sugar beet,Scentless Mayweed,2,0.8658008658008658
+B4,Sugar beet,Shepherds Purse,0,0.0
+B4,Sugar beet,Small-flowered Cranesbill,0,0.0
+B4,Sugar beet,Sugar beet,228,98.7012987012987

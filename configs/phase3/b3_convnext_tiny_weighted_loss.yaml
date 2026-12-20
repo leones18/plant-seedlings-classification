@@ -1,0 +1,11 @@
+# Phase 3, B3: ConvNeXt-Tiny with inverse-frequency class weights in the training cross-entropy.
+# Everything else is inherited from the Phase-2 E4 config at its selected learning rate 1e-4, so that the existing
+# E4 runs (seeds 0-2) serve as the unbalanced ConvNeXt-Tiny baseline C0. Only one balancing strategy can be active.
+_base_: ../phase2/e4_convnext_tiny.yaml
+experiment_name: b3_convnext_tiny_weighted_loss
+
+train:
+  lr: 0.0001
+
+balancing:
+  strategy: weighted_loss

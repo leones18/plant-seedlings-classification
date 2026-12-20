@@ -1,0 +1,13 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/plant-seedlings-phase1",
+  "title": "plant-seedlings-phase1",
+  "code_file": "kaggle_phase1.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["YOUR_KAGGLE_USERNAME/plant-seedlings-code"],
+  "competition_sources": ["plant-seedlings-classification"],
+  "kernel_sources": []
+}

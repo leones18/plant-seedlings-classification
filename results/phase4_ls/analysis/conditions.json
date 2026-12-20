@@ -1,0 +1,902 @@
+[
+  {
+    "check": "L1 seed 0: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 0: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 0: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 0: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 1: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 1: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 1: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 1: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 2: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 2: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 2: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 2: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 3: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 3: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 3: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 3: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 4: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 4: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 4: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 4: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 5: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 5: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 5: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 5: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 6: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 6: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 6: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 6: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 7: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 7: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 7: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 7: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 8: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 8: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 8: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 8: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 9: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L1 seed 9: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L1 seed 9: label smoothing = 0.05, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L1 seed 9: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L1 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 0: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 0: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 0: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 0: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 1: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 1: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 1: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 1: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 2: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 2: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 2: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 2: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 3: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 3: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 3: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 3: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 4: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 4: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 4: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 4: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 5: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 5: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 5: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 5: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 6: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 6: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 6: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 6: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 7: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 7: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 7: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 7: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 8: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 8: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 8: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 8: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 9: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L2 seed 9: config equals A2 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L2 seed 9: label smoothing = 0.1, no class balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "L2 seed 9: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L2 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 0: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 0: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 0: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 1: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 1: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 1: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 2: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 2: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 2: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 3: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 3: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 3: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 4: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 4: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 4: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 5: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 5: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 5: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 6: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 6: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 6: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 7: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 7: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 7: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 8: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 8: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 8: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L3 seed 9: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L3 seed 9: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L3 seed 9: label smoothing = 0.05, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L3 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 0: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 0: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 0: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 1: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 1: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 1: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 2: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 2: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 2: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 3: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 3: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 3: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 4: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 4: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 4: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 5: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 5: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 5: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 6: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 6: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 6: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 7: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 7: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 7: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 8: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 8: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 8: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "L4 seed 9: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "L4 seed 9: config equals C0 except name, label smoothing and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "L4 seed 9: label smoothing = 0.1, no class balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "None"
+  },
+  {
+    "check": "L4 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  }
+]

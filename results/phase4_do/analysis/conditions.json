@@ -1,0 +1,1102 @@
+[
+  {
+    "check": "D1 seed 0: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 0: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 0: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 0: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 0: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 1: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 1: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 1: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 1: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 1: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 2: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 2: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 2: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 2: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 2: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 3: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 3: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 3: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 3: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 3: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 4: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 4: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 4: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 4: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 4: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 5: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 5: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 5: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 5: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 5: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 6: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 6: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 6: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 6: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 6: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 7: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 7: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 7: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 7: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 7: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 8: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 8: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 8: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 8: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 8: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 9: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 9: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D1 seed 9: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D1 seed 9: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D1 seed 9: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D1 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 0: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 0: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 0: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 0: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 0: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 1: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 1: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 1: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 1: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 1: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 2: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 2: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 2: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 2: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 2: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 3: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 3: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 3: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 3: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 3: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 4: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 4: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 4: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 4: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 4: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 5: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 5: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 5: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 5: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 5: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 6: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 6: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 6: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 6: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 6: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 7: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 7: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 7: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 7: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 7: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 8: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 8: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 8: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 8: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 8: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 9: reference run A2 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 9: config equals A2 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D2 seed 9: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of A2",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': {'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}}"
+  },
+  {
+    "check": "D2 seed 9: validation images, order and labels identical to A2",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D2 seed 9: class order identical to A2",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D2 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 0: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 0: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 0: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 0: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 1: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 1: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 1: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 1: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 2: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 2: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 2: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 2: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 3: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 3: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 3: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 3: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 4: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 4: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 4: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 4: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 5: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 5: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 5: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 5: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 6: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 6: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 6: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 6: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 7: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 7: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 7: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 7: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 8: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 8: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 8: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 8: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 9: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D3 seed 9: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D3 seed 9: classifier dropout 0.2 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.2, 'mixing': None}"
+  },
+  {
+    "check": "D3 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D3 seed 9: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 0: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 0: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 0: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 0: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 1: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 1: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 1: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 1: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 2: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 2: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 2: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 2: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 3: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 3: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 3: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 3: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 4: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 4: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 4: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 4: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 5: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 5: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 5: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 5: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 6: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 6: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 6: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 6: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 7: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 7: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 7: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 7: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 8: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 8: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 8: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 8: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 9: reference run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "D4 seed 9: config equals C0 except name, classifier dropout and the logits flag",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "D4 seed 9: classifier dropout 0.4 (reference 0), no drop path, no label smoothing, no balancing, mixing = that of C0",
+    "status": "PASS",
+    "detail": "{'dropout': 0.4, 'mixing': None}"
+  },
+  {
+    "check": "D4 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "D4 seed 9: class order identical to C0",
+    "status": "PASS",
+    "detail": ""
+  }
+]

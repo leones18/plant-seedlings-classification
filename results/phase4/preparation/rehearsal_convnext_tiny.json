@@ -1,0 +1,15 @@
+{
+  "model": "convnext_tiny",
+  "notebook_sha256": "c6e18e93af356edc3c16714852602d0e5651d90def132cc73f85326c31a00dc5",
+  "pass1": {
+    "completed": 5,
+    "failed": 1
+  },
+  "pass2": {
+    "completed": 15,
+    "resumed": 5
+  },
+  "output_files_after_pass2": 343,
+  "minutes": 18.2,
+  "result": "PASS"
+}

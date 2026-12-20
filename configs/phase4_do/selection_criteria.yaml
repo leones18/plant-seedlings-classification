@@ -1,0 +1,33 @@
+# Phase 4c (classifier dropout) - selection criteria and analysis plan, fixed BEFORE any Phase-4c run exists.
+# The ten-seed rule of Phases 3 (extension) and 4 (configs/phase4/selection_criteria.yaml), no threshold changed. It is applied to
+# each architecture separately; deltas are paired by seed against the REFERENCE arm of that architecture, i.e. the currently
+# selected configuration: A2 (EfficientNet-B0 + CutMix) and C0 (ConvNeXt-Tiny baseline). The 20 reference runs (seeds 0-9) exist and are
+# reused, not retrained. The study measures the INCREMENTAL benefit of classifier dropout on each selected configuration; the two
+# architectures start from different configurations (with / without CutMix), so their responses are not an isolated comparison.
+# Practical decision rules, NOT significance tests. All metrics are validation metrics of the best checkpoint (monitor val_macro_f1).
+baseline: A2                       # reference arm; C0 for ConvNeXt-Tiny (criteria_for only renames the arms)
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+primary_metric: val_macro_f1       # full validation set (950 images)
+min_mean_gain: 0.0025              # +0.25 points
+min_positive_seeds: 7              # the paired gain must be > 0 in at least 7 of the 10 seeds
+max_accuracy_drop: 0.005           # mean accuracy may not fall by more than 0.5 points
+min_strict_gain: 0.0               # mean macro-F1 on the strict subset (896) may not fall
+# Between the two qualifying dropout probabilities of one architecture: if their primary means differ by less than min_mean_gain, the higher mean
+# Black-grass F1 wins, then the order below (the smaller probability, the weaker intervention). Otherwise the higher primary mean wins.
+tie_metric: black_grass_f1
+preference: [D1, D2]               # D3, D4 for ConvNeXt-Tiny
+# Always reported next to the rule, NOT part of it (as in Phase 4): the median paired difference, the range of the mean difference
+# when one seed is left out, and the flag "fragile" (a qualifying candidate whose mean gain falls below min_mean_gain when any one
+# seed is left out). The 95 % intervals (t, n - 1 = 9) describe training variability on the fixed validation split; they are not
+# adjusted for the four comparisons (two probabilities x two architectures) and carry no significance claim.
+# Multiple comparisons and validation-based selection: two dropout probabilities per architecture are compared with a reference on the same
+# validation split that also drives early stopping and checkpoint choice; the selected probability is therefore optimistically biased
+# and must be confirmed on data not used here before any claim about test performance is made.
+#
+# SECONDARY ANALYSIS - calibration (never overrides the selection above; no decision is taken from it):
+calibration:
+  source: unmodified float32 validation logits of the best checkpoint; ORIGINAL hard validation labels; no temperature scaling
+  ece_bins: 15                     # equal-width bins of the top-label confidence, (b/15, (b+1)/15] (Guo et al., 2017)
+  metrics: [ece, nll, brier, mean_confidence, confidence_correct, confidence_wrong]
+  brier: multiclass, mean over images of the sum over classes of (p_k - y_k)^2
+  paired_against_reference: true   # paired differences per seed with 95 % t-intervals, descriptive only

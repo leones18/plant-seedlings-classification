@@ -1,0 +1,272 @@
+{
+  "decisions": [
+    {
+      "model": "efficientnet_b0",
+      "seed_set": "original_0-2",
+      "decided": true,
+      "selected": null,
+      "verdicts": {
+        "B1": {
+          "mean_gain": 0.0012987008480038382,
+          "gain_per_seed": {
+            "0": 0.002761456060849765,
+            "1": 0.003263916575141912,
+            "2": -0.002129270091980162
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": true,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": false
+        },
+        "B2": {
+          "mean_gain": -0.000917488383438784,
+          "gain_per_seed": {
+            "0": 0.002582586771318951,
+            "1": -0.003619213855428738,
+            "2": -0.0017158380662065653
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": false
+          },
+          "qualifies": false
+        }
+      },
+      "criteria": {
+        "baseline": "B0",
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "primary_metric": "val_macro_f1",
+        "min_mean_gain": 0.0025,
+        "min_positive_seeds": 2,
+        "max_accuracy_drop": 0.005,
+        "min_strict_gain": 0.0,
+        "tie_metric": "black_grass_f1",
+        "preference": [
+          "B1",
+          "B2"
+        ]
+      }
+    },
+    {
+      "model": "efficientnet_b0",
+      "seed_set": "all_0-9",
+      "decided": true,
+      "selected": null,
+      "verdicts": {
+        "B1": {
+          "mean_gain": 0.0003779113937321998,
+          "gain_per_seed": {
+            "0": 0.002761456060849765,
+            "1": 0.003263916575141912,
+            "2": -0.002129270091980162,
+            "3": 0.006914294376220376,
+            "4": -0.009671236746543022,
+            "5": -0.009414626471574983,
+            "6": -0.00187118109315354,
+            "7": 0.0018409340841224475,
+            "8": -0.000300756775919786,
+            "9": 0.01238558402015899
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": false
+        },
+        "B2": {
+          "mean_gain": 0.0010122811516100505,
+          "gain_per_seed": {
+            "0": 0.002582586771318951,
+            "1": -0.003619213855428738,
+            "2": -0.0017158380662065653,
+            "3": -0.0014406467647490873,
+            "4": 0.0015458143114388534,
+            "5": -0.0003207940669707199,
+            "6": 0.0010437714861951664,
+            "7": -0.002843291655638236,
+            "8": 0.003074512623017722,
+            "9": 0.011815910733123158
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": false
+        }
+      },
+      "criteria": {
+        "baseline": "B0",
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "primary_metric": "val_macro_f1",
+        "min_mean_gain": 0.0025,
+        "min_positive_seeds": 7,
+        "max_accuracy_drop": 0.005,
+        "min_strict_gain": 0.0,
+        "tie_metric": "black_grass_f1",
+        "preference": [
+          "B1",
+          "B2"
+        ]
+      }
+    },
+    {
+      "model": "convnext_tiny",
+      "seed_set": "original_0-2",
+      "decided": true,
+      "selected": null,
+      "verdicts": {
+        "B3": {
+          "mean_gain": -0.0027965520793552154,
+          "gain_per_seed": {
+            "0": -0.000640017788603453,
+            "1": -0.004333021423980621,
+            "2": -0.003416617025481572
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": false
+          },
+          "qualifies": false
+        },
+        "B4": {
+          "mean_gain": -0.0013479055875341706,
+          "gain_per_seed": {
+            "0": -0.0027375127660176357,
+            "1": -0.003262615298696203,
+            "2": 0.001956411302111327
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": false
+          },
+          "qualifies": false
+        }
+      },
+      "criteria": {
+        "baseline": "C0",
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "primary_metric": "val_macro_f1",
+        "min_mean_gain": 0.0025,
+        "min_positive_seeds": 2,
+        "max_accuracy_drop": 0.005,
+        "min_strict_gain": 0.0,
+        "tie_metric": "black_grass_f1",
+        "preference": [
+          "B3",
+          "B4"
+        ]
+      }
+    },
+    {
+      "model": "convnext_tiny",
+      "seed_set": "all_0-9",
+      "decided": true,
+      "selected": null,
+      "verdicts": {
+        "B3": {
+          "mean_gain": -0.002573449196047084,
+          "gain_per_seed": {
+            "0": -0.000640017788603453,
+            "1": -0.004333021423980621,
+            "2": -0.003416617025481572,
+            "3": -0.006464734818231843,
+            "4": -0.001845623637076188,
+            "5": -0.0014932530958707835,
+            "6": -0.005390531668532539,
+            "7": 0.0007438330531156501,
+            "8": -0.00048641713880137605,
+            "9": -0.0024081084170081146
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": false
+          },
+          "qualifies": false
+        },
+        "B4": {
+          "mean_gain": -0.0023663924538521062,
+          "gain_per_seed": {
+            "0": -0.0027375127660176357,
+            "1": -0.003262615298696203,
+            "2": 0.001956411302111327,
+            "3": -0.004790320561813721,
+            "4": 0.002691238350461256,
+            "5": -0.0039464135733024985,
+            "6": 0.0010162827696857946,
+            "7": -0.002238696418085717,
+            "8": -0.011305280326052047,
+            "9": -0.0010470180168116183
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": false
+          },
+          "qualifies": false
+        }
+      },
+      "criteria": {
+        "baseline": "C0",
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "primary_metric": "val_macro_f1",
+        "min_mean_gain": 0.0025,
+        "min_positive_seeds": 7,
+        "max_accuracy_drop": 0.005,
+        "min_strict_gain": 0.0,
+        "tie_metric": "black_grass_f1",
+        "preference": [
+          "B3",
+          "B4"
+        ]
+      }
+    }
+  ],
+  "missing": [],
+  "assumptions": "95 % interval of the mean paired difference: mean +/- t(0.975, n-1) * s / sqrt(n). It assumes that the per-seed differences are independent and approximately normally distributed (not testable with so few values). A seed only varies head initialisation, data order or sampling, augmentation and GPU non-determinism; the split and the 950 validation images are fixed, so the interval says nothing about new images. It is not adjusted for the many metrics and arms compared. The extension was decided after seeds 0-2 had been observed (supplementary, not preregistered; the interval for the new seeds 3-9 alone is shown as a sensitivity analysis). Checkpoints were selected on the same validation set. For seeds 0-2 the baselines come from an earlier Kaggle session than the balanced runs; for seeds 3-9 they share one session. Pairing is tighter for weighted loss (same sample order as the baseline of the seed) than for weighted sampling."
+}

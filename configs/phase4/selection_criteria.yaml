@@ -1,0 +1,25 @@
+# Phase 4 (MixUp / CutMix) - selection criteria and analysis plan, fixed BEFORE any Phase-4 run exists.
+# They are the Phase-3 ten-seed rule (configs/phase3/selection_criteria_extension.yaml) without any change of a threshold:
+# the same four thresholds keep the two studies comparable, and ten paired seeds per comparison are available from the
+# start. Practical decision rules, NOT significance tests. Applied mechanically by plant_seedlings.phase4.analyse (via
+# plant_seedlings.phase3.apply_selection) to each architecture separately; all metrics are validation metrics of the best
+# checkpoint (monitor val_macro_f1); deltas are paired by seed against the unbalanced baseline of the same architecture
+# (B0 for EfficientNet-B0, C0 for ConvNeXt-Tiny; the 20 existing runs of seeds 0-9 are reused, not retrained).
+baseline: B0                       # C0 for ConvNeXt-Tiny (criteria_for only renames the arms)
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+primary_metric: val_macro_f1       # full validation set (950 images)
+min_mean_gain: 0.0025              # +0.25 points
+min_positive_seeds: 7              # the paired gain must be > 0 in at least 7 of the 10 seeds
+max_accuracy_drop: 0.005           # mean accuracy may not fall by more than 0.5 points
+min_strict_gain: 0.0               # mean macro-F1 on the strict subset (896) may not fall
+# Between two qualifying methods of one architecture (unchanged logic): if their primary means differ by less than
+# min_mean_gain, the higher mean Black-grass F1 wins, then the order below (MixUp first, the older and simpler method).
+tie_metric: black_grass_f1
+preference: [A1, A2]               # A3, A4 for ConvNeXt-Tiny
+# The decision requires all ten seeds of the baseline and both methods; no decision is taken on incomplete data.
+# NOT part of the rule, but fixed in advance and always reported next to it (lesson of the Phase-3 extension, where one
+# weak baseline run decided the sign of two small mean differences):
+#   - the median paired difference and the range of the mean difference when one seed is left out;
+#   - a candidate that qualifies is called "fragile" if its mean gain falls below min_mean_gain when any one seed is left out.
+# The 95 % intervals (t, n - 1 = 9) describe training variability on the fixed validation split; they are not adjusted
+# for the four comparisons and carry no significance claim. The decision stays that of the rule above.

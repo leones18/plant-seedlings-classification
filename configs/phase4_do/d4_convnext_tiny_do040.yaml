@@ -1,0 +1,16 @@
+# Phase 4c, D4: ConvNeXt-Tiny baseline (C0, no mixing) + classifier dropout p = 0.4 (timm drop_rate: head.drop before head.fc; no
+# layer is added, stochastic depth stays 0, label smoothing 0). Everything else is inherited unchanged from the Phase-2
+# ConvNeXt-Tiny config at its selected learning rate 0.0001, i.e. the configuration of C0 (p = 0.0); the only differences to C0 are
+# model.dropout and the output flag that also stores the unmodified validation logits. p is fixed before any run
+# (docs/phase4_dropout_plan.md); no sweep.
+_base_: ../phase2/e4_convnext_tiny.yaml
+experiment_name: d4_convnext_tiny_do040
+
+model:
+  dropout: 0.4
+
+train:
+  lr: 0.0001
+
+output:
+  save_val_logits: true

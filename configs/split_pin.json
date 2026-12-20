@@ -1,0 +1,12 @@
+{
+  "split_fingerprint": "d98495d83309da2e75a81a88e49ea47e22bdeb76e8ca7e283ccaaa5fdfbc5fd1",
+  "base_split_fingerprint": "e4d01c843ef6e4cee0aa60af8075deb560cf15a559880333af05a4eb7b2c0328",
+  "edges_digest_sha256": "560e3e705f013c92303df3ed1bbff3dea2f085201a7cf28191d9406f5f4c3dd3",
+  "n_edges_used": 61,
+  "n_edges_total": 76,
+  "swap_exclusions_digest_sha256": "d77d2dc44663a7055c1e874d10d5ad276156a470319ad31d3f8016e42db6b77d",
+  "n_swap_exclusions": 419,
+  "strict_subset": "results/phase1_run3/candidates/v2d/val_strict.csv",
+  "n_unreviewed_required_pairs": 0,
+  "source_split_dir": "results/phase1_run3/candidates/v2d"
+}

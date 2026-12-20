@@ -1,0 +1,208 @@
+{
+ "mutants": 27,
+ "applied": 27,
+ "detected": 26,
+ "survived": [
+  "NaN / infinity accepted"
+ ],
+ "not_applied": [],
+ "mutation_copy_restored_to_the_start_state_by_sha256": true,
+ "repository_files_equal_to_the_start_state": false,
+ "mutants_were_applied_to_a_copy_only": true,
+ "results": [
+  {
+   "mutant": "factory ignores model.dropout",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k exactly_one or zeroes",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_exactly_one_classifier_dropout_at_the_architectures_own_position[0.2-efficientnet_b0]"
+  },
+  {
+   "mutant": "factory adds stochastic depth",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k exactly_one or other_dropout",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_exactly_one_classifier_dropout_at_the_architectures_own_position[0.0-efficientnet_b0]"
+  },
+  {
+   "mutant": "factory default 0.2 instead of 0.0",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k valid_probabilities or archived",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_valid_probabilities[None-0.0] - assert (0...."
+  },
+  {
+   "mutant": "p = 1 accepted",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k invalid",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_invalid_probabilities_are_refused[1.0] - F..."
+  },
+  {
+   "mutant": "negative p accepted",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k invalid",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_invalid_probabilities_are_refused[-0.1] - ..."
+  },
+  {
+   "mutant": "NaN / infinity accepted",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k invalid",
+   "result": "SURVIVED",
+   "first_failing_test": ""
+  },
+  {
+   "mutant": "boolean accepted",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k invalid",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_invalid_probabilities_are_refused[False]"
+  },
+  {
+   "mutant": "string accepted (coerced)",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k invalid",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_invalid_probabilities_are_refused[0.2] - T..."
+  },
+  {
+   "mutant": "returned value not a float",
+   "file": "src/plant_seedlings/models/factory.py",
+   "tests": "tests/test_dropout.py -k valid_probabilities",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_dropout.py::test_valid_probabilities[0-0.0] - AssertionErro..."
+  },
+  {
+   "mutant": "fixed probability of D2 changed",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k matrix or dropout_and or config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "fixed probability of D3 changed",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k matrix or dropout_and or config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "reference dropout of ConvNeXt assumed 0.1",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k matrix or config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "plan not interleaved by seed",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k matrix",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "config gate: seed difference not expected",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_config_gate_passes_for_the_real_configurations[efficientnet_b0]"
+  },
+  {
+   "mutant": "config gate: probability validity not checked",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k invalid_probability",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_config_gate_refuses_an_invalid_probability"
+  },
+  {
+   "mutant": "run check: dropout value not checked",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k themselves or d1_run_is_not",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_a_d1_run_is_not_accepted_as_d2 - assert F..."
+  },
+  {
+   "mutant": "run check: drop path not checked",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k themselves",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_the_dropout_checks_themselves_detect_each_wrong_setting[model-kw0-drop-path]"
+  },
+  {
+   "mutant": "run check: label smoothing in config not checked",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k themselves",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_the_dropout_checks_themselves_detect_each_wrong_setting[train-kw1-label smoothing is not 0]"
+  },
+  {
+   "mutant": "run check: logits flag not checked",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k themselves",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_the_dropout_checks_themselves_detect_each_wrong_setting[output-kw2-does not request the validation logits]"
+  },
+  {
+   "mutant": "run check: mixing of the reference not checked",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-differ]"
+  },
+  {
+   "mutant": "run check: dropout checks skipped entirely",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_run_checks_detect_a_damaged_or_inconsistent_record[<lambda>-unreadable0]"
+  },
+  {
+   "mutant": "run check: logits NLL tolerance disabled",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-NLL]"
+  },
+  {
+   "mutant": "run check: logits argmax not compared",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-reproduce the saved predictions]"
+  },
+  {
+   "mutant": "run check: logits dtype not checked",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-dtype]"
+  },
+  {
+   "mutant": "analysis: preference order reversed",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k tie_between",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_tie_between_two_qualifying_probabilities_prefers_the_smaller_one_last"
+  },
+  {
+   "mutant": "analysis: fragile flag never set",
+   "file": "src/plant_seedlings/phase4do.py",
+   "tests": "tests/test_phase4do.py -m not slow -k fragile",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_fragile_and_thresholds - assert (True and..."
+  },
+  {
+   "mutant": "selection criteria: positive-seed threshold lowered",
+   "file": "configs/phase4_do/selection_criteria.yaml",
+   "tests": "tests/test_phase4do.py -m not slow -k criteria",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4do.py::test_criteria_gate_detects_a_changed_file - As..."
+  }
+ ],
+ "equivalent_mutants": {
+  "NaN / infinity accepted": "equivalent: NaN fails 0.0 <= p, +inf fails p < 1.0 and -inf fails 0.0 <= p, so removing math.isfinite does not change behaviour; test_invalid_probabilities_are_refused covers nan, inf and -inf and passes with and without the clause. No test can kill it."
+ },
+ "detected_of_non_equivalent": "26/26",
+ "repository_change_explained": "repository_files_equal_to_the_start_state is False because another session created tests/test_phase4do_analysis.py, scripts/check_phase4do_reference_logits.py and scripts/build_phase4do_report.cjs during the test; the mutation copy was restored (SHA-256) and the repository was never touched by the test."
+}

@@ -1,0 +1,236 @@
+{
+ "mutants": 32,
+ "applied": 32,
+ "detected": 32,
+ "survived": [],
+ "not_applied": [],
+ "mutation_copy_restored_to_the_start_state_by_sha256": true,
+ "repository_files_equal_to_the_start_state": true,
+ "mutants_were_applied_to_a_copy_only": true,
+ "results": [
+  {
+   "mutant": "smoothing prior 1/(K-1) instead of 1/K",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_target_is_the_papers_formula_and_sums_to_one[0.05]"
+  },
+  {
+   "mutant": "smoothing without the (1 - epsilon) factor",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_target_is_the_papers_formula_and_sums_to_one[0.05]"
+  },
+  {
+   "mutant": "smoothing applied twice to the mixed target",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_mixed_loss_is_lambda_weighted_smoothed_cross_entropy_applied_once[0.05-cutmix]"
+  },
+  {
+   "mutant": "mixer ignores epsilon",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_mixed_loss_is_lambda_weighted_smoothed_cross_entropy_applied_once[0.05-cutmix]"
+  },
+  {
+   "mutant": "mixer stores no epsilon",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_mixed_loss_is_lambda_weighted_smoothed_cross_entropy_applied_once[0.05-cutmix]"
+  },
+  {
+   "mutant": "epsilon = 1 accepted",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_invalid_epsilons_are_rejected_everywhere[1.0]"
+  },
+  {
+   "mutant": "negative epsilon accepted",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_invalid_epsilons_are_rejected_everywhere[-0.1]"
+  },
+  {
+   "mutant": "NaN epsilon accepted",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_invalid_epsilons_are_rejected_everywhere[nan]"
+  },
+  {
+   "mutant": "boolean epsilon accepted",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_boolean_epsilon_is_rejected[False]"
+  },
+  {
+   "mutant": "mixing still refuses label smoothing",
+   "file": "src/plant_seedlings/training/mixing.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "ERROR tests/test_label_smoothing.py::test_the_logits_flag_changes_nothing_in_training"
+  },
+  {
+   "mutant": "trainer criterion ignores epsilon",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_invalid_epsilons_are_rejected_everywhere[-0.1]"
+  },
+  {
+   "mutant": "trainer builds the mixer without epsilon",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_the_trainer_hands_epsilon_to_the_mixer"
+  },
+  {
+   "mutant": "validation criterion smoothed",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_validation_loss_is_the_unsmoothed_cross_entropy_of_the_saved_logits"
+  },
+  {
+   "mutant": "metrics.json does not record epsilon",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_label_smoothing.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_label_smoothing.py::test_smoothing_is_recorded_and_changes_training_but_not_the_format"
+  },
+  {
+   "mutant": "validation logits never requested",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k real_runs",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_real_runs_are_recorded_with_their_smoothing_records_and_logits"
+  },
+  {
+   "mutant": "stored logits are not the model's logits (scaled)",
+   "file": "src/plant_seedlings/training/engine.py",
+   "tests": "tests/test_label_smoothing.py tests/test_phase4ls.py -m not slow -k real_runs or recovered",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_real_runs_are_recorded_with_their_smoothing_records_and_logits"
+  },
+  {
+   "mutant": "calibration: 10 bins instead of 15",
+   "file": "src/plant_seedlings/calibration.py",
+   "tests": "tests/test_calibration.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_calibration.py::test_the_binning_is_the_predefined_one_15_equal_width_bins_closed_on_the_right"
+  },
+  {
+   "mutant": "calibration: bin edges floor instead of ceil",
+   "file": "src/plant_seedlings/calibration.py",
+   "tests": "tests/test_calibration.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_calibration.py::test_the_binning_is_the_predefined_one_15_equal_width_bins_closed_on_the_right"
+  },
+  {
+   "mutant": "calibration: ECE not weighted by bin size",
+   "file": "src/plant_seedlings/calibration.py",
+   "tests": "tests/test_calibration.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_calibration.py::test_metrics_equal_a_naive_python_implementation"
+  },
+  {
+   "mutant": "calibration: Brier averaged over classes",
+   "file": "src/plant_seedlings/calibration.py",
+   "tests": "tests/test_calibration.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_calibration.py::test_metrics_equal_a_naive_python_implementation"
+  },
+  {
+   "mutant": "calibration: NLL with the wrong sign",
+   "file": "src/plant_seedlings/calibration.py",
+   "tests": "tests/test_calibration.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_calibration.py::test_metrics_equal_a_naive_python_implementation"
+  },
+  {
+   "mutant": "calibration: softmax without max subtraction",
+   "file": "src/plant_seedlings/calibration.py",
+   "tests": "tests/test_calibration.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_calibration.py::test_perfectly_calibrated_and_extreme_cases"
+  },
+  {
+   "mutant": "calibration: confidence of wrong predictions over the correct ones",
+   "file": "src/plant_seedlings/calibration.py",
+   "tests": "tests/test_calibration.py",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_calibration.py::test_hand_computed_cases - assert (0.8 == 0..."
+  },
+  {
+   "mutant": "run check: wrong epsilon in metrics.json not detected",
+   "file": "src/plant_seedlings/phase4ls.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_run_checks_detect_a_damaged_or_inconsistent_record[L1-go-label smoothing is not0]"
+  },
+  {
+   "mutant": "run check: logits NLL tolerance disabled",
+   "file": "src/plant_seedlings/phase4ls.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_run_checks_detect_a_damaged_or_inconsistent_record[L1-go-NLL]"
+  },
+  {
+   "mutant": "run check: logits argmax not compared with the predictions",
+   "file": "src/plant_seedlings/phase4ls.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_run_checks_detect_a_damaged_or_inconsistent_record[L1-go-reproduce the saved predictions]"
+  },
+  {
+   "mutant": "run check: dtype of the logits not checked",
+   "file": "src/plant_seedlings/phase4ls.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_run_checks_detect_a_damaged_or_inconsistent_record[L1-go-dtype]"
+  },
+  {
+   "mutant": "fixed epsilon of L2 changed",
+   "file": "src/plant_seedlings/phase4ls.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k matrix or epsilons or config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "reference arm of EfficientNet-B0 changed to A1",
+   "file": "src/plant_seedlings/phase4ls.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k matrix or criteria or config_gate or analysis or decision",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "selection criteria: positive-seed threshold lowered",
+   "file": "configs/phase4_ls/selection_criteria.yaml",
+   "tests": "tests/test_phase4ls.py -m not slow -k criteria",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_criteria_gate_detects_a_changed_file - As..."
+  },
+  {
+   "mutant": "reference recovery: label flips unlimited",
+   "file": "src/plant_seedlings/phase4ls_reference.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k recovery_flags",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_recovery_flags_a_reference_whose_saved_predictions_disagree"
+  },
+  {
+   "mutant": "reference recovery: logits written as float64",
+   "file": "src/plant_seedlings/phase4ls_reference.py",
+   "tests": "tests/test_phase4ls.py -m not slow -k recovered_logits",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4ls.py::test_recovered_logits_reproduce_the_saved_predictions_of_the_reference_run"
+  }
+ ]
+}

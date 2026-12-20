@@ -1,0 +1,6 @@
+results/phase4_do/verification/report_verification_phase4do.json
+results/phase4_do/verification/verification_60_runs.json
+results/phase4_do/verification/verification_60_runs.md
+results/phase4_ls/verification/report_verification_phase4ls.json
+results/phase4_ls/verification/verification_60_runs.json
+results/phase4_ls/verification/verification_60_runs.md

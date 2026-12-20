@@ -1,0 +1,179 @@
+{
+  "fingerprint_v2d": "d98495d83309da2e75a81a88e49ea47e22bdeb76e8ca7e283ccaaa5fdfbc5fd1",
+  "fingerprint_v2b": "45b8289feb3fff33ce94a3799958392c189815668088c473ff0a3a2641b4ffc7",
+  "v2d_rebuilt_twice_identical": true,
+  "v2b_rebuilt_from_run3_inputs_identical": true,
+  "edges_digest_v2d": "560e3e705f013c92303df3ed1bbff3dea2f085201a7cf28191d9406f5f4c3dd3",
+  "n_edges_v2d_total": 76,
+  "n_edges_v2d_used": 61,
+  "n_images": {
+    "v1": 4750,
+    "v2b": 4750,
+    "v2d": 4750
+  },
+  "same_image_set_and_labels": true,
+  "no_test_images": true,
+  "sizes": {
+    "v2b": [
+      3800,
+      950
+    ],
+    "v2d": [
+      3800,
+      950
+    ]
+  },
+  "class_val_counts_equal_v1_v2b_v2d": true,
+  "v2d_groups": 53,
+  "v2d_images_in_groups": 112,
+  "v2d_largest_group": 6,
+  "v2d_multi_class_groups": [],
+  "v2d_crossing_groups": 0,
+  "similar_pairs_grouped_transitively": [],
+  "cross_split_by_category": [
+    {
+      "category": "bestätigtes Duplikat",
+      "pairs": 13,
+      "crossing_v2b": 3,
+      "crossing_v2d": 0
+    },
+    {
+      "category": "bloße visuelle Ähnlichkeit",
+      "pairs": 23,
+      "crossing_v2b": 8,
+      "crossing_v2d": 13
+    },
+    {
+      "category": "ungeprüft (P4/5, gruppiert)",
+      "pairs": 40,
+      "crossing_v2b": 0,
+      "crossing_v2d": 0
+    },
+    {
+      "category": "unklar",
+      "pairs": 3,
+      "crossing_v2b": 0,
+      "crossing_v2d": 0
+    },
+    {
+      "category": "wahrscheinliche Wiederholungsaufnahme",
+      "pairs": 5,
+      "crossing_v2b": 4,
+      "crossing_v2d": 0
+    }
+  ],
+  "crossing_pairs_v2b": [
+    {
+      "source": "E03",
+      "category": "wahrscheinliche Wiederholungsaufnahme",
+      "a": "Small-flowered Cranesbill/2a1966ff8.png",
+      "b": "Small-flowered Cranesbill/7a07efc0c.png"
+    },
+    {
+      "source": "E05",
+      "category": "wahrscheinliche Wiederholungsaufnahme",
+      "a": "Small-flowered Cranesbill/6b666de44.png",
+      "b": "Small-flowered Cranesbill/9f4b3c440.png"
+    },
+    {
+      "source": "E08",
+      "category": "bestätigtes Duplikat",
+      "a": "Loose Silky-bent/1f57bde3c.png",
+      "b": "Loose Silky-bent/6af4dbc15.png"
+    },
+    {
+      "source": "E10",
+      "category": "bestätigtes Duplikat",
+      "a": "Loose Silky-bent/27b301a16.png",
+      "b": "Loose Silky-bent/d0228efc3.png"
+    },
+    {
+      "source": "E12",
+      "category": "wahrscheinliche Wiederholungsaufnahme",
+      "a": "Small-flowered Cranesbill/a3d92fb5a.png",
+      "b": "Small-flowered Cranesbill/f46902555.png"
+    },
+    {
+      "source": "E14",
+      "category": "wahrscheinliche Wiederholungsaufnahme",
+      "a": "Small-flowered Cranesbill/789711110.png",
+      "b": "Small-flowered Cranesbill/9f87371b2.png"
+    },
+    {
+      "source": "E15",
+      "category": "bestätigtes Duplikat",
+      "a": "Scentless Mayweed/3a4f03cad.png",
+      "b": "Scentless Mayweed/9985f08e7.png"
+    }
+  ],
+  "moved_v2b_to_v2d": 38,
+  "moved_by_cause": {
+    "Ausgleichstausch (gleiche Klasse, Klassenzahlen konstant)": 27,
+    "Gruppe in v2d auf Mehrheitsseite verschoben (neue/geänderte Gruppe)": 7,
+    "in v2b nur wegen einer jetzt entfernten Kante verschoben -> zurück auf v1-Seite": 4
+  },
+  "moved_by_class": {
+    "Common Chickweed": 18,
+    "Small-flowered Cranesbill": 8,
+    "Loose Silky-bent": 6,
+    "Black-grass": 4,
+    "Scentless Mayweed": 2
+  },
+  "decisions_changing_split": [
+    "D09",
+    "D11",
+    "D55",
+    "D07",
+    "D10",
+    "D59",
+    "E03",
+    "E05",
+    "E08",
+    "E10",
+    "E12",
+    "E14",
+    "E15"
+  ],
+  "decisions_changing_own_classes": [
+    "D09",
+    "D11",
+    "D55",
+    "D07",
+    "D10",
+    "D59",
+    "E03",
+    "E05",
+    "E08",
+    "E10",
+    "E12",
+    "E14",
+    "E15"
+  ],
+  "decisions_changing_edges_only": [
+    "D02",
+    "D03",
+    "D04",
+    "D06",
+    "D08",
+    "D12",
+    "D52",
+    "D56",
+    "D58",
+    "X01"
+  ],
+  "val_with_train_nn_ge_095": {
+    "v2b": 61,
+    "v2d": 54
+  },
+  "strict_val_size": {
+    "v2b": 889,
+    "v2d": 896
+  },
+  "v2d_cos095_status": {
+    "nur 290-px-Vorprüfung: 3_similar_plants_only": 29,
+    "nur 290-px-Vorprüfung: 4_unclear": 10,
+    "manuell: bloße visuelle Ähnlichkeit": 8,
+    "nur 290-px-Vorprüfung: 2_likely_repeat_recording": 7
+  },
+  "v2b_cos095_still_present_in_v2d": 54
+}

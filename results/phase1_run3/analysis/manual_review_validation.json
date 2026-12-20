@@ -1,0 +1,75 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "check": "Duplikat-Tabelle: gleiche Spalten wie die Review-Tabelle aus Lauf 2",
+      "status": "PASS",
+      "detail": "30 Spalten"
+    },
+    {
+      "check": "Duplikat-Tabelle: 68 Zeilen, pair_id eindeutig",
+      "status": "PASS",
+      "detail": "68 Zeilen"
+    },
+    {
+      "check": "Duplikat-Tabelle: alle Nicht-Entscheidungsspalten unverändert (Dateipfade, Klassen, Splits, Kennzahlen)",
+      "status": "PASS",
+      "detail": "abweichende pair_id: []"
+    },
+    {
+      "check": "Duplikat-Tabelle: die 28 D-Paare = Prioritäten 1–3",
+      "status": "PASS",
+      "detail": "28 Paare"
+    },
+    {
+      "check": "Alle 28 D-Paare haben ein gültiges manual_verdict",
+      "status": "PASS",
+      "detail": "{'not_duplicate': 15, 'duplicate': 10, 'unsure': 3}"
+    },
+    {
+      "check": "Alle 28 D-Paare haben eine Labelentscheidung (keep/check)",
+      "status": "PASS",
+      "detail": "{'keep': 28}"
+    },
+    {
+      "check": "Prioritäten 4–5 (40 Paare): keine manuellen Einträge (nicht Teil dieser Review)",
+      "status": "PASS",
+      "detail": "0 Zeilen mit Eintrag"
+    },
+    {
+      "check": "DINOv2/Szene-Tabelle: 16 Zeilen, review_id eindeutig = E01–E15 + X01",
+      "status": "PASS",
+      "detail": "['E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'E07', 'E08', 'E09', 'E10', 'E11', 'E12', 'E13', 'E14', 'E15', 'X01']"
+    },
+    {
+      "check": "DINOv2/Szene-Tabelle: Dateipfade und Klassen = festgelegte Paarliste",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Alle 16 E/X-Paare haben eine gültige Kategorie",
+      "status": "PASS",
+      "detail": "{'bloße visuelle Ähnlichkeit': 8, 'wahrscheinliche Wiederholungsaufnahme': 5, 'bestätigtes Duplikat': 3}"
+    },
+    {
+      "check": "Paarliste unverändert seit dem Kaggle-Export (Digest)",
+      "status": "PASS",
+      "detail": "f85048f34b3cd0e1"
+    },
+    {
+      "check": "Zuordnungsprüfung der Originale (build_review_page.py)",
+      "status": "PASS",
+      "detail": "PASS"
+    },
+    {
+      "check": "Jede der 44 Entscheidungen gehört zu genau den exportierten Originalbildern A/B",
+      "status": "PASS",
+      "detail": "44/44"
+    },
+    {
+      "check": "Keine widersprüchlichen Entscheidungen für dasselbe Bildpaar",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

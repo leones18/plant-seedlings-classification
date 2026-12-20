@@ -1,0 +1,5 @@
+Model,Parameters,"Train time / run (s), mean ± SD",Epochs run (mean),Time / epoch (s),"Val. inference, 950 images (s)","Peak GPU memory, batch 32 (GB)",Val. macro-F1 (%)
+Simple CNN,1176300,869 ± 3,30.0,29.0,4.67,not measured,92.14
+ResNet18,11182668,833 ± 24,29.7,28.0,4.62,not measured,97.11
+EfficientNet-B0,4022920,877 ± 13,30.0,29.2,4.59,1.53,97.92
+ConvNeXt-Tiny,27829356,891 ± 89,28.3,31.4,4.77,2.45,98.37

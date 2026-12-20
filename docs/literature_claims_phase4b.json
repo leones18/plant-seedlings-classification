@@ -1,0 +1,311 @@
+{
+ "method": "PDFs could not be text-extracted locally (no pdftotext/mutool/qpdf; pypdf, pdfminer, PyMuPDF not installed in the project .venv or system python3), so the PDFs were NOT downloaded. Instead each paper's full text was fetched with curl from the ar5iv HTML rendering (https://ar5iv.labs.arxiv.org/html/<id>), which is a LaTeXML conversion of the authors' own LaTeX source (equations, tables and captions intact), saved into a separate scratch subdirectory per paper, converted to plain text with a stdlib html.parser script (python -I), and read/grepped directly. Nothing from the downloads was executed. Caveat: ar5iv may reflect a different arXiv version than the latest PDF; all quoted numbers are from that rendering.",
+ "papers_read": [
+  {
+   "arxiv": "1512.00567",
+   "text_source": "ar5iv HTML via curl"
+  },
+  {
+   "arxiv": "1906.02629",
+   "text_source": "ar5iv HTML via curl"
+  },
+  {
+   "arxiv": "1905.04899",
+   "text_source": "ar5iv HTML via curl"
+  },
+  {
+   "arxiv": "1710.09412",
+   "text_source": "ar5iv HTML via curl"
+  },
+  {
+   "arxiv": "1706.04599",
+   "text_source": "ar5iv HTML via curl"
+  },
+  {
+   "arxiv": "1905.11001",
+   "text_source": "ar5iv HTML via curl"
+  },
+  {
+   "arxiv": "2201.03545",
+   "text_source": "ar5iv HTML via curl"
+  },
+  {
+   "arxiv": "2012.12877",
+   "text_source": "ar5iv HTML via curl"
+  }
+ ],
+ "additional_findings": [
+  "Szegedy puts eps mass on all K classes (true-class target 1-eps+eps/K); Mueller matches; Zhang uses eps/10 on wrong classes for K=10; Thulasidasan and DeiT put eps on the non-true classes only. Report the exact parameterisation when citing.",
+  "Szegedy: text says ~0.2% in both metrics; Table 3 shows 0.3 pt top-1 (23.1->22.8) and 0.2 pt top-5 (6.3->6.1).",
+  "Mueller MNIST: hard-target dropout teacher has 0.67% error (not 0.74%); 0.74% is the student distilled from it.",
+  "Zhang 'mix inputs + label smoothing' is not explicitly mixup + smoothing on convex-combined targets; the paper does not say how smoothing interacts with mixed labels.",
+  "Thulasidasan Appendix Table 2: label smoothing 0.1 has WORSE ECE than baseline on CIFAR-10 (0.089 vs 0.023) and CIFAR-100 (0.066 vs 0.049); mixup alpha=0.4/0.5 improves ECE (0.019/0.035).",
+  "Yun: lambda re-computation from the clipped box appears only in Appendix A pseudo-code; Table 5 label smoothing 16.73 is slightly worse top-1 than baseline 16.45 (top-5 better 3.37 vs 3.69)."
+ ],
+ "claims": [
+  {
+   "id": "1a",
+   "claim": "Label smoothing target q'(k|x)=(1-eps)delta_{k,y}+eps*u(k)",
+   "source": "Szegedy et al., Rethinking the Inception Architecture (arXiv 1512.00567)",
+   "location": "Sec. 7 (unnumbered equation)",
+   "status": "verified",
+   "note": "Text: 'q'(k|x)=(1-eps)delta_{k,y}+eps u(k)', a mixture of the one-hot q and a fixed distribution u with weights 1-eps and eps; smoothing parameter named epsilon."
+  },
+  {
+   "id": "1b",
+   "claim": "u is the uniform distribution 1/K",
+   "source": "Szegedy et al., Rethinking the Inception Architecture (arXiv 1512.00567)",
+   "location": "Sec. 7",
+   "status": "verified",
+   "note": "'we used the uniform distribution u(k)=1/K', so q'(k)=(1-eps)delta_{k,y}+eps/K. Note the eps mass is spread over ALL K classes including the true class (true-class target = 1-eps+eps/K)."
+  },
+  {
+   "id": "1c",
+   "claim": "ImageNet experiments use eps=0.1",
+   "source": "Szegedy et al., Rethinking the Inception Architecture (arXiv 1512.00567)",
+   "location": "Sec. 7, last paragraph",
+   "status": "verified",
+   "note": "'In our ImageNet experiments with K=1000 classes, we used u(k)=1/1000 and eps=0.1'."
+  },
+  {
+   "id": "1d",
+   "claim": "Reported gain about 0.2% top-1 and top-5",
+   "source": "Szegedy et al., Rethinking the Inception Architecture (arXiv 1512.00567)",
+   "location": "Sec. 7 text; Table 3 (Sec. 10)",
+   "status": "verified",
+   "note": "Sec. 7: 'consistent improvement of about 0.2% absolute both for top-1 error and the top-5 error'. Table 3 rows give a slightly different split: Inception-v2 RMSProp 23.1% top-1 / 6.3% top-5 -> + Label Smoothing 22.8% / 6.1%, i.e. 0.3 pt top-1 and 0.2 pt top-5 (cumulative single-crop, validation set). Cite the text's 'about 0.2%' or the table's 0.3/0.2, not both loosely."
+  },
+  {
+   "id": "2a",
+   "claim": "Smoothing parameter is named alpha",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 1 (intro), Sec. 3, Table 3",
+   "status": "verified",
+   "note": "Label smoothing 'of parameter alpha'; y_k^LS = y_k(1-alpha)+alpha/K (uniform over all K classes, same as Szegedy). Szegedy uses epsilon, Mueller uses alpha."
+  },
+  {
+   "id": "2b",
+   "claim": "Penultimate-layer representations of a class form tighter clusters",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 2 (Penultimate layer representations), Fig. 1; Abstract",
+   "status": "verified",
+   "note": "'now the clusters are much tighter' (CIFAR-10 with smoothing 0.1); abstract: 'encourages the representations ... to group in tight clusters'. Clusters are also equidistant from the other classes' templates."
+  },
+  {
+   "id": "2c",
+   "claim": "Label smoothing erases information about similarity between classes",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 2 and Sec. 4 (Knowledge distillation)",
+   "status": "verified",
+   "note": "Sec. 2: 'this information is virtually erased' (poodle vs tench example); Sec. 4: smoothing 'erases' relative information between logits; abstract: 'loss of information in the logits about resemblances between instances of different classes'."
+  },
+  {
+   "id": "2d",
+   "claim": "ECE improved, CIFAR-100 ResNet-56, alpha 0.05: 0.150 -> 0.024",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 3, Table 3",
+   "status": "verified",
+   "note": "Table 3 row CIFAR-100/ResNet-56: baseline ECE 0.150; temperature scaling 0.021 (T=1.9); label smoothing 0.024 (alpha=0.05)."
+  },
+  {
+   "id": "2e",
+   "claim": "ECE improved, ImageNet Inception-v4, alpha 0.1: 0.071 -> 0.035",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 3, Table 3",
+   "status": "verified",
+   "note": "Table 3 row ImageNet/Inception-v4: baseline 0.071; temperature scaling 0.022 (T=1.4); label smoothing 0.035 (alpha=0.1). Text: 'we did not tune alpha extensively'."
+  },
+  {
+   "id": "2f",
+   "claim": "ECE improved, EN-DE Transformer: 0.056 -> 0.019",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 3, Table 3",
+   "status": "verified",
+   "note": "Table 3 row EN-DE/Transformer: baseline 0.056; temperature scaling 0.018 (T=1.13); label smoothing 0.019 (alpha=0.1)."
+  },
+  {
+   "id": "2g",
+   "claim": "Distillation: a label-smoothed teacher gives a worse student (qualitative)",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 4 (Knowledge distillation), Fig. 5; abstract",
+   "status": "verified",
+   "note": "'knowledge distillation into a student network is much less effective'; CIFAR-10 ResNet-56 -> AlexNet: smoothed teachers 'no better, and sometimes worse' than training the student with smoothing directly."
+  },
+  {
+   "id": "2h",
+   "claim": "MNIST numbers: teacher error 0.59 (smoothed) vs 0.74 (hard); student 0.91 vs 0.74",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "Sec. 4, first paragraph",
+   "status": "contradicted",
+   "note": "Student numbers correct (0.91% with smoothed teacher vs 0.74% with the hard-target teacher). Teacher numbers are mis-stated: 0.59% is the smoothed teacher, but the comparison teacher (hard targets + dropout) has 0.67% test error; 0.74% is the STUDENT error after distilling from that teacher. Text: teacher 'gets 0.67% test error' ... 'student with 0.91% test error'."
+  },
+  {
+   "id": "2i",
+   "claim": "No analysis of mixup/CutMix combination",
+   "source": "Mueller et al., When Does Label Smoothing Help? (arXiv 1906.02629)",
+   "location": "whole paper (text search)",
+   "status": "verified",
+   "note": "Zero occurrences of 'mixup', 'cutmix' or 'cut-mix' in the full text. Data augmentation is only random crops/flips (CIFAR) and shifts (MNIST). Absence verified."
+  },
+  {
+   "id": "3a",
+   "claim": "CutMix target is lambda*y_A+(1-lambda)*y_B",
+   "source": "Yun et al., CutMix (arXiv 1905.04899)",
+   "location": "Sec. 3.1, Eq. (1)",
+   "status": "verified",
+   "note": "'y~ = lambda y_A + (1-lambda) y_B'; sample trained 'with its original loss function'."
+  },
+  {
+   "id": "3b",
+   "claim": "lambda ~ Beta(alpha,alpha)",
+   "source": "Yun et al., CutMix (arXiv 1905.04899)",
+   "location": "Sec. 3.1",
+   "status": "verified",
+   "note": "'sampled from the beta distribution Beta(alpha,alpha)'; 'we set alpha to 1' in all experiments, i.e. uniform(0,1)."
+  },
+  {
+   "id": "3c",
+   "claim": "Box side = sqrt(1-lambda) (as fraction of image side)",
+   "source": "Yun et al., CutMix (arXiv 1905.04899)",
+   "location": "Sec. 3.1, Eq. (2); Appendix A, Alg. A1",
+   "status": "verified",
+   "note": "Eq. (2): r_w = W*sqrt(1-lambda), r_h = H*sqrt(1-lambda), giving 'cropped area ratio' 1-lambda. Box centre r_x~U(0,W), r_y~U(0,H). Alg. A1 pseudo-code writes r_w=Sqrt(1-lambda) without the W/H factor (and has a 'min=H' typo on the y2 clip); the main-text equation is the reference."
+  },
+  {
+   "id": "3d",
+   "claim": "lambda is recomputed from the clipped box",
+   "source": "Yun et al., CutMix (arXiv 1905.04899)",
+   "location": "Appendix A, Algorithm A1, line 15",
+   "status": "verified",
+   "note": "'Adjust lambda to the exact area ratio': lambda = 1-(x2-x1)(y2-y1)/(W*H) after clipping the box to the image. Main text Eq. (2) does not mention this; only the appendix code does."
+  },
+  {
+   "id": "3e",
+   "claim": "Label smoothing (eps=0.1) only as an add-on baseline in Table 5: CIFAR-100 PyramidNet-200 16.73 vs baseline 16.45",
+   "source": "Yun et al., CutMix (arXiv 1905.04899)",
+   "location": "Sec. 4.1.2, Table 5",
+   "status": "verified",
+   "note": "Table 5 (top-1/top-5 err, %): baseline 16.45/3.69; '+ Label smoothing (eps=0.1)' 16.73/3.37 (slightly worse top-1); '+ Cutout + Label smoothing' 15.61/3.88; '+ DropBlock + Label smoothing' 15.16/3.86. Text: Cutout and label smoothing 'does not improve the accuracy when adopted independently, but ... effective when used together'. Label smoothing appears nowhere else in the paper."
+  },
+  {
+   "id": "3f",
+   "claim": "No experiment combining CutMix with label smoothing",
+   "source": "Yun et al., CutMix (arXiv 1905.04899)",
+   "location": "whole paper (text search for 'smooth'); Tables 3, 5-8",
+   "status": "verified",
+   "note": "All 5 occurrences of 'smooth' are the Table 5 rows / the 'Combination of regularization methods' paragraph (Cutout, DropBlock only). CutMix rows in Table 5 are '+ CutMix' (14.47) and '+ CutMix + ShakeDrop' (13.81). ImageNet setup has no label smoothing. Absence verified."
+  },
+  {
+   "id": "4a",
+   "claim": "Label smoothing parameterised as eps/10 on wrong classes",
+   "source": "Zhang et al., mixup (arXiv 1710.09412)",
+   "location": "Sec. 3.8, paragraph under Table 5",
+   "status": "verified",
+   "note": "'use eps/10 as the target for incorrect classes, and 1-9eps/10 as the target for the correct class' (follows Szegedy et al.). For CIFAR-10 (K=10) this is exactly Szegedy's uniform smoothing: wrong classes get eps/K each, true class 1-eps+eps/K = 1-0.9eps (total mass 1)."
+  },
+  {
+   "id": "4b",
+   "claim": "'mix inputs + label smoothing' rows exist in Table 5",
+   "source": "Zhang et al., mixup (arXiv 1710.09412)",
+   "location": "Sec. 3.8, Table 5",
+   "status": "verified",
+   "note": "Rows 'mix inputs + label smoothing (AC+RP)' eps=0.05/0.1/0.2/0.4 with Input tick and Target tick. CIFAR-10 PreAct ResNet-18 median test error (wd 1e-4 | wd 5e-4): 5.02|5.40, 5.08|5.09, 4.98|5.06, 5.25|5.39. Text: 'second best method (mix input + label smoothing)'; plain mixup (AC+RP) 4.24|4.68; ERM 5.53|5.18. Caveat: the text never says that smoothing is applied on top of mixup's convex-combined target; the ablation's 'mix inputs only' variant uses the hard label of the closer sample, so this row is most plausibly input mixing + smoothed hard label, not mixup + smoothing. Not stated explicitly."
+  },
+  {
+   "id": "4c",
+   "claim": "Small effect of label smoothing",
+   "source": "Zhang et al., mixup (arXiv 1710.09412)",
+   "location": "Sec. 3.8, Table 5 and following paragraph",
+   "status": "verified",
+   "note": "'Label smoothing and adding Gaussian noise have a relatively small regularization effect'. Smoothing alone: 5.25/5.33/5.34 (wd 1e-4) and 5.02/5.17/5.06 (wd 5e-4) for eps 0.05/0.1/0.2 vs ERM 5.53 / 5.18."
+  },
+  {
+   "id": "5a",
+   "claim": "ECE definition with M equal-width bins",
+   "source": "Guo et al., On Calibration of Modern Neural Networks (arXiv 1706.04599)",
+   "location": "Sec. 2 (Definitions), Eq. (3)",
+   "status": "verified",
+   "note": "'partitioning predictions into M equally-spaced bins'; ECE = sum_m |B_m|/n * |acc(B_m)-conf(B_m)|; bins I_m=((m-1)/M, m/M]."
+  },
+  {
+   "id": "5b",
+   "claim": "M=15 in table captions",
+   "source": "Guo et al., On Calibration of Modern Neural Networks (arXiv 1706.04599)",
+   "location": "Table 1 caption (Sec. 5); Table S1 caption",
+   "status": "verified",
+   "note": "Table 1: 'ECE (%) (with M=15 bins)'; Table S1 (MCE) also 'with M=15 bins'. ECE reported in percent."
+  },
+  {
+   "id": "6a",
+   "claim": "Best label-smoothing eps in [0.05, 0.1]",
+   "source": "Thulasidasan et al., On Mixup Training: Improved Calibration (arXiv 1905.11001)",
+   "location": "Sec. 3.4 (Results)",
+   "status": "verified",
+   "note": "'For label smoothing, an eps in [0.05,0.1] performed best'. Note their eps-smoothing is defined differently from Szegedy: 'distributing an eps mass over the other (i.e., non ground-truth) classes' (Sec. 3.3)."
+  },
+  {
+   "id": "6b",
+   "claim": "ResNet-18 CIFAR-10 ECE: baseline 0.023",
+   "source": "Thulasidasan et al., On Mixup Training: Improved Calibration (arXiv 1905.11001)",
+   "location": "Appendix A, Table 2(a)",
+   "status": "verified",
+   "note": "Baseline acc 95.12, ECE 0.023."
+  },
+  {
+   "id": "6c",
+   "claim": "ResNet-18 CIFAR-10 ECE: label smoothing eps=0.1 -> 0.089",
+   "source": "Thulasidasan et al., On Mixup Training: Improved Calibration (arXiv 1905.11001)",
+   "location": "Appendix A, Table 2(a)",
+   "status": "verified",
+   "note": "Label Smoothing (eps=0.1): acc 95.51, ECE 0.089, i.e. WORSE ECE than the baseline (0.023) on CIFAR-10. Similarly CIFAR-100 Table 2(b): baseline 0.049, smoothing 0.066, mixup alpha=0.5 0.035. (Main-text Fig. 2 claims smoothing 'generally provides a calibration advantage'; the appendix CIFAR-10 numbers contradict this for that setting.)"
+  },
+  {
+   "id": "6d",
+   "claim": "ResNet-18 CIFAR-10 ECE: mixup alpha 0.4 -> 0.019",
+   "source": "Thulasidasan et al., On Mixup Training: Improved Calibration (arXiv 1905.11001)",
+   "location": "Appendix A, Table 2(a)",
+   "status": "verified",
+   "note": "Mixup (alpha=0.4): acc 96.16, ECE 0.019. Mixup (alpha=1.0): acc 96.04, ECE 0.1."
+  },
+  {
+   "id": "6e",
+   "claim": "Large mixup alpha gives under-confidence",
+   "source": "Thulasidasan et al., On Mixup Training: Improved Calibration (arXiv 1905.11001)",
+   "location": "Sec. 3.4; Appendix A",
+   "status": "verified",
+   "note": "'mixup models can be under-confident if alpha is large'; Appendix: ECE high 'under-confident, the latter being the case for alpha=1.0'."
+  },
+  {
+   "id": "6f",
+   "claim": "No CutMix in the paper",
+   "source": "Thulasidasan et al., On Mixup Training: Improved Calibration (arXiv 1905.11001)",
+   "location": "whole paper (text search)",
+   "status": "verified",
+   "note": "Zero occurrences of 'cutmix', 'cut-mix' or 'cutout'. 'we only apply mixup to pairs of images' (Sec. 3). No combined mixup + label-smoothing training either: label smoothing and mixup are compared as alternatives."
+  },
+  {
+   "id": "7a",
+   "claim": "ConvNeXt recipe: label smoothing 0.1, mixup 0.8, cutmix 1.0",
+   "source": "Liu et al., A ConvNet for the 2020s / ConvNeXt (arXiv 2201.03545)",
+   "location": "Appendix A.1, Table 5 (ImageNet-1K/22K training settings); Sec. 2 text",
+   "status": "verified",
+   "note": "Table 5 rows: 'mixup 0.8 | 0.8', 'cutmix 1.0 | 1.0', 'label smoothing 0.1 | 0.1' (1K and 22K columns), also randaugment (9,0.5), random erasing 0.25. Sec. 2: 'We regularize the networks with Stochastic Depth and Label Smoothing' plus Mixup/Cutmix. Fine-tuning (Table 6): mixup None, cutmix None, label smoothing 0.1. The table does not say whether 0.8/1.0 are Beta alphas or probabilities."
+  },
+  {
+   "id": "7b",
+   "claim": "DeiT recipe: label smoothing 0.1, mixup 0.8, cutmix 1.0 (as probabilities)",
+   "source": "Touvron et al., DeiT (arXiv 2012.12877)",
+   "location": "Sec. 6, Table 9 (Ingredients and hyper-parameters); Sec. 4",
+   "status": "verified",
+   "note": "Table 9 rows (DeiT-B column): 'Label smoothing eps 0.1', 'Mixup prob. 0.8', 'Cutmix prob. 1.0', 'Erasing prob. 0.25', Rand Augment 9/0.5, Stoch. Depth 0.1, Repeated Aug yes. ViT-B column: all none. The table labels mixup/cutmix as 'prob.' (probabilities), not Beta alphas. Sec. 4: 'We fix this parameter to eps=0.1 in our all experiments that use true labels'. DeiT's eps: 'remaining eps is shared across the remaining classes' (wrong classes only), unlike Szegedy's uniform over all K."
+  },
+  {
+   "id": "7c",
+   "claim": "Papers state how smoothing is applied to mixed (mixup/CutMix) targets",
+   "source": "Liu et al., A ConvNet for the 2020s / ConvNeXt (arXiv 2201.03545) ; Touvron et al., DeiT (arXiv 2012.12877)",
+   "location": "ConvNeXt Sec. 2, App. A.1; DeiT Sec. 4, Sec. 6",
+   "status": "not_found",
+   "note": "Neither paper states whether smoothing is applied before/after mixing or to the interpolated target. ConvNeXt only lists the three settings; DeiT only describes smoothing of hard true labels (Sec. 4) and lists mixup/cutmix/smoothing in Table 9. The implementation order is not documented in either paper (it lives in the timm/code, not the text)."
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+  "n_train": 196,
+  "n_val": 49,
+  "cases": [
+    {
+      "arm": "B0",
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "settings absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "B0",
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "label_smoothing=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "B0",
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "label_smoothing=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "B0",
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "settings absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "B0",
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "label_smoothing=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "B0",
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "label_smoothing=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "settings absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "label_smoothing=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "model": "efficientnet_b0",
+      "seed": 0,
+      "new code": "label_smoothing=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "settings absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.02040816326530612
+    },
+    {
+      "arm": "A2",
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "label_smoothing=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.02040816326530612
+    },
+    {
+      "arm": "A2",
+      "model": "efficientnet_b0",
+      "seed": 3,
+      "new code": "label_smoothing=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "val_macro_f1": 0.02040816326530612
+    },
+    {
+      "arm": "C0",
+      "model": "convnext_tiny",
+      "seed": 0,
+      "new code": "settings absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "arm": "C0",
+      "model": "convnext_tiny",
+      "seed": 0,
+      "new code": "label_smoothing=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "arm": "C0",
+      "model": "convnext_tiny",
+      "seed": 0,
+      "new code": "label_smoothing=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "val_macro_f1": 0.2589295411876057
+    },
+    {
+      "arm": "C0",
+      "model": "convnext_tiny",
+      "seed": 3,
+      "new code": "settings absent",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.20391936968023927
+    },
+    {
+      "arm": "C0",
+      "model": "convnext_tiny",
+      "seed": 3,
+      "new code": "label_smoothing=0.0",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "val_macro_f1": 0.20391936968023927
+    },
+    {
+      "arm": "C0",
+      "model": "convnext_tiny",
+      "seed": 3,
+      "new code": "label_smoothing=0.0 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "val_macro_f1": 0.20391936968023927
+    }
+  ],
+  "B0_negative_control_other_seed_differs": true,
+  "B0_negative_control_label_smoothing_changes_the_weights": true,
+  "A2_negative_control_other_seed_differs": true,
+  "A2_negative_control_label_smoothing_changes_the_weights": true,
+  "C0_negative_control_other_seed_differs": true,
+  "C0_negative_control_label_smoothing_changes_the_weights": true,
+  "files_differing_between_archived_and_current_src": [
+    "src/plant_seedlings/training/engine.py",
+    "src/plant_seedlings/training/mixing.py",
+    "src/plant_seedlings/training/trainer.py"
+  ],
+  "archived_training_files_sha256": {
+    "mixing.py": "58438caf023239dd96eda8f2724d7eae76bb242cff211e089e5000931cf6af04",
+    "engine.py": "ad1dc2d788e1f6e7733becdc721f9982cac54cbb6448beee8b000d0785753e82",
+    "trainer.py": "d4672ccb512e4107101b9852214a1af33e9039af373adc8836a23194a2b28450"
+  },
+  "train_script_unchanged": true,
+  "overall": "PASS"
+}

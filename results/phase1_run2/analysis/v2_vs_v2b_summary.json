@@ -1,0 +1,53 @@
+{
+  "v1": {
+    ">=0.9": 635,
+    ">=0.95": 71,
+    ">=0.97": 7,
+    ">=0.98": 2
+  },
+  "v2": {
+    ">=0.9": 632,
+    ">=0.95": 63,
+    ">=0.97": 2,
+    ">=0.98": 1
+  },
+  "v2b": {
+    ">=0.9": 631,
+    ">=0.95": 61,
+    ">=0.97": 1,
+    ">=0.98": 0
+  },
+  "v2b_cos095_by_category": {
+    "3_similar_plants_only": 29,
+    "nicht gesichtet (Rang > 48 oder nicht 1-NN)": 15,
+    "4_unclear": 10,
+    "2_likely_repeat_recording": 7
+  },
+  "v2b_cos095_by_class": {
+    "Loose Silky-bent": 20,
+    "Small-flowered Cranesbill": 11,
+    "Common Chickweed": 8,
+    "Sugar beet": 6,
+    "Fat Hen": 5,
+    "Black-grass": 4,
+    "Shepherds Purse": 4,
+    "Cleavers": 1,
+    "Common wheat": 1,
+    "Scentless Mayweed": 1
+  },
+  "v2b_val_per_class": {
+    "Loose Silky-bent": 131,
+    "Common Chickweed": 122,
+    "Scentless Mayweed": 103,
+    "Small-flowered Cranesbill": 99,
+    "Fat Hen": 95,
+    "Charlock": 78,
+    "Sugar beet": 77,
+    "Cleavers": 58,
+    "Black-grass": 53,
+    "Shepherds Purse": 46,
+    "Common wheat": 44,
+    "Maize": 44
+  },
+  "moved_between_v2_and_v2b": 16
+}

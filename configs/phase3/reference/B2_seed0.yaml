@@ -1,0 +1,59 @@
+experiment_name: b2_efficientnet_b0_weighted_sampler
+seed: 0
+data:
+  train_dir: null
+  split_dir: splits/v2_grouped
+  require_existing_split: true
+  val_size: 0.2
+  split_seed: 42
+  base_split_fingerprint: e4d01c843ef6e4cee0aa60af8075deb560cf15a559880333af05a4eb7b2c0328
+  expected_split_fingerprint: d98495d83309da2e75a81a88e49ea47e22bdeb76e8ca7e283ccaaa5fdfbc5fd1
+  image_size: 224
+  max_samples_per_class: null
+  num_workers: 4
+  pin_memory: true
+  mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  std:
+  - 0.229
+  - 0.224
+  - 0.225
+augmentation:
+  policy: standard
+  rrc_scale:
+  - 0.6
+  - 1.0
+  rotation_degrees: 180
+  hflip: true
+  vflip: true
+  color_jitter: 0.1
+model:
+  name: efficientnet_b0
+  pretrained: true
+  dropout: 0.0
+  timm_name: efficientnet_b0.ra_in1k
+train:
+  epochs: 30
+  batch_size: 32
+  optimizer: adamw
+  lr: 0.001
+  weight_decay: 0.0001
+  scheduler: cosine
+  label_smoothing: 0.0
+  amp: true
+  grad_clip_norm: null
+  deterministic: false
+early_stopping:
+  enabled: true
+  monitor: val_macro_f1
+  mode: max
+  patience: 7
+  min_delta: 0.0
+output:
+  root: outputs
+  save_last_checkpoint: false
+device: cuda
+balancing:
+  strategy: weighted_sampler

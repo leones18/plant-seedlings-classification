@@ -1,0 +1,296 @@
+{
+ "stand_in": false,
+ "passed": 42,
+ "total": 42,
+ "groups": [
+  {
+   "group": "data values",
+   "total": 4,
+   "passed": 4
+  },
+  {
+   "group": "literal numbers",
+   "total": 2,
+   "passed": 2
+  },
+  {
+   "group": "wording rules",
+   "total": 15,
+   "passed": 15
+  },
+  {
+   "group": "literature",
+   "total": 8,
+   "passed": 8
+  },
+  {
+   "group": "files",
+   "total": 12,
+   "passed": 12
+  },
+  {
+   "group": "earlier artifacts",
+   "total": 1,
+   "passed": 1
+  }
+ ],
+ "files": {
+  "Phase_4_Label_Smoothing_Results.docx": "ad3562402e497a26a1b2db23bc8d245f8488b2fb6972208ca115963737ac6f3d",
+  "Phase_4_Label_Smoothing_Results.pdf": "502ea5228a45153712a83bb49a1d14245c71c4278dc6c86a687cf60e3b44750e",
+  "paper_ready_results_phase4_label_smoothing.md": "3e9f465b31061513765e6c50e4aa0354f35158f456f387786ada69deda2f060a"
+ },
+ "checks": [
+  {
+   "group": "data values",
+   "check": "786 data values recomputed from the original files equal the inserted text (DOCX and paper summary)",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "data values",
+   "check": "the 1078 text runs of the DOCX are exactly the recorded runs, in order",
+   "status": "PASS",
+   "detail": "1078 vs 1078; first difference at None: "
+  },
+  {
+   "group": "data values",
+   "check": "paper summary file = recorded text",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "data values",
+   "check": "all 786 placed values stand at their recorded positions; every verified value appears",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "literal numbers",
+   "check": "DOCX: no digit outside data values and listed identifiers / constants",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "literal numbers",
+   "check": "paper summary: no digit outside data values and listed identifiers / constants",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "wording rules",
+   "check": "generated wording 'fail' equals the independently re-derived value for 4 entries",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "wording rules",
+   "check": "generated wording 'qual' equals the independently re-derived value for 4 entries",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "wording rules",
+   "check": "generated wording 'dir' equals the independently re-derived value for 4 entries",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "wording rules",
+   "check": "generated wording 'conf' equals the independently re-derived value for 6 entries",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "wording rules",
+   "check": "generated wording 'selected' equals the independently re-derived value for 2 entries",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "wording rules",
+   "check": "decisions in the run verification file agree with the independent rule",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "wording rules",
+   "check": "decision sentence for EfficientNet-B0 stands in the DOCX",
+   "status": "PASS",
+   "detail": "For EfficientNet-B0 no label-smoothing arm satisfies the pre-defined rule; the reference A2 is kept."
+  },
+  {
+   "group": "wording rules",
+   "check": "decision sentence for ConvNeXt-Tiny stands in the DOCX",
+   "status": "PASS",
+   "detail": "For ConvNeXt-Tiny no label-smoothing arm satisfies the pre-defined rule; the reference C0 is kept."
+  },
+  {
+   "group": "wording rules",
+   "check": "L1: qualification and failed-criteria sentence stand in the DOCX",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "wording rules",
+   "check": "L2: qualification and failed-criteria sentence stand in the DOCX",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "wording rules",
+   "check": "L3: qualification and failed-criteria sentence stand in the DOCX",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "wording rules",
+   "check": "L4: qualification and failed-criteria sentence stand in the DOCX",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "wording rules",
+   "check": "L1: the report says 'excessive target smoothing' exactly when underconfident and the ECE is higher than A2's",
+   "status": "PASS",
+   "detail": "(True, True)"
+  },
+  {
+   "group": "wording rules",
+   "check": "L2: the report says 'excessive target smoothing' exactly when underconfident and the ECE is higher than A2's",
+   "status": "PASS",
+   "detail": "(True, True)"
+  },
+  {
+   "group": "wording rules",
+   "check": "no selected arm contradicts the mean-gain threshold (selected => gain >= 0.25 points)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "literature",
+   "check": "literature claims file exists",
+   "status": "PASS",
+   "detail": "<workspace>/docs/literature_claims_phase4b_report.json"
+  },
+  {
+   "group": "literature",
+   "check": "schema: every entry has id, claim, source, location, status (verified | unverified)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "literature",
+   "check": "ids are unique",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "literature",
+   "check": "all 13 cited claim ids exist in the claims file",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "literature",
+   "check": "every cited claim is marked verified (with real results no unverified claim may carry a statement)",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "literature",
+   "check": "every verified claim names its location in the original paper",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "literature",
+   "check": "unverified claims are marked in the text, verified ones are not",
+   "status": "PASS",
+   "detail": "0 markers, 0 unverified cited claims"
+  },
+  {
+   "group": "literature",
+   "check": "reference list contains the eight directive references (arXiv ids)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "10 Phase-4b figures (43-52), each as SVG, PDF, PNG and CSV data",
+   "status": "PASS",
+   "detail": "10"
+  },
+  {
+   "group": "files",
+   "check": "PNG resolution 300 dpi",
+   "status": "PASS",
+   "detail": "[300, 300, 300, 300, 300, 300, 300, 300, 300, 300]"
+  },
+  {
+   "group": "files",
+   "check": "SVG well-formed, PDF header, data CSV readable",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "files",
+   "check": "17 Phase-4b tables (49-65), readable and non-empty",
+   "status": "PASS",
+   "detail": "17"
+  },
+  {
+   "group": "files",
+   "check": "every table and figure has a caption naming its file",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "DOCX: zip integrity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "DOCX: 21 XML parts well-formed",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "files",
+   "check": "DOCX: the 10 embedded images are byte-identical to the 10 Phase-4b PNGs",
+   "status": "PASS",
+   "detail": "10"
+  },
+  {
+   "group": "files",
+   "check": "DOCX: 19 tables, every row has the column count of its header",
+   "status": "PASS",
+   "detail": "19"
+  },
+  {
+   "group": "files",
+   "check": "DOCX: opens in an independent reader (macOS textutil)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "group": "files",
+   "check": "PDF: readable, 12-45 pages, no empty page",
+   "status": "PASS",
+   "detail": "18 pages"
+  },
+  {
+   "group": "files",
+   "check": "PDF: every one of the 819 DOCX text runs containing a number is present in the PDF text (6 matched word by word because the extraction reorders its lines)",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "group": "earlier artifacts",
+   "check": "all 4051 files recorded before the Phase-4b runs are unchanged",
+   "status": "PASS",
+   "detail": "[]"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "basis": "epoch times and epoch counts of the runs of seeds 0-2; per-run overhead 20 s; upper bound: all 30 epochs, slowest observed epoch time, session 25 % slower",
+  "models": {
+    "efficientnet_b0": {
+      "expected_hours": 6.25,
+      "upper_bound_hours": 8.32,
+      "epochs_and_epoch_seconds": {
+        "B0": [
+          30.0,
+          29.5
+        ],
+        "B1": [
+          30.0,
+          34.0
+        ],
+        "B2": [
+          26.0,
+          36.6
+        ]
+      },
+      "new_checkpoints_gb": 0.34
+    },
+    "convnext_tiny": {
+      "expected_hours": 5.36,
+      "upper_bound_hours": 7.92,
+      "epochs_and_epoch_seconds": {
+        "C0": [
+          28.3,
+          31.6
+        ],
+        "B3": [
+          28.0,
+          32.5
+        ],
+        "B4": [
+          20.7,
+          34.8
+        ]
+      },
+      "new_checkpoints_gb": 2.34
+    }
+  },
+  "total_expected_hours": 11.61,
+  "total_upper_bound_hours": 16.24
+}

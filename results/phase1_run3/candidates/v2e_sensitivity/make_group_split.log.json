@@ -1,0 +1,11 @@
+{
+  "train_dir": null,
+  "base_split": "results/phase1_run3/raw/splits/v1",
+  "edges": "results/phase1_run3/candidates/edges_v2e_sensitivity.csv",
+  "out": "results/phase1_run3/candidates/v2e_sensitivity",
+  "seed": 42,
+  "swap_exclusions": "results/phase1_run3/raw/leakage/swap_exclusions_recomputed.csv",
+  "offline": true,
+  "expected_fingerprint": null,
+  "force": false
+}

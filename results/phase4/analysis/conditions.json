@@ -1,0 +1,1002 @@
+[
+  {
+    "check": "A1 seed 0: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 0: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 0: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 0: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 1: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 1: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 1: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 1: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 2: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 2: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 2: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 2: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 3: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 3: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 3: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 3: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 4: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 4: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 4: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 4: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 5: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 5: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 5: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 5: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 6: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 6: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 6: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 6: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 7: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 7: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 7: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 7: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 8: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 8: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 8: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 8: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 9: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A1 seed 9: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A1 seed 9: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A1 seed 9: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A1 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 0: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 0: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 0: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 0: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 1: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 1: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 1: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 1: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 2: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 2: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 2: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 2: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 3: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 3: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 3: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 3: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 4: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 4: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 4: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 4: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 5: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 5: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 5: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 5: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 6: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 6: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 6: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 6: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 7: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 7: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 7: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 7: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 8: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 8: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 8: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 8: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 9: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A2 seed 9: config equals B0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A2 seed 9: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A2 seed 9: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A2 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 0: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 0: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 0: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 1: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 1: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 1: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 2: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 2: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 2: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 3: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 3: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 3: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 4: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 4: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 4: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 5: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 5: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 5: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 6: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 6: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 6: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 7: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 7: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 7: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 8: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 8: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 8: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 9: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A3 seed 9: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A3 seed 9: no class balancing, no label smoothing, mixing = mixup with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'mixup', 'alpha': 0.2, 'prob': 1.0}"
+  },
+  {
+    "check": "A3 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A3 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 0: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 0: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 0: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 0: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 1: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 1: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 1: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 1: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 2: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 2: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 2: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 2: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 3: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 3: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 3: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 3: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 4: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 4: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 4: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 4: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 5: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 5: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 5: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 5: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 6: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 6: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 6: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 6: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 7: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 7: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 7: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 7: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 8: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 8: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 8: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 8: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 9: baseline run of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "A4 seed 9: config equals C0 except name and mixing",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "A4 seed 9: no class balancing, no label smoothing, mixing = cutmix with the fixed parameters",
+    "status": "PASS",
+    "detail": "{'method': 'cutmix', 'alpha': 1.0, 'prob': 0.5}"
+  },
+  {
+    "check": "A4 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "A4 seed 9: mixing records cover every epoch with 119 batches",
+    "status": "PASS",
+    "detail": ""
+  }
+]

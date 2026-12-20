@@ -1,0 +1,170 @@
+{
+  "decisions": [
+    {
+      "model": "efficientnet_b0",
+      "decided": true,
+      "selected": null,
+      "verdicts": {
+        "D1": {
+          "mean_gain": 0.0008177308042650489,
+          "gain_per_seed": {
+            "0": -0.004459205181903014,
+            "1": -0.0018569746534632392,
+            "2": -0.005415453341300225,
+            "3": -0.0003519608349940029,
+            "4": 0.00016558939393362948,
+            "5": -0.000915786976838362,
+            "6": 0.012679912166917218,
+            "7": 0.004520527839687927,
+            "8": 0.0005514621252478147,
+            "9": 0.003259197505362743
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": false,
+          "fragile": false
+        },
+        "D2": {
+          "mean_gain": -0.0025918206208434768,
+          "gain_per_seed": {
+            "0": -0.0030999238567521736,
+            "1": -0.006407784201709066,
+            "2": -0.0032795220608751174,
+            "3": -0.005203677034782195,
+            "4": -0.0007433114679471498,
+            "5": -0.003224583163282446,
+            "6": 0.008954779335633933,
+            "7": -0.0007754158282433643,
+            "8": -0.01010100724257168,
+            "9": -0.00203776068790551
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": false
+          },
+          "qualifies": false,
+          "fragile": false
+        }
+      }
+    },
+    {
+      "model": "convnext_tiny",
+      "decided": true,
+      "selected": null,
+      "verdicts": {
+        "D3": {
+          "mean_gain": 0.0005083352762071724,
+          "gain_per_seed": {
+            "0": 0.0020471439194174046,
+            "1": 0.0005108246140936856,
+            "2": -0.0020254996955492155,
+            "3": -0.0027211034515383092,
+            "4": -1.954345042831651e-05,
+            "5": 0.0006832113219599201,
+            "6": 0.0020472773384947462,
+            "7": 0.0006702872249609859,
+            "8": 0.002480361580173396,
+            "9": 0.0014103933604874275
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": true,
+            "accuracy_guard": true,
+            "strict_guard": true
+          },
+          "qualifies": false,
+          "fragile": false
+        },
+        "D4": {
+          "mean_gain": -1.0194016920406224e-05,
+          "gain_per_seed": {
+            "0": 0.00015529000919023428,
+            "1": -0.0015995830464916594,
+            "2": -0.0015930575457089313,
+            "3": -0.002785410532628485,
+            "4": 0.0019163399217719812,
+            "5": 0.0018338741778569645,
+            "6": 0.002165794241374752,
+            "7": -0.003064215049022545,
+            "8": -0.00046644572925114147,
+            "9": 0.003335473383704768
+          },
+          "tests": {
+            "mean_gain": false,
+            "positive_seeds": false,
+            "accuracy_guard": true,
+            "strict_guard": false
+          },
+          "qualifies": false,
+          "fragile": false
+        }
+      }
+    }
+  ],
+  "missing": [],
+  "assumptions": "95 % interval of the mean paired difference: mean +/- t(0.975, n-1) * s / sqrt(n). It assumes that the per-seed differences are independent and approximately normally distributed (not testable with so few values). A seed only varies head initialisation, data order or sampling, augmentation and GPU non-determinism; the split and the 950 validation images are fixed, so the interval says nothing about new images. It is not adjusted for the many metrics and arms compared. The extension was decided after seeds 0-2 had been observed (supplementary, not preregistered; the interval for the new seeds 3-9 alone is shown as a sensitivity analysis). Checkpoints were selected on the same validation set. For seeds 0-2 the baselines come from an earlier Kaggle session than the balanced runs; for seeds 3-9 they share one session. Pairing is tighter for weighted loss (same sample order as the baseline of the seed) than for weighted sampling.",
+  "criteria": {
+    "baseline": "A2",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "primary_metric": "val_macro_f1",
+    "min_mean_gain": 0.0025,
+    "min_positive_seeds": 7,
+    "max_accuracy_drop": 0.005,
+    "min_strict_gain": 0.0,
+    "tie_metric": "black_grass_f1",
+    "preference": [
+      "D1",
+      "D2"
+    ],
+    "calibration": {
+      "source": "unmodified float32 validation logits of the best checkpoint; ORIGINAL hard validation labels; no temperature scaling",
+      "ece_bins": 15,
+      "metrics": [
+        "ece",
+        "nll",
+        "brier",
+        "mean_confidence",
+        "confidence_correct",
+        "confidence_wrong"
+      ],
+      "brier": "multiclass, mean over images of the sum over classes of (p_k - y_k)^2",
+      "paired_against_reference": true
+    }
+  },
+  "calibration_is_secondary": true,
+  "fitting_rules": {
+    "val_loss_rise": "validation loss of the last epoch minus the minimum validation loss of the run (rise after the minimum = overfitting signal)",
+    "less_overfitting": "paired difference of val_loss_rise (arm - reference) < 0 with the 95 % interval below zero",
+    "more_overfitting": "paired difference of val_loss_rise > 0 with the 95 % interval above zero",
+    "underfitting": "paired difference of the minimum validation loss > 0 AND of the best validation macro-F1 < 0, both intervals excluding zero",
+    "train_metrics": "reported per epoch, never compared with validation or across dropout rates (dropout active in train mode; CutMix on half of the EfficientNet batches)"
+  },
+  "dropout": {
+    "D1": 0.2,
+    "D2": 0.4,
+    "D3": 0.2,
+    "D4": 0.4
+  },
+  "reference_dropout": {
+    "efficientnet_b0": 0.0,
+    "convnext_tiny": 0.0
+  },
+  "reference_logits_reused_from_phase4b": "PASS"
+}

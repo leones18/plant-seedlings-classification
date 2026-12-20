@@ -1,0 +1,35 @@
+{
+ "efficientnet_b0": {
+  "runs": 20,
+  "expected_run_minutes": 15.3,
+  "conservative_run_minutes": 16.3,
+  "expected_session_hours": 5.34,
+  "conservative_session_hours": 5.7,
+  "basis": {
+   "mean_epoch_seconds": 30.0,
+   "max_epoch_seconds": 31.3,
+   "mean_epochs": 28.2,
+   "overhead_mean_s": 13.6,
+   "overhead_max_s": 14.2,
+   "extension_session_hours": 5.09
+  }
+ },
+ "convnext_tiny": {
+  "runs": 20,
+  "expected_run_minutes": 16.0,
+  "conservative_run_minutes": 20.3,
+  "expected_session_hours": 5.57,
+  "conservative_session_hours": 7.01,
+  "basis": {
+   "mean_epoch_seconds": 36.9,
+   "max_epoch_seconds": 38.8,
+   "mean_epochs": 23.8,
+   "overhead_mean_s": 16.4,
+   "overhead_max_s": 17.8,
+   "extension_session_hours": 5.3
+  }
+ },
+ "total_sequential_expected_h": 10.9,
+ "total_sequential_conservative_h": 12.7,
+ "gpu_quota_remaining_h": 30.0
+}

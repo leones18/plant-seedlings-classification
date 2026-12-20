@@ -1,0 +1,107 @@
+arm,rank,true_class,predicted_class,count_10_seeds,total_errors_10_seeds,bg_lsb_pair_errors,bg_lsb_pair_share
+B0,1,Black-grass,Loose Silky-bent,51,198,102,0.5151515151515151
+B0,2,Loose Silky-bent,Black-grass,51,198,102,0.5151515151515151
+B0,3,Cleavers,Common Chickweed,11,198,102,0.5151515151515151
+B0,4,Common Chickweed,Scentless Mayweed,10,198,102,0.5151515151515151
+B0,5,Shepherds Purse,Scentless Mayweed,10,198,102,0.5151515151515151
+B0,6,Maize,Common wheat,9,198,102,0.5151515151515151
+B0,7,Black-grass,Common wheat,7,198,102,0.5151515151515151
+B0,8,Cleavers,Common wheat,7,198,102,0.5151515151515151
+B0,9,Scentless Mayweed,Common Chickweed,7,198,102,0.5151515151515151
+B0,10,Sugar beet,Common Chickweed,6,198,102,0.5151515151515151
+B0,11,Cleavers,Sugar beet,5,198,102,0.5151515151515151
+B0,12,Common wheat,Black-grass,4,198,102,0.5151515151515151
+B0,13,Fat Hen,Common wheat,3,198,102,0.5151515151515151
+B0,14,Common Chickweed,Fat Hen,2,198,102,0.5151515151515151
+B0,15,Fat Hen,Black-grass,2,198,102,0.5151515151515151
+B0,16,Fat Hen,Loose Silky-bent,2,198,102,0.5151515151515151
+B0,17,Loose Silky-bent,Scentless Mayweed,2,198,102,0.5151515151515151
+B0,18,Sugar beet,Fat Hen,2,198,102,0.5151515151515151
+B0,19,Charlock,Common Chickweed,1,198,102,0.5151515151515151
+B0,20,Fat Hen,Small-flowered Cranesbill,1,198,102,0.5151515151515151
+B0,21,Fat Hen,Sugar beet,1,198,102,0.5151515151515151
+B0,22,Loose Silky-bent,Common Chickweed,1,198,102,0.5151515151515151
+B0,23,Scentless Mayweed,Shepherds Purse,1,198,102,0.5151515151515151
+B0,24,Sugar beet,Charlock,1,198,102,0.5151515151515151
+B0,25,Sugar beet,Scentless Mayweed,1,198,102,0.5151515151515151
+A1,1,Black-grass,Loose Silky-bent,45,175,84,0.48
+A1,2,Loose Silky-bent,Black-grass,39,175,84,0.48
+A1,3,Common Chickweed,Scentless Mayweed,11,175,84,0.48
+A1,4,Shepherds Purse,Scentless Mayweed,11,175,84,0.48
+A1,5,Cleavers,Common Chickweed,10,175,84,0.48
+A1,6,Cleavers,Common wheat,10,175,84,0.48
+A1,7,Sugar beet,Common Chickweed,8,175,84,0.48
+A1,8,Fat Hen,Cleavers,7,175,84,0.48
+A1,9,Maize,Common wheat,6,175,84,0.48
+A1,10,Black-grass,Common wheat,5,175,84,0.48
+A1,11,Scentless Mayweed,Common Chickweed,5,175,84,0.48
+A1,12,Cleavers,Sugar beet,3,175,84,0.48
+A1,13,Common wheat,Black-grass,3,175,84,0.48
+A1,14,Common Chickweed,Common wheat,2,175,84,0.48
+A1,15,Fat Hen,Loose Silky-bent,2,175,84,0.48
+A1,16,Black-grass,Fat Hen,1,175,84,0.48
+A1,17,Fat Hen,Common Chickweed,1,175,84,0.48
+A1,18,Fat Hen,Common wheat,1,175,84,0.48
+A1,19,Fat Hen,Sugar beet,1,175,84,0.48
+A1,20,Loose Silky-bent,Scentless Mayweed,1,175,84,0.48
+A1,21,Shepherds Purse,Common Chickweed,1,175,84,0.48
+A1,22,Sugar beet,Fat Hen,1,175,84,0.48
+A1,23,Sugar beet,Scentless Mayweed,1,175,84,0.48
+A2,1,Black-grass,Loose Silky-bent,44,147,78,0.5306122448979592
+A2,2,Loose Silky-bent,Black-grass,34,147,78,0.5306122448979592
+A2,3,Scentless Mayweed,Common Chickweed,12,147,78,0.5306122448979592
+A2,4,Cleavers,Common Chickweed,11,147,78,0.5306122448979592
+A2,5,Common Chickweed,Scentless Mayweed,10,147,78,0.5306122448979592
+A2,6,Cleavers,Common wheat,9,147,78,0.5306122448979592
+A2,7,Sugar beet,Fat Hen,6,147,78,0.5306122448979592
+A2,8,Black-grass,Common wheat,5,147,78,0.5306122448979592
+A2,9,Shepherds Purse,Scentless Mayweed,4,147,78,0.5306122448979592
+A2,10,Sugar beet,Common Chickweed,4,147,78,0.5306122448979592
+A2,11,Cleavers,Sugar beet,2,147,78,0.5306122448979592
+A2,12,Common wheat,Black-grass,1,147,78,0.5306122448979592
+A2,13,Common wheat,Fat Hen,1,147,78,0.5306122448979592
+A2,14,Fat Hen,Loose Silky-bent,1,147,78,0.5306122448979592
+A2,15,Fat Hen,Sugar beet,1,147,78,0.5306122448979592
+A2,16,Loose Silky-bent,Common Chickweed,1,147,78,0.5306122448979592
+A2,17,Loose Silky-bent,Fat Hen,1,147,78,0.5306122448979592
+C0,1,Black-grass,Loose Silky-bent,40,153,72,0.47058823529411764
+C0,2,Loose Silky-bent,Black-grass,32,153,72,0.47058823529411764
+C0,3,Fat Hen,Sugar beet,12,153,72,0.47058823529411764
+C0,4,Common Chickweed,Scentless Mayweed,11,153,72,0.47058823529411764
+C0,5,Black-grass,Common wheat,10,153,72,0.47058823529411764
+C0,6,Cleavers,Common Chickweed,10,153,72,0.47058823529411764
+C0,7,Cleavers,Common wheat,10,153,72,0.47058823529411764
+C0,8,Scentless Mayweed,Common Chickweed,7,153,72,0.47058823529411764
+C0,9,Maize,Common wheat,6,153,72,0.47058823529411764
+C0,10,Sugar beet,Common Chickweed,5,153,72,0.47058823529411764
+C0,11,Sugar beet,Maize,3,153,72,0.47058823529411764
+C0,12,Sugar beet,Scentless Mayweed,2,153,72,0.47058823529411764
+C0,13,Common wheat,Black-grass,1,153,72,0.47058823529411764
+C0,14,Fat Hen,Charlock,1,153,72,0.47058823529411764
+C0,15,Scentless Mayweed,Shepherds Purse,1,153,72,0.47058823529411764
+C0,16,Shepherds Purse,Common Chickweed,1,153,72,0.47058823529411764
+C0,17,Shepherds Purse,Scentless Mayweed,1,153,72,0.47058823529411764
+A3,1,Black-grass,Loose Silky-bent,49,137,71,0.5182481751824818
+A3,2,Loose Silky-bent,Black-grass,22,137,71,0.5182481751824818
+A3,3,Cleavers,Common Chickweed,10,137,71,0.5182481751824818
+A3,4,Cleavers,Common wheat,10,137,71,0.5182481751824818
+A3,5,Common Chickweed,Scentless Mayweed,10,137,71,0.5182481751824818
+A3,6,Fat Hen,Sugar beet,10,137,71,0.5182481751824818
+A3,7,Sugar beet,Common Chickweed,10,137,71,0.5182481751824818
+A3,8,Black-grass,Common wheat,8,137,71,0.5182481751824818
+A3,9,Maize,Common wheat,3,137,71,0.5182481751824818
+A3,10,Scentless Mayweed,Common Chickweed,3,137,71,0.5182481751824818
+A3,11,Shepherds Purse,Scentless Mayweed,2,137,71,0.5182481751824818
+A4,1,Black-grass,Loose Silky-bent,44,139,75,0.539568345323741
+A4,2,Loose Silky-bent,Black-grass,31,139,75,0.539568345323741
+A4,3,Black-grass,Common wheat,10,139,75,0.539568345323741
+A4,4,Cleavers,Common Chickweed,10,139,75,0.539568345323741
+A4,5,Cleavers,Common wheat,10,139,75,0.539568345323741
+A4,6,Common Chickweed,Scentless Mayweed,10,139,75,0.539568345323741
+A4,7,Fat Hen,Sugar beet,8,139,75,0.539568345323741
+A4,8,Sugar beet,Maize,6,139,75,0.539568345323741
+A4,9,Scentless Mayweed,Common Chickweed,4,139,75,0.539568345323741
+A4,10,Sugar beet,Common Chickweed,2,139,75,0.539568345323741
+A4,11,Sugar beet,Scentless Mayweed,2,139,75,0.539568345323741
+A4,12,Loose Silky-bent,Scentless Mayweed,1,139,75,0.539568345323741
+A4,13,Shepherds Purse,Common Chickweed,1,139,75,0.539568345323741

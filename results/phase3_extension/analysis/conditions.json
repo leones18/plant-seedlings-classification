@@ -1,0 +1,1802 @@
+[
+  {
+    "check": "B0 seed 0: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 1: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 2: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 3: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 4: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 5: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 6: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 7: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 8: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B0 seed 9: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "B1 seed 0: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 0: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 0: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 0: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 0: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 0: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 0: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 0: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 1: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 1: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 1: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 1: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 1: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 1: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 1: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 1: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 2: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 2: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 2: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 2: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 2: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 2: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 2: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 2: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 3: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 3: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 3: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 3: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 3: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 3: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 3: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 3: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 4: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 4: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 4: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 4: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 4: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 4: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 4: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 4: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 5: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 5: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 5: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 5: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 5: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 5: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "23 epochs"
+  },
+  {
+    "check": "B1 seed 5: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 5: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 6: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 6: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 6: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 6: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 6: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 6: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 6: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 6: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 7: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 7: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 7: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 7: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 7: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 7: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 7: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 7: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 8: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 8: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 8: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 8: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 8: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 8: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B1 seed 8: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 8: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 9: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B1 seed 9: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 9: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B1 seed 9: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B1 seed 9: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B1 seed 9: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "26 epochs"
+  },
+  {
+    "check": "B1 seed 9: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B1 seed 9: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 0: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 0: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 0: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 0: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 0: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 0: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B2 seed 0: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 53.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 0: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 0: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 1: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 1: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 1: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 1: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 1: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 1: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "18 epochs"
+  },
+  {
+    "check": "B2 seed 1: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 50.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 1: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 1: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 2: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 2: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 2: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 2: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 2: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 2: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B2 seed 2: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 70.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 2: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 2: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 3: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 3: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 3: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 3: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 3: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 3: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "27 epochs"
+  },
+  {
+    "check": "B2 seed 3: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 60.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 3: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 3: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 4: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 4: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 4: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 4: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 4: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 4: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B2 seed 4: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 66.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 4: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 4: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 5: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 5: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 5: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 5: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 5: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 5: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B2 seed 5: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 68.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 5: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 5: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 6: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 6: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 6: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 6: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 6: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 6: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B2 seed 6: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 59.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 6: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 6: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 7: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 7: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 7: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 7: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 7: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 7: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B2 seed 7: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 45.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 7: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 7: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 8: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 8: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 8: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 8: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 8: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 8: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "28 epochs"
+  },
+  {
+    "check": "B2 seed 8: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 57.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 8: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 8: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 9: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B2 seed 9: baseline run B0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 9: config equals B0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B2 seed 9: validation images, order and labels identical to B0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B2 seed 9: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B2 seed 9: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B2 seed 9: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 47.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B2 seed 9: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B2 seed 9: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 0: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 0: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 0: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 0: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 0: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B3 seed 0: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 0: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 1: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 1: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 1: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 1: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 1: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B3 seed 1: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 1: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 2: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 2: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 2: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 2: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 2: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "24 epochs"
+  },
+  {
+    "check": "B3 seed 2: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 2: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 3: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 3: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 3: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 3: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 3: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "20 epochs"
+  },
+  {
+    "check": "B3 seed 3: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 3: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 4: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 4: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 4: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 4: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 4: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "23 epochs"
+  },
+  {
+    "check": "B3 seed 4: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 4: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 5: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 5: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 5: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 5: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 5: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B3 seed 5: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 5: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 6: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 6: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 6: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 6: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 6: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "14 epochs"
+  },
+  {
+    "check": "B3 seed 6: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 6: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 7: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 7: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 7: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 7: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 7: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B3 seed 7: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 7: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 8: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 8: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 8: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 8: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 8: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B3 seed 8: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 8: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 9: balancing strategy = weighted_loss",
+    "status": "PASS",
+    "detail": "weighted_loss"
+  },
+  {
+    "check": "B3 seed 9: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 9: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B3 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B3 seed 9: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B3 seed 9: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "21 epochs"
+  },
+  {
+    "check": "B3 seed 9: class weights = N / (C * n_c)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B3 seed 9: sampling unchanged (every training image once per epoch)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 0: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 0: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 0: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 0: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 0: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 0: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "18 epochs"
+  },
+  {
+    "check": "B4 seed 0: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 50.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 0: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 0: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 1: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 1: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 1: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 1: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 1: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 1: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "20 epochs"
+  },
+  {
+    "check": "B4 seed 1: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 50.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 1: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 1: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 2: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 2: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 2: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 2: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 2: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 2: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "24 epochs"
+  },
+  {
+    "check": "B4 seed 2: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 70.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 2: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 2: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 3: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 3: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 3: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 3: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 3: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 3: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "16 epochs"
+  },
+  {
+    "check": "B4 seed 3: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 60.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 3: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 3: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 4: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 4: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 4: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 4: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 4: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 4: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B4 seed 4: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 66.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 4: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 4: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 5: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 5: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 5: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 5: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 5: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 5: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "18 epochs"
+  },
+  {
+    "check": "B4 seed 5: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 68.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 5: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 5: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 6: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 6: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 6: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 6: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 6: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 6: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "28 epochs"
+  },
+  {
+    "check": "B4 seed 6: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 59.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 6: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 6: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 7: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 7: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 7: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 7: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 7: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 7: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "30 epochs"
+  },
+  {
+    "check": "B4 seed 7: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 45.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 7: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 7: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 8: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 8: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 8: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 8: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 8: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 8: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "12 epochs"
+  },
+  {
+    "check": "B4 seed 8: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 57.3, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 8: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 8: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 9: balancing strategy = weighted_sampler",
+    "status": "PASS",
+    "detail": "weighted_sampler"
+  },
+  {
+    "check": "B4 seed 9: baseline run C0 of the same seed present",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 9: config equals C0 except the balancing strategy",
+    "status": "PASS",
+    "detail": "no other difference"
+  },
+  {
+    "check": "B4 seed 9: validation images, order and labels identical to C0",
+    "status": "PASS",
+    "detail": "950 images"
+  },
+  {
+    "check": "B4 seed 9: class counts = pinned training partition",
+    "status": "PASS",
+    "detail": "n_train 3800"
+  },
+  {
+    "check": "B4 seed 9: every epoch draws 3800 images",
+    "status": "PASS",
+    "detail": "18 epochs"
+  },
+  {
+    "check": "B4 seed 9: sampled class counts within 5 SD of N / C = 316.7",
+    "status": "PASS",
+    "detail": "max deviation 47.7, 5 SD = 85.2"
+  },
+  {
+    "check": "B4 seed 9: sampler active (no epoch draws exactly the training counts)",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "B4 seed 9: no class weights in the loss",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "C0 seed 0: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 1: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 2: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 3: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 4: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 5: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 6: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 7: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 8: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  },
+  {
+    "check": "C0 seed 9: balancing strategy = none",
+    "status": "PASS",
+    "detail": "none"
+  }
+]

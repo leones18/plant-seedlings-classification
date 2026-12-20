@@ -1,0 +1,17 @@
+filepath,label,v1,v2,v2b,role,v2_max_cos_other_side,v2_nn,v2b_max_cos_other_side,v2b_nn,top48_category
+Common Chickweed/10c956c81.png,Common Chickweed,train,val,train,nur in v2 getauscht,0.9808,Common Chickweed/b0b543038.png,0.8927,Common Chickweed/9c721a7dc.png,1_confirmed_duplicate
+Common Chickweed/7c933aa92.png,Common Chickweed,train,val,train,nur in v2 getauscht,0.9574,Common Chickweed/8a66600c0.png,0.9422,Common Chickweed/51122ffd7.png,4_unclear
+Common Chickweed/cfda6ed03.png,Common Chickweed,train,val,train,nur in v2 getauscht,0.9467,Common Chickweed/146feb316.png,0.9267,Common Chickweed/6a7ea6097.png,
+Common Chickweed/f7b86986a.png,Common Chickweed,train,val,train,nur in v2 getauscht,0.9157,Common Chickweed/4f9359d80.png,0.9031,Cleavers/9e250b25f.png,
+Common Chickweed/60fc956cf.png,Common Chickweed,train,val,train,nur in v2 getauscht,0.9015,Common Chickweed/ad5906a2f.png,0.9009,Common Chickweed/6a7ea6097.png,
+Common Chickweed/28285eb94.png,Common Chickweed,train,val,train,nur in v2 getauscht,0.894,Shepherds Purse/f900b7684.png,0.8768,Scentless Mayweed/195397e91.png,
+Loose Silky-bent/3a39e5bc5.png,Loose Silky-bent,val,train,val,nur in v2 getauscht,0.8911,Loose Silky-bent/9bfa9d719.png,0.8911,Loose Silky-bent/1db16c185.png,
+Black-grass/d6036a0f4.png,Black-grass,val,train,val,nur in v2 getauscht,0.8176,Loose Silky-bent/549a41c42.png,0.8345,Loose Silky-bent/cc4f96146.png,
+Black-grass/d622ca3d2.png,Black-grass,val,val,train,nur in v2b getauscht,0.9488,Loose Silky-bent/a7467a0ae.png,0.9348,Loose Silky-bent/b983cb52d.png,
+Common Chickweed/289e929b2.png,Common Chickweed,train,train,val,nur in v2b getauscht,0.9461,Common Chickweed/422cf9f7d.png,0.9429,Common Chickweed/29d790068.png,
+Common Chickweed/f84bd627e.png,Common Chickweed,train,train,val,nur in v2b getauscht,0.9322,Common Chickweed/9c721a7dc.png,0.9288,Common Chickweed/c41644ed6.png,
+Common Chickweed/d018c5d19.png,Common Chickweed,train,train,val,nur in v2b getauscht,0.9301,Cleavers/ef4a36963.png,0.9166,Common Chickweed/d021a9611.png,
+Common Chickweed/1120761ef.png,Common Chickweed,train,train,val,nur in v2b getauscht,0.914,Common Chickweed/bc8889926.png,0.9216,Common Chickweed/9b09003fa.png,
+Common Chickweed/604fddba7.png,Common Chickweed,train,train,val,nur in v2b getauscht,0.9009,Common Chickweed/63e5b3269.png,0.9173,Common Chickweed/9b09003fa.png,
+Loose Silky-bent/44f0c7749.png,Loose Silky-bent,val,val,train,nur in v2b getauscht,0.8695,Loose Silky-bent/c35d5c3c3.png,0.867,Loose Silky-bent/9bf1450b6.png,
+Common Chickweed/7b1018f5f.png,Common Chickweed,train,train,val,nur in v2b getauscht,0.8016,Charlock/de0e95661.png,0.8818,Common Chickweed/efd04a634.png,

@@ -1,0 +1,127 @@
+{
+  "fingerprint_sha256": "45b8289feb3fff33ce94a3799958392c189815668088c473ff0a3a2641b4ffc7",
+  "seed": 42,
+  "val_size": 0.2,
+  "grouped_by_duplicates": true,
+  "n_train": 3800,
+  "n_val": 950,
+  "class_to_idx": {
+    "Black-grass": 0,
+    "Charlock": 1,
+    "Cleavers": 2,
+    "Common Chickweed": 3,
+    "Common wheat": 4,
+    "Fat Hen": 5,
+    "Loose Silky-bent": 6,
+    "Maize": 7,
+    "Scentless Mayweed": 8,
+    "Shepherds Purse": 9,
+    "Small-flowered Cranesbill": 10,
+    "Sugar beet": 11
+  },
+  "per_class": [
+    {
+      "label": "Black-grass",
+      "train": 210,
+      "val": 53,
+      "total": 263,
+      "val_fraction": 0.2015
+    },
+    {
+      "label": "Charlock",
+      "train": 312,
+      "val": 78,
+      "total": 390,
+      "val_fraction": 0.2
+    },
+    {
+      "label": "Cleavers",
+      "train": 229,
+      "val": 58,
+      "total": 287,
+      "val_fraction": 0.2021
+    },
+    {
+      "label": "Common Chickweed",
+      "train": 489,
+      "val": 122,
+      "total": 611,
+      "val_fraction": 0.1997
+    },
+    {
+      "label": "Common wheat",
+      "train": 177,
+      "val": 44,
+      "total": 221,
+      "val_fraction": 0.1991
+    },
+    {
+      "label": "Fat Hen",
+      "train": 380,
+      "val": 95,
+      "total": 475,
+      "val_fraction": 0.2
+    },
+    {
+      "label": "Loose Silky-bent",
+      "train": 523,
+      "val": 131,
+      "total": 654,
+      "val_fraction": 0.2003
+    },
+    {
+      "label": "Maize",
+      "train": 177,
+      "val": 44,
+      "total": 221,
+      "val_fraction": 0.1991
+    },
+    {
+      "label": "Scentless Mayweed",
+      "train": 413,
+      "val": 103,
+      "total": 516,
+      "val_fraction": 0.1996
+    },
+    {
+      "label": "Shepherds Purse",
+      "train": 185,
+      "val": 46,
+      "total": 231,
+      "val_fraction": 0.1991
+    },
+    {
+      "label": "Small-flowered Cranesbill",
+      "train": 397,
+      "val": 99,
+      "total": 496,
+      "val_fraction": 0.1996
+    },
+    {
+      "label": "Sugar beet",
+      "train": 308,
+      "val": 77,
+      "total": 385,
+      "val_fraction": 0.2
+    }
+  ],
+  "train_dir": null,
+  "sklearn_version": "1.9.1",
+  "created_utc": "2026-11-08T19:24:25+00:00",
+  "split_version": "v2_grouped",
+  "method": "minimal repair of base split: crossing duplicate groups moved to their majority side, same-class singletons swapped back (seeded), swap candidates filtered by an exclusion list",
+  "repair_seed": 42,
+  "base_split_fingerprint": "e4d01c843ef6e4cee0aa60af8075deb560cf15a559880333af05a4eb7b2c0328",
+  "edges_file": "candidate_pairs.csv",
+  "edges_digest_sha256": "29a14a20ae451dde4e23990a239ed29b03071afd8ea1933e2c50e2b1e65d4efa",
+  "n_edges_total": 68,
+  "n_edges_used": 68,
+  "n_groups_size_gt1": 50,
+  "n_images_in_groups": 116,
+  "n_groups_crossing_before": 13,
+  "n_groups_crossing_after": 0,
+  "n_images_changed_side": 30,
+  "swap_exclusions_file": "swap_exclusions.csv",
+  "swap_exclusions_digest_sha256": "d77d2dc44663a7055c1e874d10d5ad276156a470319ad31d3f8016e42db6b77d",
+  "n_swap_exclusions": 419
+}

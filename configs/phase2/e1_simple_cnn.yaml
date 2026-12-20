@@ -1,0 +1,13 @@
+# Phase 2, E1: small CNN trained from scratch (lower bound). Pinned split v2d, no balancing,
+# standard augmentation (all inherited from base.yaml). The learning rate is set per run
+# (--set train.lr=...): sweep {1e-3, 3e-4, 1e-4} with seed 0, then seeds 1 and 2 at the best value.
+_base_: ../base.yaml
+experiment_name: e1_simple_cnn
+
+model:
+  name: simple_cnn
+  pretrained: false
+  dropout: 0.3
+
+train:
+  lr: 0.001

@@ -1,0 +1,14 @@
+# Phase 2, E4: ConvNeXt-Tiny, ImageNet-1k weights (timm tag convnext_tiny.fb_in1k; deliberately NOT timm's default
+# in12k_ft_in1k tag, which used extra pre-training data), full fine-tuning with a new 12-class head. Everything except
+# model and learning rate is inherited from base.yaml, i.e. identical to E1-E3. LR chosen by the sweep (seed 0).
+_base_: ../base.yaml
+experiment_name: e4_convnext_tiny
+
+model:
+  name: convnext_tiny
+  timm_name: convnext_tiny.fb_in1k
+  pretrained: true
+  dropout: 0.0        # no stochastic depth either (timm default drop_path_rate = 0)
+
+train:
+  lr: 0.0003

@@ -1,0 +1,57 @@
+{
+  "split_fingerprint": "48cde0437caefaf7d96855f312669d3cef63083f9992d85fbb1c4ced3bd875f1",
+  "threshold": 0.95,
+  "n_val": 950,
+  "n_strict": 889,
+  "strict_digest_sha256": "56f47dd8e00cff0d4cb43575928b5b278108bbbf62c1385304373c0f485699cf",
+  "per_class": {
+    "Black-grass": {
+      "val": 53,
+      "strict": 49
+    },
+    "Charlock": {
+      "val": 78,
+      "strict": 78
+    },
+    "Cleavers": {
+      "val": 58,
+      "strict": 57
+    },
+    "Common Chickweed": {
+      "val": 122,
+      "strict": 114
+    },
+    "Common wheat": {
+      "val": 44,
+      "strict": 43
+    },
+    "Fat Hen": {
+      "val": 95,
+      "strict": 90
+    },
+    "Loose Silky-bent": {
+      "val": 131,
+      "strict": 111
+    },
+    "Maize": {
+      "val": 44,
+      "strict": 44
+    },
+    "Scentless Mayweed": {
+      "val": 103,
+      "strict": 102
+    },
+    "Shepherds Purse": {
+      "val": 46,
+      "strict": 42
+    },
+    "Small-flowered Cranesbill": {
+      "val": 99,
+      "strict": 88
+    },
+    "Sugar beet": {
+      "val": 77,
+      "strict": 71
+    }
+  }
+}

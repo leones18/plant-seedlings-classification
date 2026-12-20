@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plant-seedlings"
+version = "0.6.0"
+description = "Plant Seedlings Classification - FAU Master project (Computer Vision)"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "torchvision>=0.16",
+    "timm>=0.9",
+    "scikit-learn>=1.2",
+    "numpy>=1.24",
+    "pandas>=1.5",
+    "pillow>=9.0",
+    "pyyaml>=6.0",
+    "matplotlib>=3.6",
+    "tqdm>=4.60",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+markers = [
+    "slow: end-to-end tests that run a short training loop",
+]

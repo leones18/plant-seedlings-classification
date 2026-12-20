@@ -1,0 +1,13 @@
+item,passed,total
+cross-check: reference,5,5
+cross-check: per-run artifacts,252,252
+cross-check: experimental conditions,102,102
+cross-check: Kaggle comparison files,34,34
+cross-check: execution logs,14,14
+cross-check: repository files,6,6
+cross-check: smoke tests,11,11
+cross-check: code and criteria provenance,8,8
+backup files readable,936,936
+new full-run checkpoints loaded into their architecture,12,12
+all best.pt checkpoints loaded into their architecture,24,24
+Phase-1/2 backup files unchanged,621,621

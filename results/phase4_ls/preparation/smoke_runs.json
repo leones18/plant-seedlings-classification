@@ -1,0 +1,167 @@
+{
+ "runs": [
+  {
+   "arm": "L1",
+   "model": "efficientnet_b0",
+   "epsilon": 0.05,
+   "mixing": "cutmix",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "label_smoothing_in_metrics": 0.05,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_unsmoothed_hard_nll": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.01818181818181818,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [
+    "mixing.json",
+    "train_mixing.csv"
+   ],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "mixing.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "train_mixing.csv",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  },
+  {
+   "arm": "L2",
+   "model": "efficientnet_b0",
+   "epsilon": 0.1,
+   "mixing": "cutmix",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "label_smoothing_in_metrics": 0.1,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_unsmoothed_hard_nll": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.01818181818181818,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [
+    "mixing.json",
+    "train_mixing.csv"
+   ],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "mixing.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "train_mixing.csv",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  },
+  {
+   "arm": "L3",
+   "model": "convnext_tiny",
+   "epsilon": 0.05,
+   "mixing": "none",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "label_smoothing_in_metrics": 0.05,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_unsmoothed_hard_nll": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.31322751322751324,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  },
+  {
+   "arm": "L4",
+   "model": "convnext_tiny",
+   "epsilon": 0.1,
+   "mixing": "none",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "label_smoothing_in_metrics": 0.1,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_unsmoothed_hard_nll": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.312037037037037,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  }
+ ],
+ "overall": "PASS"
+}
