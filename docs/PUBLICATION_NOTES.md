@@ -98,6 +98,9 @@ the workspace (verified by SHA-256 comparison of all exported files).
   ([`Phase_4_Weight_Decay_Verification_Report.md`](Phase_4_Weight_Decay_Verification_Report.md)).
 - **Licensing:** no new kind of dataset-derived file. The per-image tables of Phase 4d match the patterns listed in `DATA_LICENSE.md` (CC BY-SA 4.0). No
   image, checkpoint, log or competition file is included, and no competition submission was made.
+- **Competition rules:** the rules page of the Kaggle competition was read on 1 January 2027 (it could not be opened for v0.4.3). It allows pre-trained models and external
+  data, forbids hand labelling and forbids *private* sharing of code or data outside teams; it contains no clause about publishing derived results. This
+  repository is public, contains no competition images or test data, and no label was made or changed by hand. Users still have to accept the rules before they download the data.
 - **Release checks:** 762 tests passed, 10 skipped (they need private artifacts), 0 failed on a clean copy of the release tree (Python 3.12, CPU); lint, the repository
   checks (links, notebooks, file sizes, credential, e-mail and path scan) and the wheel build pass. All 1,058 exported files are byte-identical to the
   workspace except the nine files with a normalised path and the one patched script. The Phase 4d numbers in the README were compared with the published analysis files.
