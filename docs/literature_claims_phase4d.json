@@ -1,0 +1,206 @@
+{
+ "method": "arXiv PDFs (versions given per source) downloaded and text-extracted with macOS PDFKit, cross-read with the ar5iv HTML (equations from the LaTeX alt text). ar5iv of 2310.04415 is an earlier version, so abstract and conclusions were checked in the v2 PDF. NIPS 1991 PDF from proceedings.neurips.cc (embedded OCR text). AdamW Fig. 3 / SuppFigure 3 and Li 2020 Fig. 5 were read from rendered pages (values marked as figure readings are approximate). Code from raw.githubusercontent.com: PyTorch tags v2.5.1, v2.8.0, v2.15.0; timm tag v1.0.30; facebookresearch/ConvNeXt and clovaai/CutMix-PyTorch default branches (not pinned to a commit). Notes paraphrase the sources; verbatim text is marked with quotation marks. Passages marked 'our ...' are derivations or readings of ours, not statements of the source.",
+ "papers_read": [
+  "Loshchilov & Hutter 2019, ICLR 2019, arXiv 1711.05101v3 (main text, App. B-D)",
+  "Liu et al. 2022, CVPR 2022, arXiv 2201.03545v2 (training and appendix settings)",
+  "Tan & Le 2019, ICML 2019, arXiv 1905.11946v5 (Sec. 5)",
+  "Li, Grandvalet & Davoine 2018, ICML 2018, arXiv 1802.01483v2 (relevant sections)",
+  "Li et al. 2020, ICLR 2020, arXiv 2002.11770v1 (Secs. 1-4, App. A, D, relevant passages)",
+  "van Laarhoven 2017 arXiv 1706.05350v1 (Secs. 1-5)",
+  "Zhang et al. 2019 arXiv 1810.12281v1 (relevant sections)",
+  "Krogh & Hertz 1991 NIPS 4 (full text)",
+  "Kornblith et al. 2019 arXiv 1805.08974v3 (Sec. 4.2, App. A, C.1)",
+  "Yun et al. 2019 arXiv 1905.04899v2 (weight-decay passages, Sec. 4.1, App. B)",
+  "D'Angelo et al. 2024 arXiv 2310.04415v2 (relevant sections)",
+  "PyTorch torch/optim/adamw.py, adam.py (v2.5.1, v2.8.0, v2.15.0)",
+  "timm v1.0.30 optim/_param_groups.py, optim/_optim_factory.py",
+  "facebookresearch/ConvNeXt optim_factory.py, main.py, TRAINING.md, models/convnext.py",
+  "clovaai/CutMix-PyTorch train.py, README.md"
+ ],
+ "claims": [
+  {
+   "id": "1a",
+   "claim": "L2 regularisation and weight decay are not equivalent for adaptive gradient methods such as Adam",
+   "source": "Loshchilov & Hutter 2019, ICLR 2019, arXiv 1711.05101v3",
+   "location": "Abstract; Sec. 2, Proposition 2",
+   "status": "verified",
+   "note": "Prop. 2: for an optimiser with preconditioner M_t != k*I there is no L2 coefficient lambda' that reproduces decay (1 - lambda)*theta. For standard SGD they ARE equivalent after rescaling by the learning rate (Prop. 1)."
+  },
+  {
+   "id": "1b",
+   "claim": "With L2 in Adam, weights with large gradients are regularised less than with decoupled weight decay",
+   "source": "Loshchilov & Hutter 2019, ICLR 2019, arXiv 1711.05101v3",
+   "location": "Sec. 2 (paragraph before Proposition 2); Sec. 3",
+   "status": "verified",
+   "note": "Stated directly: the regulariser's gradient is rescaled together with the loss gradient, so weights with large typical gradient magnitude receive a smaller relative decay; decoupled decay uses the same rate lambda for all weights."
+  },
+  {
+   "id": "1c",
+   "claim": "In the paper's AdamW the decay term is multiplied by the schedule multiplier eta_t but NOT by the learning rate alpha",
+   "source": "Loshchilov & Hutter 2019, ICLR 2019, arXiv 1711.05101v3",
+   "location": "Algorithm 2, line 12 (same structure for SGDW: Algorithm 1, line 9)",
+   "status": "verified",
+   "note": "Line 12: theta_t <- theta_{t-1} - eta_t * ( alpha * m_hat_t / (sqrt(v_hat_t) + eps) + lambda * theta_{t-1} ). alpha multiplies only the Adam term. Consequence (our derivation, not in the paper): PyTorch multiplies by lr_t = eta_t*alpha, so lambda_paper = alpha * wd_pytorch, i.e. wd_pytorch = lambda_paper / initial lr. Paper values must not be copied into PyTorch without this conversion."
+  },
+  {
+   "id": "1d",
+   "claim": "Normalised weight decay: lambda = lambda_norm * sqrt(b/(B*T))",
+   "source": "Loshchilov & Hutter 2019, ICLR 2019, arXiv 1711.05101v3",
+   "location": "Appendix B.1 (unnumbered inline formula; App. D refers to it as 'Eq. (15)', which is actually the cosine schedule)",
+   "status": "verified",
+   "note": "b = batch size, B = total number of training points, T = total number of epochs (with warm restarts: epochs of the current restart). lambda is in the PAPER convention of 1c. The authors call the square root merely one possibility informed by few experiments. Our conversion for b=32, B=3800, T=30: factor 0.01675; wd_pytorch = lambda_norm*0.01675/lr."
+  },
+  {
+   "id": "1e",
+   "claim": "Good lambda_norm values reported by the paper: 0.025 and 0.05",
+   "source": "Loshchilov & Hutter 2019, ICLR 2019, arXiv 1711.05101v3",
+   "location": "Appendix D (text); SuppFigure 3; Fig. 3 bottom left",
+   "status": "verified",
+   "note": "Text names lambda_norm = 0.025 and 0.05 as EXAMPLES of optimal values, very similar across SGDW and AdamW, in experiments on CIFAR-10 and ImageNet32x32 (26 2x64d ResNet, from scratch); it does not assign one value to one dataset. Read off SuppFigure 3 (approximate): AdamW top-10 settings mostly 1/20-1/10 on CIFAR-10 (25/100/400 epochs) and 1/80-1/20 on ImageNet32x32 (16/64 epochs). Not a recommended default, and no fine-tuning experiment. Our conversion (b=32, B=3800, T=30): 0.025-0.05 gives wd_pytorch 0.42-0.84 at lr 1e-3, but 4.2-8.4 at lr 1e-4. Conversely wd_pytorch 0.05 / 0.5 corresponds to lambda_norm 0.0030 / 0.030 at lr 1e-3 and 0.00030 / 0.0030 at lr 1e-4."
+  },
+  {
+   "id": "1f",
+   "claim": "Optimal weight decay depends on the number of batch passes/epochs (longer training -> smaller optimal decay)",
+   "source": "Loshchilov & Hutter 2019, ICLR 2019, arXiv 1711.05101v3",
+   "location": "Sec. 1 (list of contributions); Appendix B.1; Appendix D with SuppFigure 3, first row",
+   "status": "verified",
+   "note": "Stated explicitly, based on SGD and Adam experiments. SuppFigure 3 row 1: best raw decay moves from about (1/2-1)*0.001 at 25 epochs to about (1/8-1/4)*0.001 at 400 epochs on CIFAR-10. Empirical finding from scratch training, not a theorem."
+  },
+  {
+   "id": "2a",
+   "claim": "PyTorch AdamW: theta <- theta - lr*weight_decay*theta; default weight_decay 0.01",
+   "source": "PyTorch source, torch/optim/adamw.py and adam.py, tags v2.5.1, v2.8.0, v2.15.0 (raw.githubusercontent.com) and the locally installed 2.15.0 (byte-identical to the tag)",
+   "location": "v2.5.1 adamw.py line 372; v2.8.0 adam.py line 411; v2.15.0 adam.py line 420 (single tensor) and 692 (foreach); default in class signature; docstring algorithm",
+   "status": "verified",
+   "note": "Code line is param.mul_(1 - lr * weight_decay) (variable is 'param', not 'p'); foreach path: torch._foreach_mul_(device_params, 1 - lr * weight_decay). Default weight_decay = 1e-2. Applied before the Adam step. lr is the current scheduled group lr, so the decay follows the schedule AND scales with the initial lr. In recent releases AdamW subclasses Adam with decoupled_weight_decay=True, so the line is in adam.py."
+  },
+  {
+   "id": "3a",
+   "claim": "ConvNeXt ImageNet-1K training uses AdamW with weight decay 0.05",
+   "source": "Liu et al. 2022, CVPR 2022, arXiv 2201.03545v2",
+   "location": "Sec. 3.1; Appendix A.1, Table 5; official code main.py default --weight_decay 0.05",
+   "status": "verified",
+   "note": "Table 5 (ImageNet-1K and 22K pre-training): AdamW, base learning rate 4e-3, weight decay 0.05, batch size 4096, betas (0.9, 0.999); 300 epochs (1K) / 90 epochs (22K), cosine decay. Context (our arithmetic): peak decay per step lr*wd = 2e-4; the same 0.05 at lr 1e-4 gives only 5e-6."
+  },
+  {
+   "id": "3b",
+   "claim": "ConvNeXt ImageNet fine-tuning uses weight decay 1e-8 with learning rate 5e-5",
+   "source": "Liu et al. 2022, CVPR 2022, arXiv 2201.03545v2",
+   "location": "Sec. 3.1 (fine-tuning paragraph); Appendix A.2, Table 6; official TRAINING.md",
+   "status": "verified",
+   "note": "Table 6: AdamW, base learning rate 5e-5, weight decay 1e-8, batch size 512, 30 epochs, cosine, no warmup, layer-wise lr decay 0.7 (1K->1K at 384) / 0.8 (22K->1K at 224 and 384), no mixup/cutmix. The authors practically switch weight decay OFF for fine-tuning. This is source and target ImageNet with 1.28M images, not a small domain-shifted target; no weight-decay ablation is reported. 0.05 is thus a pre-training value, not their fine-tuning value."
+  },
+  {
+   "id": "3c",
+   "claim": "Official ConvNeXt code excludes bias and normalisation parameters from weight decay",
+   "source": "Official code facebookresearch/ConvNeXt (Liu et al. 2022, arXiv 2201.03545), branch main",
+   "location": "optim_factory.py, get_parameter_groups() and create_optimizer(filter_bias_and_bn=True); models/convnext.py (LayerNorm, gamma)",
+   "status": "verified",
+   "note": "CODE yes, PAPER does not mention it. Condition: len(param.shape) == 1 or name ends with '.bias' or name in skip_list -> group 'no_decay' with weight_decay 0. This covers biases, LayerNorm weights AND the 1-D layer-scale parameter gamma. A single AdamW group that decays all parameters therefore differs from the official recipe."
+  },
+  {
+   "id": "4a",
+   "claim": "EfficientNet trained on ImageNet with RMSProp and weight decay 1e-5",
+   "source": "Tan & Le 2019, ICML 2019, arXiv 1905.11946v5",
+   "location": "Sec. 5.2",
+   "status": "verified",
+   "note": "RMSProp with decay 0.9 and momentum 0.9, batch-norm momentum 0.99, weight decay 1e-5, initial learning rate 0.256 decayed by 0.97 every 2.4 epochs. Not AdamW: the value is not transferable to PyTorch AdamW. The paper does not say whether the decay is coupled (L2) or decoupled."
+  },
+  {
+   "id": "4b",
+   "claim": "What EfficientNet says on transfer-learning fine-tuning settings",
+   "source": "Tan & Le 2019, ICML 2019, arXiv 1905.11946v5",
+   "location": "Sec. 5.3; Tables 5 and 6",
+   "status": "verified",
+   "note": "Only that the same training settings as Kornblith et al. 2019 and Huang et al. 2018 are used, with ImageNet checkpoints fine-tuned on the new datasets. No weight decay or learning rate for fine-tuning is given in the paper, so it must not be cited for a specific value."
+  },
+  {
+   "id": "5a",
+   "claim": "Penalising the distance to the pretrained weights (L2-SP) works better than plain weight decay toward zero in fine-tuning",
+   "source": "Li, Grandvalet & Davoine 2018, ICML 2018, arXiv 1802.01483v2",
+   "location": "Sec. 4.3.1, Table 2; Sec. 5",
+   "status": "verified",
+   "note": "Accuracy L2 vs L2-SP (5 runs): MIT Indoors 79.6 vs 84.2; Stanford Dogs 81.4 vs 85.1; Caltech-30 81.5 vs 83.5; Caltech-60 85.3 vs 86.4. Scope: ResNet, SGD with momentum, 9000 iterations, similar source and target; the new last layer still gets plain L2 (beta = 0.01). Not universal: Li et al. 2020 (arXiv 2002.11770, Sec. 3.4, Table 5) find plain L2 very competitive on dissimilar targets after equal tuning (class error Aircraft 13.03 L2 vs 13.31 L2-SP; Cars 10.10 vs 9.59)."
+  },
+  {
+   "id": "5b",
+   "claim": "Decay toward zero is not the right reference in transfer learning / may lose pretrained knowledge",
+   "source": "Li, Grandvalet & Davoine 2018, ICML 2018, arXiv 1802.01483v2",
+   "location": "Sec. 1; Sec. 3; Sec. 4.4.2",
+   "status": "verified",
+   "note": "Sec. 1: driving parameters to the origin is called not adequate for transfer learning; the initial values are the more sensible reference, and L2 encourages departing from them. Wording correction: the paper argues that fine-tuning lacks an explicit mechanism for retaining source features and that L2-SP retains them; the 'loss of knowledge' by L2 is an argument plus accuracy/layer-similarity evidence, not a proof."
+  },
+  {
+   "id": "6a",
+   "claim": "Findings on weight decay in fine-tuning",
+   "source": "Li et al. 2020, ICLR 2020, arXiv 2002.11770v1",
+   "location": "Sec. 3.3, paragraph 'Weight Decay and Learning Rate', Fig. 5; Sec. 3.4, Table 5; experimental grid at the start of Sec. 3",
+   "status": "verified",
+   "note": "(i) Given an optimal effective learning rate, optimal weight decay is inversely related to the optimal learning rate. (ii) Fig. 5: the optimal effective weight decay is reported as LARGER when source and target are similar. Our reading of Fig. 5a (ImageNet source): best values Dogs 0.5, Caltech 0.0, Indoor 0.5, Birds 0.01, Cars 0.005, Aircraft 0.005, Flowers 0.001; Caltech does not fit the trend, curves are rather flat below about 1 and errors rise steeply above about 1-10. Setting: ResNet-101-V2, SGD with momentum, lambda in {0, 1e-4, 5e-4, 1e-3}, 300 epochs; NOT AdamW. The paper's main factor is the effective learning rate, not weight decay."
+  },
+  {
+   "id": "6b",
+   "claim": "Effective weight decay definition",
+   "source": "Li et al. 2020, ICLR 2020, arXiv 2002.11770v1",
+   "location": "Sec. 3.3, paragraph 'Weight Decay and Learning Rate'",
+   "status": "verified",
+   "note": "lambda' = lambda / eta (weight decay divided by learning rate), for SGD with momentum. Separately, effective learning rate eta' = eta/(1-m), and for BN models eta' ~ eta/||theta||_2^2. Do not confuse lambda' with the PyTorch AdamW per-step decay, which is the PRODUCT lr*weight_decay."
+  },
+  {
+   "id": "7a",
+   "claim": "With normalisation, L2 has no regularising effect on the function but influences the effective learning rate through the weight scale",
+   "source": "van Laarhoven 2017, arXiv 1706.05350v1",
+   "location": "Abstract; Sec. 2; Sec. 3.1; Table 1",
+   "status": "verified",
+   "note": "eta_eff = eta/||w||_2^2 for SGD and eta/||w||_2 for Adam/RMSProp; smaller weights raise eta_eff. Limits: holds for scale-invariant weights only; for LayerNorm only if the whole weight matrix of the layer is scaled uniformly (footnote 1); the paper treats L2 added to the loss, not decoupled AdamW. Our inference: not applicable to the classifier head, nor in general to ConvNeXt layers that are not directly followed by a normalisation. The paper also notes that without decay weights can grow and eta_eff tends to 0."
+  },
+  {
+   "id": "8a",
+   "claim": "Three mechanisms of weight decay; effective learning rate increase for SGD/Adam with BN",
+   "source": "Zhang, Wang, Xu & Grosse 2019, ICLR 2019, arXiv 1810.12281v1",
+   "location": "Abstract; Sec. 1; Secs. 4.1, 4.2, 4.3; Fig. 4",
+   "status": "verified",
+   "note": "(1) higher effective learning rate [SGD and Adam with BN], (2) approximate regularisation of the input-output Jacobian norm [shown for K-FAC], (3) smaller effective damping for second-order optimisation [K-FAC]. Only (1) concerns first-order optimisers with BN. Evidence: CIFAR-10/100 from scratch; transferring the weight norms of the decayed network to a network without decay closes almost the entire generalisation gap. No fine-tuning."
+  },
+  {
+   "id": "9a",
+   "claim": "Weight decay suppresses irrelevant components of the weight vector and some effect of static noise on the targets",
+   "source": "Krogh & Hertz 1991, NIPS 4, pp. 950-957",
+   "location": "Abstract; Sec. 3 (linear perceptron); Sec. 4 (noisy targets); Secs. 5-7 (nonlinear networks, NetTalk, conclusion)",
+   "status": "verified",
+   "note": "Proven for a LINEAR network: picks the smallest vector that solves the learning problem; noise suppression holds only if the decay size is chosen right. The extension to nonlinear networks is an expansion around the solution plus NetTalk simulations. Uses a penalty toward zero with plain gradient descent."
+  },
+  {
+   "id": "10a",
+   "claim": "Fine-tuning grid for weight decay and learning rate; parametrised by the ratio weight decay / learning rate",
+   "source": "Kornblith, Shlens & Le 2019, CVPR 2019, arXiv 1805.08974v3",
+   "location": "Sec. 4.2; Appendix A.5",
+   "status": "verified",
+   "note": "7 log-spaced learning rates from 1e-4 to 1e-1, and 7 log-spaced RATIOS weight decay / learning rate from 1e-6 to 1e-3, plus no weight decay. Reason given: the optimal decay at a given learning rate varied inversely with the learning rate. Setting: Nesterov momentum 0.9, batch size 256, 20,000 steps, cosine schedule; NOT AdamW, so numbers do not transfer. From-scratch training did best with greater decay (ratio range 1e-5 to 1e-2, App. A.6). Note: they write 'ratio' although an inverse relation would suggest a product; quote the grid as is."
+  },
+  {
+   "id": "11a",
+   "claim": "timm with filter_bias_and_bn=True puts 1-D parameters and biases into a group with weight_decay 0",
+   "source": "timm (Wightman), tag v1.0.30 source",
+   "location": "timm/optim/_param_groups.py, param_groups_weight_decay(); timm/optim/_optim_factory.py, create_optimizer_v2()",
+   "status": "verified",
+   "note": "Condition: weight_decay_exclude_1d and (param.ndim <= 1 or name.endswith('.bias')), or a match in model.no_weight_decay() -> group with weight_decay 0. create_optimizer_v2 passes weight_decay_exclude_1d=filter_bias_and_bn (default True). Only when a nn.Module is passed (not a parameter list) and no param_group_fn is set. Locally installed timm is 1.0.31: same rule in param_groups_weight_decay. Building torch.optim.AdamW directly on model.parameters() gives NO such exclusion."
+  },
+  {
+   "id": "12a",
+   "claim": "Weight decay value used in the CutMix paper",
+   "source": "Yun et al. 2019, ICCV 2019, arXiv 1905.04899v2",
+   "location": "Appendix B.1 (CUB200-2011) and B.2 (ImageNet), weakly supervised object localisation; not in Sec. 4.1",
+   "status": "verified",
+   "note": "1e-4 (0.0001) with SGD, momentum 0.9 - stated ONLY for the localisation experiments. For the main ImageNet/CIFAR classification experiments (Sec. 4.1) the paper states no weight decay. The official code clovaai/CutMix-PyTorch train.py has default --weight-decay 1e-4 (SGD with Nesterov momentum) and its README commands do not override it. SGD-L2 value, not transferable to AdamW."
+  },
+  {
+   "id": "13a",
+   "claim": "Role of weight decay in modern deep learning is not classic regularisation",
+   "source": "D'Angelo, Andriushchenko, Varre & Flammarion 2024, NeurIPS 2024, arXiv 2310.04415v2",
+   "location": "Abstract; Sec. 2 (over-training, vision); Sec. 3 (under-training, LLMs); Sec. 4; Appendix D, Fig. 20",
+   "status": "verified",
+   "note": "Abstract: 'weight decay is never useful as an explicit regularizer'; the conclusion is softer (seldom valuable). Vision (multi-pass): ResNet/VGG with SGD - decay combined with LARGE learning rates keeps SGD noise alive and strengthens its implicit regularisation; it still improves test error. LLMs (near one pass, AdamW): acts through the effective learning rate on the bias-variance trade-off and stabilises bfloat16 training. Correction: NO claim about vision networks with AdamW and none about fine-tuning pretrained CNNs was found. App. D: decaying all parameters including LayerNorm was similar at lambda 0.1 but worse at 0.3 (GPT-2, AdamW)."
+  }
+ ]
+}

@@ -256,8 +256,8 @@ def test_recovered_reference_logits_tolerate_two_flips(tmp_path, flips, ok):
 def test_asset_numbers_continue_without_overwriting():
     assert (ASSETS.FIRST_TABLE, ASSETS.FIRST_FIGURE) == (49, 43)
     tab, fig = REPO / "paper_assets/tables", REPO / "paper_assets/figures"
-    # earlier phases end at table 48 / figure 42; later phases (Phase 4c: tables 66+, figures 53+, tag _p4do_) may follow
-    later = ("_p4ls_", "_p4do_")
+    # earlier phases end at table 48 / figure 42; later phases (4c: tables 66+, tag _p4do_; 4d: tables 86+, tag _p4wd_) may follow
+    later = ("_p4ls_", "_p4do_", "_p4wd_")
     nums = lambda files, pre: [int(re.match(pre + r"(\d+)_", p.name)[1]) for p in files if re.match(pre + r"\d+_", p.name) and not any(t in p.name for t in later)]  # noqa: E731
     assert max(nums(tab.glob("table*"), "table")) == 48 and max(nums(fig.glob("fig*"), "fig")) == 42
 

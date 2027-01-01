@@ -1,0 +1,265 @@
+{
+ "mutants": 36,
+ "applied": 36,
+ "detected": 36,
+ "survived": [],
+ "not_applied_or_error": [],
+ "unmutated_copy_passes": "94 passed in 88.81s (0:01:28)",
+ "mutation_copies_restored_to_the_start_state_by_sha256": true,
+ "repository_files_equal_to_the_start_state": true,
+ "mutants_were_applied_to_copies_only": true,
+ "results": [
+  {
+   "mutant": "optimiser ignores weight_decay",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k one_group or zero_gradient",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_one_group_with_every_trainable_parameter[efficientnet_b0-0.05]"
+  },
+  {
+   "mutant": "optimiser silently uses the PyTorch default",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k one_group or missing_weight",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_one_group_with_every_trainable_parameter[efficientnet_b0-0.0001]"
+  },
+  {
+   "mutant": "default 0.01 when the key is missing",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k missing_weight",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_missing_weight_decay_key_means_no_decay_not_the_pytorch_default"
+  },
+  {
+   "mutant": "coupled L2 (Adam) instead of AdamW",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k one_group or decoupled",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_one_group_with_every_trainable_parameter[efficientnet_b0-0.0001]"
+  },
+  {
+   "mutant": "bias and normalisation parameters excluded from the decay",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k one_group or zero_gradient",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_one_group_with_every_trainable_parameter[efficientnet_b0-0.0001]"
+  },
+  {
+   "mutant": "1-D parameters not trained at all",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k one_group",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_one_group_with_every_trainable_parameter[efficientnet_b0-0.0001]"
+  },
+  {
+   "mutant": "decay not scaled by the learning rate",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k zero_gradient",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_zero_gradient_step_multiplies_every_parameter_by_one_minus_lr_wd[efficientnet_b0-0.05]"
+  },
+  {
+   "mutant": "scheduler with another horizon",
+   "file": "src/plant_seedlings/training/trainer.py",
+   "tests": "tests/test_weight_decay.py -k cosine_schedule",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_cosine_schedule_matches_the_closed_form_and_scales_the_decay[efficientnet_b0]"
+  },
+  {
+   "mutant": "gradient scaler bypassed",
+   "file": "src/plant_seedlings/training/engine.py",
+   "tests": "tests/test_weight_decay.py -k scaler_path",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_the_training_loop_uses_the_scaler_path_for_mixed_precision"
+  },
+  {
+   "mutant": "fixed value of W2 changed",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k matrix or everything_else or config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "fixed value of W4 changed",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k matrix or everything_else or config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "reference value of ConvNeXt assumed 0.05",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k matrix or config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "cosine formula shifted by one epoch",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_weight_decay.py -k cosine_schedule",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_cosine_schedule_matches_the_closed_form_and_scales_the_decay[efficientnet_b0]"
+  },
+  {
+   "mutant": "shrinkage formula ignores the steps",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_weight_decay.py -k cosine_schedule or cumulative",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_cosine_schedule_matches_the_closed_form_and_scales_the_decay[efficientnet_b0]"
+  },
+  {
+   "mutant": "optimiser check: number of groups not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_weight_decay.py -k single_group_is_required",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_a_single_group_is_required_even_if_every_setting_is_right"
+  },
+  {
+   "mutant": "optimiser check: group settings not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_weight_decay.py -k detects_every",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_the_optimiser_check_detects_every_deviation"
+  },
+  {
+   "mutant": "optimiser check: optimiser class not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_weight_decay.py -k detects_every",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_the_optimiser_check_detects_every_deviation"
+  },
+  {
+   "mutant": "optimiser check: missing parameters not detected",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_weight_decay.py -k detects_every",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_weight_decay.py::test_the_optimiser_check_detects_every_deviation"
+  },
+  {
+   "mutant": "plan not interleaved by seed",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k matrix",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_matrix_is_40_new_runs_over_ten_seeds_against_two_reference_arms"
+  },
+  {
+   "mutant": "config gate: seed difference not expected",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_config_gate_passes_for_the_real_configurations[efficientnet_b0]"
+  },
+  {
+   "mutant": "config gate: differences ignored",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k config_gate",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_config_gate_detects_any_other_difference[edit0]"
+  },
+  {
+   "mutant": "config gate: validity of the value not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k type_of_the_value",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_config_gate_checks_the_type_of_the_value"
+  },
+  {
+   "mutant": "run check: weight decay not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k themselves or w1_run_is_not",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_the_decay_checks_themselves_detect_each_wrong_setting[train-kw6-weight decay is not 0.05]"
+  },
+  {
+   "mutant": "run check: optimiser / scheduler not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k themselves",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_the_decay_checks_themselves_detect_each_wrong_setting[train-kw2-not adamw]"
+  },
+  {
+   "mutant": "run check: learning-rate history not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-cosine schedule0]"
+  },
+  {
+   "mutant": "run check: dropout / drop path not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k themselves",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_the_decay_checks_themselves_detect_each_wrong_setting[model-kw0-drop-path]"
+  },
+  {
+   "mutant": "run check: label smoothing in config not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k themselves",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_the_decay_checks_themselves_detect_each_wrong_setting[train-kw4-label smoothing is not 0]"
+  },
+  {
+   "mutant": "run check: logits flag not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k themselves",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_the_decay_checks_themselves_detect_each_wrong_setting[output-kw5-does not request the validation logits]"
+  },
+  {
+   "mutant": "run check: mixing of the reference not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-differ]"
+  },
+  {
+   "mutant": "run check: decay checks skipped entirely",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_run_checks_detect_a_damaged_or_inconsistent_record[<lambda>-unreadable0]"
+  },
+  {
+   "mutant": "run check: logits NLL tolerance disabled",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-NLL]"
+  },
+  {
+   "mutant": "run check: logits argmax not compared",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-reproduce the saved predictions]"
+  },
+  {
+   "mutant": "run check: logits dtype not checked",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k damaged_or_inconsistent",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_run_checks_detect_a_damaged_or_inconsistent_record[go-dtype]"
+  },
+  {
+   "mutant": "analysis: preference order reversed",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k tie_between",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_tie_between_two_qualifying_values_prefers_the_smaller_one_last"
+  },
+  {
+   "mutant": "analysis: fragile flag never set",
+   "file": "src/plant_seedlings/phase4wd.py",
+   "tests": "tests/test_phase4wd.py -m not slow -k fragile",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_fragile_and_thresholds - assert (True and..."
+  },
+  {
+   "mutant": "selection criteria: positive-seed threshold lowered",
+   "file": "configs/phase4_wd/selection_criteria.yaml",
+   "tests": "tests/test_phase4wd.py -m not slow -k criteria",
+   "result": "DETECTED",
+   "first_failing_test": "FAILED tests/test_phase4wd.py::test_criteria_gate_detects_a_changed_file - As..."
+  }
+ ]
+}

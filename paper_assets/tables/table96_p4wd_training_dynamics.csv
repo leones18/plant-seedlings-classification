@@ -1,0 +1,7 @@
+arm,model,weight_decay,runs,epochs_run_mean,epochs_run_median,runs_ended_before_epoch_30,best_epoch_mean,best_epoch_median,runs_best_in_last_3_epochs,epochs_to_99pct_of_best_mean,val_loss_at_best_mean,train_seconds_mean
+A2,efficientnet_b0,0.0001,10,27.0,30.0,4,22.0,23.5,2,14.5,0.08527537676888078,806.0778900413003
+W1,efficientnet_b0,0.05,10,26.2,30.0,4,21.7,24.0,3,15.3,0.09400537590025679,826.7872408616
+W2,efficientnet_b0,0.5,10,25.6,30.0,3,20.8,24.5,3,16.2,0.1148100252978896,807.456104647
+C0,convnext_tiny,0.0001,10,26.5,29.0,7,20.6,22.0,1,10.2,0.08118483842369537,918.4252629952
+W3,convnext_tiny,0.5,10,25.1,27.0,5,20.2,21.0,2,10.6,0.07945320331634904,879.3858909810999
+W4,convnext_tiny,5.0,10,13.0,13.0,10,6.0,6.0,0,5.0,0.15422917924703736,463.5657354377996

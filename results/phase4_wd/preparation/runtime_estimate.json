@@ -1,0 +1,67 @@
+{
+ "efficientnet_b0": {
+  "runs": 20,
+  "expected_run_minutes": 17.1,
+  "conservative_run_minutes": 19.2,
+  "expected_session_hours": 5.9,
+  "conservative_session_hours": 6.67,
+  "observed_phase4c_session_hours": 5.62,
+  "basis": {
+   "n": 20,
+   "wall_mean_s": 979.0,
+   "wall_max_s": 1099.7,
+   "epochs_mean": 27.6,
+   "epochs_max": 30,
+   "epoch_s_mean": 34.9,
+   "epoch_s_max": 36.7,
+   "overhead_s": 15.4
+  },
+  "assumed_expected_epochs": 29
+ },
+ "convnext_tiny": {
+  "runs": 20,
+  "expected_run_minutes": 14.7,
+  "conservative_run_minutes": 17.3,
+  "expected_session_hours": 5.09,
+  "conservative_session_hours": 6.02,
+  "observed_phase4c_session_hours": 4.91,
+  "basis": {
+   "n": 20,
+   "wall_mean_s": 860.1,
+   "wall_max_s": 991.0,
+   "epochs_mean": 26.3,
+   "epochs_max": 30,
+   "epoch_s_mean": 32.1,
+   "epoch_s_max": 32.9,
+   "overhead_s": 14.6
+  },
+  "assumed_expected_epochs": 27
+ },
+ "fixed_session_cost_minutes": {
+  "expected_min": 11.4,
+  "conservative_min": 16
+ },
+ "gpu_hours_needed": {
+  "expected_session_hours": 10.99,
+  "conservative_session_hours": 12.69
+ },
+ "margin_against_12h_session_limit": {
+  "efficientnet_b0": {
+   "expected_h": 6.1,
+   "conservative_h": 5.33
+  },
+  "convnext_tiny": {
+   "expected_h": 6.91,
+   "conservative_h": 5.98
+  }
+ },
+ "kaggle_quota": "2027-01-01 (Kaggle CLI): 0.00 h used, 30 h available, refresh 2027-01-02 00:00 UTC",
+ "wall_clock_hours_including_queue": {
+  "parallel_expected": 6.2,
+  "parallel_conservative_incl_queue_4_5h": 11.2,
+  "sequential_expected": 11.5,
+  "sequential_conservative_incl_queue_4_5h_each": 21.7,
+  "assumptions": "expected: queue 0.25 h per session; conservative: 4.5 h queue per session (worst case seen in Phase 4)"
+ },
+ "note": "The 12 h limit is per session; the notebooks start no new run after 11 h; an unfinished session is resumed from its saved output (verified runs are copied). Two parallel sessions use both of Kaggle's 2 concurrent batch GPU sessions."
+}

@@ -1,0 +1,41 @@
+{
+  "model": "convnext_tiny",
+  "notebook_sha256": "be6b5c07e4d41602db0739951b4e34a03cee189bf30541960348850d8c001a73",
+  "pass1": {
+    "completed": 4,
+    "failed": 1
+  },
+  "pass1_failed_run": "W3 seed 1 (exit code 3)",
+  "pass1_killed_run": "W4 seed 2 (orchestrator SIGKILLed mid-run)",
+  "pass2": {
+    "completed": 16,
+    "resumed": 4
+  },
+  "preflight_checks_pass1": "47/47",
+  "preflight_checks_pass2": "47/47",
+  "preflight_failed_checks": [],
+  "weight_decay_in_every_run_config": [
+    [
+      "W3",
+      0.5
+    ],
+    [
+      "W4",
+      5.0
+    ]
+  ],
+  "pass1_output_unchanged_after_pass2": true,
+  "no_reference_logit_stage": true,
+  "gates_in_report_only_mode": {
+    "PASS": 8,
+    "FAIL": [
+      "NVIDIA Tesla T4, as in every earlier run",
+      "W3: configuration = original C0 seed 0 except seed, name, weight decay",
+      "W4: configuration = original C0 seed 0 except seed, name, weight decay",
+      "pretrained weights requested by the configuration"
+    ]
+  },
+  "output_files_after_pass2": 324,
+  "minutes": 14.4,
+  "result": "PASS"
+}

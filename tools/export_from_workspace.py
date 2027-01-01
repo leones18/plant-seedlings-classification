@@ -21,11 +21,12 @@ NEVER = ("__pycache__", ".DS_Store", ".ipynb_checkpoints", ".pytest_cache", ".ve
 TOP_FILES = ["pyproject.toml", "requirements.txt"]
 TREES = ["src", "tests", "configs", "splits", "notebooks"]
 SCRIPT_EXCLUDE = ()  # all scripts are published, including the report builders (they need the private raw outputs to run)
-DOC_INCLUDE = ("*.md", "literature_claims_phase4b.json", "literature_claims_phase4c.json")
+DOC_INCLUDE = ("*.md", "literature_claims_phase4b.json", "literature_claims_phase4c.json", "literature_claims_phase4d.json")
+DOC_EXCLUDE = ("phase5_evaluation_proposal.md",)  # proposal under review; published once the protocol is agreed
 ASSET_EXCLUDE = ("*_report_claims.json", "crosscheck_phase3.json")
 EXTRA_FILES = ["results/phase4_ls/preparation/files_before_the_runs_sha256.json"]  # one SHA-256 list that tests/test_dropout.py compares an archived file with
-RESULT_PHASES = ["phase3_extension", "phase3_kaggle", "phase4", "phase4_ls", "phase4_do"]
-RESULT_SKIP_DIRS = {"overnight", "pdf_pages", "raw", "review", "verification_after_report_addendum", "as_on_kaggle_v1", "as_on_kaggle_v2"}  # launch/ and code_before_*/ are kept: tests use them
+RESULT_PHASES = ["phase3_extension", "phase3_kaggle", "phase4", "phase4_ls", "phase4_do", "phase4_wd"]
+RESULT_SKIP_DIRS = {"overnight", "hung_session", "pdf_pages", "raw", "review", "verification_after_report_addendum", "as_on_kaggle_v1", "as_on_kaggle_v2"}  # launch/ and code_before_*/ are kept: tests use them
 RESULT_SKIP_FILES = ("analysis_dry_run.json", "full_test_suite_log.txt", "files_before_the_runs_sha256.json", "files_after_*_sha256.json", "preexisting_files_sha256.json", "*.zip", "*.pt", "*.npy", "*.log")
 
 
@@ -101,7 +102,7 @@ def main() -> None:
     for t in TREES:
         walk(ws, t, log, dst)
     walk(ws, "scripts", log, dst, exclude=SCRIPT_EXCLUDE)
-    walk(ws, "docs", log, dst, only=DOC_INCLUDE)
+    walk(ws, "docs", log, dst, exclude=DOC_EXCLUDE, only=DOC_INCLUDE)
     walk(ws, "paper_assets", log, dst, exclude=ASSET_EXCLUDE)
     for ph in RESULT_PHASES:
         walk(ws, f"results/{ph}", log, dst, exclude=RESULT_SKIP_FILES, skip_dirs=RESULT_SKIP_DIRS)

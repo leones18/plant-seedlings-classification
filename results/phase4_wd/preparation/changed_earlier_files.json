@@ -1,0 +1,10 @@
+{
+ "note": "The only file of an earlier phase that Phase 4d changed (before its runs). It is a test; no training, analysis or configuration code is affected. The previous version is archived in code_before_phase4d/.",
+ "files": {
+  "tests/test_phase4do_notebooks.py": {
+   "sha256_before": "5398f7ff3a5238047e34d0ffc5630b300a5d7c28eda22e70d8d7183124bc6740",
+   "sha256_after_fix": "15d068a13a924468d6cafd32654d4e1afb5d21fdae112fc1779c1ac93409d1ad",
+   "reason": "test_the_builder_is_deterministic rebuilt the Phase-4c notebooks from today's src folder; the new module phase4wd.py entered the overlay. The test now rebuilds from the files of the Phase-4c snapshot and still requires byte-identical notebooks."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+# Phase 4d, W4: ConvNeXt-Tiny baseline (C0) with AdamW weight_decay = 5.0 instead of 0.0001 (PyTorch convention: every step multiplies all trainable
+# parameters by 1 - lr_t * weight_decay; one parameter group, bias / normalisation / layer-scale parameters included, as in the reference).
+# Everything else is inherited unchanged (ConvNeXt-Tiny at its selected learning rate 0.0001); the only differences to the reference arm are train.weight_decay and the
+# output flag that also stores the unmodified validation logits (calibration analysis, no influence on training). The value is fixed
+# before any run (docs/phase4_weight_decay_plan.md); no sweep.
+_base_: ../phase2/e4_convnext_tiny.yaml
+experiment_name: w4_convnext_tiny_wd500
+
+train:
+  lr: 0.0001
+  weight_decay: 5.0
+
+output:
+  save_val_logits: true

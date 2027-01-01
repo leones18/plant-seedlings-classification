@@ -1,0 +1,187 @@
+{
+ "runs": [
+  {
+   "arm": "W1",
+   "model": "efficientnet_b0",
+   "weight_decay": 0.05,
+   "mixing": "cutmix",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "weight_decay_in_saved_config": 0.05,
+   "weight_norm": 242.13489701626955,
+   "dropout_in_saved_config": 0.0,
+   "checkpoint_loads_strict": true,
+   "drop_path_modules": 0,
+   "label_smoothing_in_metrics": 0.0,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_hard_nll_of_logits": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.01818181818181818,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [
+    "mixing.json",
+    "train_mixing.csv"
+   ],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "mixing.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "train_mixing.csv",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  },
+  {
+   "arm": "W2",
+   "model": "efficientnet_b0",
+   "weight_decay": 0.5,
+   "mixing": "cutmix",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "weight_decay_in_saved_config": 0.5,
+   "weight_norm": 241.37354481482578,
+   "dropout_in_saved_config": 0.0,
+   "checkpoint_loads_strict": true,
+   "drop_path_modules": 0,
+   "label_smoothing_in_metrics": 0.0,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_hard_nll_of_logits": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.01818181818181818,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [
+    "mixing.json",
+    "train_mixing.csv"
+   ],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "mixing.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "train_mixing.csv",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  },
+  {
+   "arm": "W3",
+   "model": "convnext_tiny",
+   "weight_decay": 0.5,
+   "mixing": "none",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "weight_decay_in_saved_config": 0.5,
+   "weight_norm": 105.355234346893,
+   "dropout_in_saved_config": 0.0,
+   "checkpoint_loads_strict": true,
+   "drop_path_modules": 0,
+   "label_smoothing_in_metrics": 0.0,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_hard_nll_of_logits": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.31322751322751324,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  },
+  {
+   "arm": "W4",
+   "model": "convnext_tiny",
+   "weight_decay": 5.0,
+   "mixing": "none",
+   "epochs_run": 4,
+   "run_checks": "PASS",
+   "weight_decay_in_saved_config": 5.0,
+   "weight_norm": 104.5771007649504,
+   "dropout_in_saved_config": 0.0,
+   "checkpoint_loads_strict": true,
+   "drop_path_modules": 0,
+   "label_smoothing_in_metrics": 0.0,
+   "val_logits": {
+    "shape": [
+     49,
+     12
+    ],
+    "dtype": "float32",
+    "finite": true
+   },
+   "val_loss_is_hard_nll_of_logits": true,
+   "train_loss_finite": true,
+   "val_macro_f1": 0.31322751322751324,
+   "history_columns_as_baseline": true,
+   "no_balancing_file": true,
+   "mixing_files_present": [],
+   "output_files": [
+    "best.pt",
+    "config.yaml",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "curves.png",
+    "environment.json",
+    "history.csv",
+    "metrics.json",
+    "per_class_report.csv",
+    "split_manifest.json",
+    "strict_metrics.json",
+    "val_logits.npy",
+    "val_predictions.csv"
+   ]
+  }
+ ],
+ "overall": "PASS"
+}

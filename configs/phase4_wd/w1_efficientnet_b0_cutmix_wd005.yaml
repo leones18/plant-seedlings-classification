@@ -1,0 +1,13 @@
+# Phase 4d, W1: EfficientNet-B0 + CutMix (A2) with AdamW weight_decay = 0.05 instead of 0.0001 (PyTorch convention: every step multiplies all trainable
+# parameters by 1 - lr_t * weight_decay; one parameter group, bias / normalisation / layer-scale parameters included, as in the reference).
+# Everything else is inherited unchanged; the only differences to the reference arm are train.weight_decay and the
+# output flag that also stores the unmodified validation logits (calibration analysis, no influence on training). The value is fixed
+# before any run (docs/phase4_weight_decay_plan.md); no sweep.
+_base_: ../phase4/a2_efficientnet_b0_cutmix.yaml
+experiment_name: w1_efficientnet_b0_cutmix_wd005
+
+train:
+  weight_decay: 0.05
+
+output:
+  save_val_logits: true

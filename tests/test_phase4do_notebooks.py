@@ -144,8 +144,16 @@ def test_the_notebooks_of_the_two_architectures_differ_only_where_they_must():
 
 @pytest.mark.skipif(not BASE.is_dir(), reason="dataset copy not present")
 def test_the_builder_is_deterministic(tmp_path):
-    subprocess.run([sys.executable, "scripts/build_phase4do_notebook.py", "--base", str(BASE), "--out-dir", str(tmp_path / "nb"),
-                    "--launch-dir", str(tmp_path / "launch")], cwd=REPO_ROOT, check=True, capture_output=True)
+    # the overlay collects src/plant_seedlings/**/*.py, so files added by a later phase would enter a rebuild: build from the files
+    # that existed when the notebooks were made (the Phase-4c pre-run snapshot), with their present content
+    snapshot = json.loads((REPO_ROOT / "results/phase4_do/preparation/files_before_the_runs_sha256.json").read_text())
+    for rel in snapshot:
+        if rel.split("/")[0] in ("src", "configs", "scripts", "tests", "notebooks"):
+            (tmp_path / "repo" / rel).parent.mkdir(parents=True, exist_ok=True)
+            (tmp_path / "repo" / rel).write_bytes((REPO_ROOT / rel).read_bytes())
+    (tmp_path / "repo/results").symlink_to(REPO_ROOT / "results")  # read only: notebook sources of the earlier Kaggle versions
+    subprocess.run([sys.executable, "scripts/build_phase4do_notebook.py", "--base", str(BASE.resolve()), "--out-dir", str(tmp_path / "nb"),
+                    "--launch-dir", str(tmp_path / "launch")], cwd=tmp_path / "repo", check=True, capture_output=True)
     for model, name in NAMES.items():
         assert (tmp_path / "nb" / name).read_bytes() == (DIR / name).read_bytes()
         assert (tmp_path / "launch" / model / "kernel-metadata.json").read_bytes() == (LAUNCH / model / "kernel-metadata.json").read_bytes()

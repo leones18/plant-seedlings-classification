@@ -10,7 +10,7 @@ dataset skip themselves with a reason (`pytest -rs` lists them).
 |---|---|
 | Configuration, data, splits | `test_config.py`, `test_dataset.py`, `test_discovery.py`, `test_transforms.py`, `test_splits.py`, `test_group_split.py`, `test_pin_split.py`, `test_production_config.py` |
 | Duplicates and leakage | `test_duplicates.py`, `test_duplicate_review.py`, `test_leakage.py`, `test_review_export.py` |
-| Models, training, metrics | `test_models.py`, `test_training.py`, `test_e2e_smoke.py`, `test_calibration.py`, `test_mixing.py`, `test_label_smoothing.py`, `test_dropout.py` |
+| Models, training, metrics | `test_models.py`, `test_training.py`, `test_e2e_smoke.py`, `test_calibration.py`, `test_mixing.py`, `test_label_smoothing.py`, `test_dropout.py`, `test_weight_decay.py` |
 | Verification and reload checks | `test_verification.py`, `test_reload_check.py` |
 
 ## By experimental phase
@@ -23,6 +23,7 @@ dataset skip themselves with a reason (`pytest -rs` lists them).
 | 4a MixUp/CutMix | `test_mixing.py`, `test_phase4.py`, `test_phase4_notebooks.py` |
 | 4b Label Smoothing | `test_label_smoothing.py`, `test_calibration.py`, `test_phase4ls.py`, `test_phase4ls_analysis.py`, `test_phase4ls_notebooks.py` |
 | 4c Classifier Dropout | `test_dropout.py`, `test_phase4do.py`, `test_phase4do_analysis.py`, `test_phase4do_notebooks.py` |
+| 4d Weight Decay | `test_weight_decay.py`, `test_phase4wd.py`, `test_phase4wd_analysis.py`, `test_phase4wd_notebooks.py`, `test_phase4wd_report.py` |
 
 The `*_notebooks.py` tests check that the generated Kaggle notebooks embed exactly the repository code (byte-for-byte, except for
 files whose earlier version is archived under `results/*/preparation/code_before_*`) and the launch metadata of the executed sessions.

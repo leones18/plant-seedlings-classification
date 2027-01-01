@@ -233,7 +233,7 @@ def test_reference_logit_check_rejects_a_changed_logits_file(tmp_path):
 def test_asset_numbers_continue_after_phase4b():
     assert (ASSETS.FIRST_TABLE, ASSETS.FIRST_FIGURE) == (66, 53)
     tab, fig = REPO / "paper_assets/tables", REPO / "paper_assets/figures"
-    nums = lambda files, pre: [int(re.match(pre + r"(\d+)_", p.name)[1]) for p in files if re.match(pre + r"\d+_", p.name) and "_p4do_" not in p.name]  # noqa: E731
+    nums = lambda files, pre: [int(re.match(pre + r"(\d+)_", p.name)[1]) for p in files if re.match(pre + r"\d+_", p.name) and "_p4do_" not in p.name and "_p4wd_" not in p.name]  # noqa: E731
     assert max(nums(tab.glob("table*"), "table")) == 65 and max(nums(fig.glob("fig*"), "fig")) == 52
 
 

@@ -1,0 +1,166 @@
+{
+  "n_train": 196,
+  "n_val": 49,
+  "cases": [
+    {
+      "arm": "A2",
+      "seed": 0,
+      "new code": "as it is",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "seed": 0,
+      "new code": "explicit weight decay 0.0001 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "seed": 3,
+      "new code": "as it is",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "A2",
+      "seed": 3,
+      "new code": "explicit weight decay 0.0001 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 360,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.01818181818181818
+    },
+    {
+      "arm": "C0",
+      "seed": 0,
+      "new code": "as it is",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.2513888888888889
+    },
+    {
+      "arm": "C0",
+      "seed": 0,
+      "new code": "explicit weight decay 0.0001 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.2513888888888889
+    },
+    {
+      "arm": "C0",
+      "seed": 3,
+      "new code": "as it is",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.1513157894736842
+    },
+    {
+      "arm": "C0",
+      "seed": 3,
+      "new code": "explicit weight decay 0.0001 + save_val_logits",
+      "history_identical": true,
+      "predictions_identical": true,
+      "weights_bit_identical": true,
+      "tensors": 182,
+      "same_files": true,
+      "additional_files": [
+        "val_logits.npy"
+      ],
+      "weight_decay_old_and_new": [
+        0.0001,
+        0.0001
+      ],
+      "val_macro_f1": 0.1513157894736842
+    }
+  ],
+  "A2_source_files_differing_from_today": [
+    "src/plant_seedlings/models/factory.py",
+    "src/plant_seedlings/training/engine.py",
+    "src/plant_seedlings/training/mixing.py",
+    "src/plant_seedlings/training/trainer.py"
+  ],
+  "A2_negative_control_other_seed_differs": true,
+  "A2_negative_control_W1_changes_the_weights": true,
+  "A2_negative_control_W2_changes_the_weights": true,
+  "C0_source_files_differing_from_today": [
+    "src/plant_seedlings/extension.py",
+    "src/plant_seedlings/models/factory.py",
+    "src/plant_seedlings/training/engine.py",
+    "src/plant_seedlings/training/trainer.py"
+  ],
+  "C0_negative_control_other_seed_differs": true,
+  "C0_negative_control_W3_changes_the_weights": true,
+  "C0_negative_control_W4_changes_the_weights": true,
+  "phase4c_snapshot_code_files": 174,
+  "phase4c_snapshot_code_files_changed": [],
+  "new_source_files": [
+    "src/plant_seedlings/phase4wd.py"
+  ],
+  "overall": "PASS"
+}

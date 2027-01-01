@@ -1,0 +1,77 @@
+{
+ "ok": true,
+ "report_files_unchanged": true,
+ "report_files_sha256": {
+  "phase4wd_report_claims.json": "71f1893f9351eb51177e0bfccfcd50f6061d94b9351ae247bb66a698920c3153",
+  "paper_ready_results_phase4_weight_decay.md": "5919bb29206d7e8a7df948cb39e643924cb2d624be8faff1ea4b784ee242d166",
+  "literature_claims_phase4d_report.json": "d9c6c412ebccc80946e1f590036bfe3320e20b82a707b863cc666872c99066e9",
+  "Phase_4_Weight_Decay_Results.docx": "7f5d53ae94f33ed2e2d7cefc015a845e24389c908b632b2d6cdacb9e717694be"
+ },
+ "cases": [
+  {
+   "corruption": "none (control)",
+   "expected_group": null,
+   "as_expected": true,
+   "failed_checks": [],
+   "returncode": 0
+  },
+  {
+   "corruption": "one recorded macro-F1 value replaced",
+   "expected_group": "data values",
+   "as_expected": true,
+   "failed_checks": [
+    "FAIL data values | 1066 data values recomputed from the original files equal the inserted text (DOCX and paper summary) | [('d|W1|val_macro_f1|mean', '99.99', '98.15')]",
+    "FAIL data values | all 1066 placed values stand at their recorded positions; every verified value appears | [{'id': 8, 'start': 9, 'end': 14}]"
+   ],
+   "returncode": 1
+  },
+  {
+   "corruption": "one recorded interval bound replaced",
+   "expected_group": "data values",
+   "as_expected": true,
+   "failed_checks": [
+    "FAIL data values | 1066 data values recomputed from the original files equal the inserted text (DOCX and paper summary) | [('iv|W3|all_0-9|val_macro_f1|mean', '99.99', '\u22120.07')]",
+    "FAIL data values | all 1066 placed values stand at their recorded positions; every verified value appears | [{'id': 28, 'start': 78, 'end': 83}]"
+   ],
+   "returncode": 1
+  },
+  {
+   "corruption": "decision wording of the paper summary edited by hand",
+   "expected_group": "data values",
+   "as_expected": true,
+   "failed_checks": [
+    "FAIL data values | paper summary file = recorded text | "
+   ],
+   "returncode": 1
+  },
+  {
+   "corruption": "a number typed into the paper summary file by hand",
+   "expected_group": "data values",
+   "as_expected": true,
+   "failed_checks": [
+    "FAIL data values | paper summary file = recorded text | "
+   ],
+   "returncode": 1
+  },
+  {
+   "corruption": "a number typed into the text of the report builder",
+   "expected_group": "literal numbers",
+   "as_expected": true,
+   "failed_checks": [
+    "FAIL literal numbers | paper summary: no digit outside data values and listed identifiers / constants | [('The macro-F1 rose by 1.37 points.', ['1.37'])]"
+   ],
+   "returncode": 1
+  },
+  {
+   "corruption": "a cited literature claim is unverified but not marked in the text",
+   "expected_group": "literature",
+   "as_expected": true,
+   "failed_checks": [
+    "FAIL data values | 1066 data values recomputed from the original files equal the inserted text (DOCX and paper summary) | [('lit|verified', '18', '17')]",
+    "FAIL literature | every cited claim is marked verified (with real results no unverified claim may carry a statement) | ['loshchilov_decoupled']",
+    "FAIL literature | unverified claims are marked in the text, verified ones are not | 0 markers, 1 unverified cited claims"
+   ],
+   "returncode": 1
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": "Kaggle sessions of Phase 4d (private notebooks, Tesla T4). Times in UTC.",
+ "sessions": [
+  {
+   "slug": "psc-p4wd-efficientnet-b0-cutmix-wd",
+   "version": 1,
+   "pushed": "2027-01-01T15:53Z",
+   "role": "reported runs W1, W2",
+   "ended": "2027-01-01T20:38Z",
+   "session_hours": 4.75,
+   "runs_completed": 20
+  },
+  {
+   "slug": "psc-p4wd-convnext-tiny-wd",
+   "version": 1,
+   "pushed": "2027-01-01T15:53Z",
+   "stopped": "2027-01-01T16:08Z",
+   "role": "no runs: the session showed no log line and 0 B output after 15 minutes (the other session logged after 8 s), so it hung before the first cell; stopped by hand, no gate, training or result existed",
+   "source_kept_in": "results/phase4_wd/hung_session/convnext_tiny_wd_v1"
+  },
+  {
+   "slug": "psc-p4wd-convnext-tiny-wd",
+   "version": 2,
+   "pushed": "2027-01-01T16:09Z",
+   "role": "reported runs W3, W4; byte-identical notebook (SHA-256 be6b5c07e4d41602...)",
+   "session_hours": 3.96,
+   "runs_completed": 20
+  }
+ ]
+}
